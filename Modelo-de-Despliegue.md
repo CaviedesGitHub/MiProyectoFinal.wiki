@@ -1,3 +1,0 @@
-Modelo de Despliegue
-
-Ok!
