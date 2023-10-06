@@ -8,10 +8,10 @@ Patrones
 
 La vista funcional describe los elementos funcionales del sistema en tiempo de ejecucion y sus responsabilidades, interfaces y principales interacciones.  El modelo nos da la posibilidad de pensar en la mejor manera de resolver escenarios de disponibilidad, escalabilidad y modificabilidad, que son los ASR seleccionados.
 
-Estilo Capas (Tiers)
+**Estilo Capas (Tiers)   **
 La arquitectura en capas consta en dividir la aplicación en capas, con la intención de que cada capa tenga un rol muy definido, como en la presente propuesta, una capa de presentación (FrontEnd), una capa de reglas de negocio (Backend) y una capa de persistencia. La separación de la aplicación en capas busca cumplir con el principio de separación de preocupaciones, de tal forma que cada capa se encargue una tarea muy definida
 
-Estilo Microservicios   
+**Estilo Microservicios   **
 La arquitectura de microservicios es un método de desarrollo de aplicaciones software que funciona como un conjunto de pequeños servicios que se ejecutan de manera independiente y autónoma, proporcionando una funcionalidad de negocio completa. En ella, cada microservicio es un código que puede estar en un lenguaje de programación diferente, y que desempeña una función específica. Los microservicios se comunican entre sí a través de APIs, y cuentan con sistemas de almacenamiento propios, lo que evita la sobrecarga y caída de la aplicación.
 Los microservicios elegidos para la aplicación son: Empresas, Candidatos, Perfiles, Proceso de Selección, Motor de Emparejamiento, Pruebas Técnicas, pruebas Psicológicas y de Idioma.
 
