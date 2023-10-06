@@ -5,9 +5,8 @@ Tácticas
 Patrones   
 
 [Vista: Funcional](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Componentes)
-[Modelo de componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
 
-Decidimos plantear el diagrama de componentes de la vista funcional, para entender la estructura funcional del sistema, identificar los roles y responsabilidades de los componentes y comprender cómo se comunican entre sí. El modelo nos da la posibilidad de pensar en la mejor manera de resolver escenarios de disponibilidad, escalabilidad y modificabilidad, que son los ASR seleccionados.
+La vista funcional describe los elementos funcionales del sistema en tiempo de ejecucion y sus responsabilidades, interfaces y principales interacciones.  El modelo nos da la posibilidad de pensar en la mejor manera de resolver escenarios de disponibilidad, escalabilidad y modificabilidad, que son los ASR seleccionados.
 
 [Estilo: Microservicios](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#estilo-microservicios)
 El estilo de microservicios permite tener independencia entre mis componentes (MotorEmparejamiento, Pruebas, Entrevistas, CandidatoS, Empresas), logrando responsabilidades únicas y así el cumplimiento del primer principio SOLID.
