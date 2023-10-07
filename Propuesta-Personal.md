@@ -24,5 +24,5 @@
 ### [Historias de Usuario]()
 
 # Estrategia de Pruebas
-### [Estrategia de Pruebas]()
+### [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-RefinadaSemana5.docx)
 
