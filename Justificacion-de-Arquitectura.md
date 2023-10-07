@@ -21,7 +21,7 @@ Los microservicios elegidos para la aplicación son: Empresas, Candidatos, Perfi
 ### Táctica Disponibilidad: Votación por Replicación   
 La realización más común de esta táctica se conoce como triple redundancia modular (TMR), que emplea tres componentes que hacen lo mismo, cada uno de los cuales recibe entradas idénticas, y envía su salida a la lógica de votación, utilizada para detectar cualquier incoherencia entre los tres estados de salida. Ante una incoherencia, el votante informa de un fallo. También debe decidir qué salida utilizar. Puede la regla de la mayoría, o elegir una media calculada de los resultados dispares. Esta táctica depende en gran medida de la lógica de la votación, que suele ser simple, rigurosamente revisada y probada para que la probabilidad de error sea baja.
 - La replicación es la forma más sencilla de votación; en este caso, los componentes son clones exactos unos de otros.
-Tener múltiples copias de componentes idénticos puede ser eficaz para protegerse contra fallos aleatorios del hardware, pero no puede proteger contra errores de diseño o implementación, en el hardware o en el software, porque no hay forma de evitarlos.
+Tener múltiples copias de componentes idénticos puede ser eficaz para protegerse contra fallos aleatorios del hardware, pero no puede proteger contra errores de diseño o implementación, en el hardware o en el software, porque no hay forma de evitarlos.   
 Esta táctica es aplicable al motor de emparejamiento, ya que la respuesta de este proceso es muy importante se quieren evitar errores y si ocurren poder enmascararlos e informarlos.
 
 ### Táctica Disponibilidad: Tratamiento de Excepciones
