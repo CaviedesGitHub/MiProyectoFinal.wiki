@@ -47,6 +47,14 @@ Usuario | Inicio de sesión | El Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 El usuario ingresa al sistema satisfactoriamente. | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos |   |  
 
+ID | ESC006 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Responsable de pruebas de ABC | cuando se programe un equipo para realizar pruebas en la nube, | El Sistema | dado que el sistema opera normalmente |
+Respuesta | Medida de la Respuesta |   |  
+Se generan satisfactoriamente los resultados de las calificaciones | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos |
+
+
 | ID| Atributo de calidad |Escenario |
 | --- | --- | --- |
 | DIS001 | Disponibilidad | Como sistema, cuando se estén procesando pruebas de aspirantes, dado que el sistema opera normalmente, quiero poder atender hasta 30 usuarios concurrentes, para cumplir con la demanda del negocio. Esto debe ocurrir el 100% de las veces   |
