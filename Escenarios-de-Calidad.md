@@ -68,3 +68,18 @@ Un Candidato | Responde una pregunta | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 La pregunta se evalúa satisfactoriamente. | Debe realizarse en menos de 0.3 segundos. |   |  
 
+<html>
+<body>
+<!--StartFragment-->
+
+ID | INT001 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Empresa | Guardar información de registro de la empresa | Sistema | Operación normal
+Respuesta | Medida de la Respuesta |   |  
+Los datos guardados corresponden a los digitados en el formulario de registro | Debe suceder el 100% de las veces |   |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
