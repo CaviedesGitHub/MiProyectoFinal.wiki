@@ -1,6 +1,6 @@
 # Objetivos y Restricciones
-### [Objetivos de Negocio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Objetivos-Negocio)
-### [Restricciones de Negocio y Tecnología](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Restricciones-Negocio-Tecnologia)
+### [Objetivos de Negocio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Objetivos%E2%80%90Negocio)
+### [Restricciones de Negocio y Tecnología](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Restricciones%E2%80%90Negocio%E2%80%90Tecnologia)
 ### [Requisitos de Calidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Requisitos%E2%80%90Calidad)
 ### [Backlog de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Backlog%E2%80%90de%E2%80%90Arquitectura)
 
