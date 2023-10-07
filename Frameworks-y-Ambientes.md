@@ -2,8 +2,8 @@
 
 Componente | Framework | Descripción
 -- | -- | --
-Backend | Flask y Django Rest | Permite construir API's usando Python
-Móvil | Ionic/Angular | Permite construir aplicaciones móviles multiplataforma y aplicaciones web progresivas (PWA)
+Backend | Python y Flask | Permite construir API's usando Python
+Móvil | Kotlin | Permite construir aplicaciones móviles para dispositivos Android
 Web | Angular | Permite crear aplicaciones web de una sola página usando Typescript
 Web | Bootstrap | Permite crear aplicaciones con una interfaz atractiva y responsiva usando múltiples componentes estilizados para formularios, botones, tipografía, etc.
 Pruebas unitarias backend | Pytest | Permite realizar pruebas unitarias para una aplicación Python
