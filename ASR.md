@@ -1,13 +1,13 @@
-ASR
-A continuación listamos los ASR significativos que guiaran la arquitectura del sistema a desarrollar. Son 10 escenarios de calidad seleccionados, es el resultado de priorizarlos con el árbol de utilidad y priorización de entre los escenarios de calidad candidatos.
+ASR   
+A continuación listamos los ASR significativos que guiaran la arquitectura del sistema a desarrollar. Son 5 escenarios de calidad seleccionados, es el resultado de priorizarlos con el árbol de utilidad y priorización de entre los escenarios de calidad candidatos.
 
-Atributos de calidad
-Disponibilidad
-Escalabilidad
-Confidencialidad
-Latencia
-Modificabilidad
-Integridad
+Atributos de calidad   
+Disponibilidad   
+Escalabilidad   
+Confidencialidad   
+Latencia   
+Modificabilidad   
+Integridad   
 
 Escenarios
 
@@ -19,6 +19,13 @@ Respuesta | Medida de la Respuesta |   |  
 El sistema detecta esta falla y notifica al administrador de ABC | Esto debe ocurrir el 100% de las veces |   |  
 
 ID | DIS003 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Motor de Emparejamiento | Produce tres respuestas erróneas consecutivas | El Sistema | Operación normal |
+Respuesta | Medida de la Respuesta |   |  
+Se detecta el componente en falla y se remueve satisfactoriamente | Esto debe ocurrir el 100% de las veces |   |  
+
+ID | DIS005 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
 Motor de Emparejamiento | Produce tres respuestas erróneas consecutivas | El Sistema | Operación normal |
