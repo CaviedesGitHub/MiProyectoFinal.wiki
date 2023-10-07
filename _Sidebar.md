@@ -36,7 +36,4 @@
 * [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-RefinadaSemana5.docx)
 
 ## Frameworks y ambientes
-* [Frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
-
-## Recursos
-* [Recursos del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resources)
+* [Frameworks y ambientes](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Frameworks-y-Ambientes)
