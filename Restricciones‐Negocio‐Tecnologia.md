@@ -6,12 +6,26 @@ Restricción 1
 | Row 2    | Cell 5   | Cell 6   |
 | Row 3    | Cell 8   | Cell 9   |
 
-| Column 1 | Column 2 | 
+| Restricción 1 |  | 
 |----------|----------|
 | Descripción de la restricción    | El tiempo para realizar la arquitectura y el diseño de la solución deberá estar terminada en 8 semanas   | 
 | Usuario que expresa esta restricción    | Restricción del curso   | 
 | Justificación para esta restricción    | Es importante para lograr los objetivos de negocio planteados por ABC Jobs   | 
 | Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El detalle debe ser mayor en los puntos a trabajar en el MVP, mientras que los otros puede ser diseñados de una forma más general | 
+
+| Restricción 2 |  | 
+|----------|----------|
+| Descripción de la restricción    | El tiempo para realizar el desarrollo e implementación de la solución deberá estar terminada en 8 semanas | 
+| Usuario que expresa esta restricción    | Restricción del curso   | 
+| Justificación para esta restricción    | Es importante para lograr los objetivos de negocio planteados por ABC Jobs   | 
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | No se tienen la libertad de hacer grandes cambios a la solución definida en caso de ser necesario | 
+
+| Restricción 3 |  | 
+|----------|----------|
+| Descripción de la restricción    | El equipo de arquitectura, diseño y desarrollo es de 4 personas   | 
+| Usuario que expresa esta restricción    | ABC   | 
+| Justificación para esta restricción    | Equipo asignado para la realización del proyecto   | 
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Se debe tener en cuenta la cantidad de historias de usuario que puede abordar el equipo | 
 
 
 Descripción de la restricción	El tiempo para realizar la arquitectura y el diseño de la solución deberá estar terminada en 8 semanas
