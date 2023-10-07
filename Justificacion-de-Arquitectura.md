@@ -52,17 +52,21 @@ responsabilidad B (por ejemplo, para llevar a cabo A primero hay que llevar a ca
 El tipo de intermediario depende del tipo de dependencia. Por ejemplo, un intermediario de publicación-suscripción eliminará el conocimiento del productor de datos de sus consumidores. Lo mismo ocurre con un repositorio de datos compartido, que separa a los lectores de un dato de los escritores de ese dato. En una arquitectura orientada a servicios, en la que los servicios se descubren entre sí mediante búsquedas dinámicas, el servicio de directorio es un elemento clave.   
 **Esta táctica la utilice entre los microservicios "Pruebas técnicas" y "Pruebas psicológicas y de Idiomas " que son productores de mensajes para el microservicio "Candidatos" que los consume por medio de una cola.**
 
+### Táctica de Seguridad: Detectar los Ataques (Verificar la integridad de los mensajes)
+Esta táctica emplea técnicas como sumas de comprobación o valores hash para verificar la integridad de los mensajes, archivos de recursos, archivos de despliegue y archivos de configuración. Una suma de comprobación es un mecanismo de validación en el que el sistema mantiene información redundante para archivos de configuración y mensajes, y utiliza esta información redundante para verificar el archivo de configuración o mensaje cuando se utiliza. Un valor hash es una cadena única generada por una función hash cuya entrada puede ser archivos de configuración o mensajes. Incluso un ligero cambio en los archivos o mensajes originales produce un cambio significativo en el valor hash.
+**Los Json Web Token que utilizo en la app tiene esta característica integrada y lo implementa mediante la sección de firma del token.**
+
+### Táctica de Seguridad: Resistir los Ataques (Autenticar actores)
+Autenticar significa asegurarse de que un actor (un usuario o un ordenador remoto) es realmente quien o lo que pretende ser. Las contraseñas, las contraseñas de un solo uso, los certificados digitales y la identificación biométrica son medios de autenticación.
+la identificación biométrica proporcionan un medio para la autenticación. **Esto lo implemento por el uso de una contraseña que administra el microservicio Auth.**
+
+### Táctica de Seguridad: Resistir los Ataques (Autorizar a los actores)
+Autorizar significa asegurarse de que un actor autenticado tiene los derechos para acceder y modificar datos o servicios. Por lo general, este mecanismo se habilita mecanismos de control de acceso en un sistema. El control de acceso puede ser por actor o por clase de actor. Las clases
+de actores pueden definirse por grupos de actores, por roles de actores o por listas de individuos. **Esto lo implemento por el tipo de token generado por el microservicio Auth.**
 
 
-Detectar los ataques: Verificar la integridad de los mensajes que se envían a cada microservicio, el uso del HASH de sha256, en las propiedades del mensaje, para identificar que no ha cambiado y que se trata del mismo mensaje sin alteraciones y así determinar que los datos que se envían permitirán o no guardarse o actualizarse en la base de datos. En el diagrama tenemos los componentes Pruebas, Empresas, Entrevistas y Desempeño, cada uno de los cuales internamente implementan los componentes Token y Validacion, encargados de verificar la integridad de los mensajes recibidos.
+## Patrones
 
-Resistir al ataque: El uso del componente Autenticador me permite verificar que el actor(persona o sistema) es quien dice ser, donde se envía una palabra clave para que el la reenvié a la API Gateway de nuevo y este valide la solicitud, el uso del componente de Autorizacion dentro de mi API Gateway me permite dar accesos a los usuarios autenticados y obtener el token de seguridad de cada microservicio que solicite la petición.
-
-Módulo dividido: La división de las funcionalidades en varios módulos cohesivos reduce el costo promedio de los cambios futuros y facilita el entendimiento del problema, por ejemplo, separar en módulos las funcionalidades de adicionar o cambiar nuevos algoritmos de analítica de emparejamiento de candidatos vs motor de búsqueda de candidatos. Esta división en módulos cohesivos lo vemos reflejado en MotorEmparejamiento y MotorBusqueda.
-
-Restringir dependencias: Queremos garantizar que la información que se desea modificar sea gestionada solo por los usuarios del sistema autorizados, antes siquiera de ejecutar la lógica de negocio que procesa la solicitud del usuario. Esto lo vemos reflejado en los compontes Pruebas, Empresas, Entrevistas y EvaluacionCandidatos, estos internamente tienen los componentes Token (Generar token, Validar token) y Validacion (validar hash que genera autorizador).
-
-[Patrones](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patrones)
 API Gateway: Nos permite aislar la conexión directa del cliente a los microservicios de la aplicación, logrando tener un control de orquestación y asegurando políticas de seguridad de los componentes antes de enviar toda la transacción. En el diagrama el componente API Gateway cumple esta función, junto con los componentes internos Orquestador, Validador, Autenticador y Autorizador.
 
 Intermediario o Broker: Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad, al tiempo que mejora la disponibilidad del sistema y reduce la complejidad del desarrollo. El Broker es el responsable de coordinar la comunicación (reenviar solicitudes & transmitir resultados o excepciones) entre el componente Pruebas y los componentes que se quieran comunicar con el.
