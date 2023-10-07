@@ -1,13 +1,4 @@
-ASR   
 A continuación listamos los ASR significativos que guiaran la arquitectura del sistema a desarrollar. Son 5 escenarios de calidad seleccionados, es el resultado de priorizarlos con el árbol de utilidad y priorización de entre los escenarios de calidad candidatos.
-
-Atributos de calidad   
-Disponibilidad   
-Escalabilidad   
-Confidencialidad   
-Latencia   
-Modificabilidad   
-Integridad   
 
 Escenarios
 
@@ -45,6 +36,18 @@ Fuente | Estímulo | Artefacto | Ambiente |
 Usuario | Inicio de sesión | El Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 El usuario ingresa al sistema satisfactoriamente | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos |   |  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
 
 ID | DIS004 | Versión | 1 |
 -- | -- | -- | -- |
