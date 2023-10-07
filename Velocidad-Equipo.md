@@ -9,7 +9,7 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 
 
 
-|Historia de Usuario Base|
+| Historia de Usuario Base | -- |
 |--|--|
 | ID | HU001|
 | Titulo | Registro   de un Candidato |
