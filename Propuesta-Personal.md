@@ -2,7 +2,7 @@
 ### [Objetivos de Negocio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Objetivos-Negocio)
 ### [Restricciones de Negocio y Tecnología](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Restricciones-Negocio-Tecnologia)
 ### [Requisitos de Calidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Requisitos%E2%80%90Calidad)
-### [Backlog de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Backlog-Arquitectura)
+### [Backlog de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Backlog%E2%80%90de%E2%80%90Arquitectura)
 
 # Vision de Arquitectura
 ### [Vision de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vision-de-Arquitectura)
