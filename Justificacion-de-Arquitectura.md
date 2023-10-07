@@ -15,7 +15,7 @@ La arquitectura en capas consta en dividir la aplicación en capas, con la inten
 
 ### Estilo Microservicios
 La arquitectura de microservicios es un método de desarrollo de aplicaciones software que funciona como un conjunto de pequeños servicios que se ejecutan de manera independiente y autónoma, proporcionando una funcionalidad de negocio completa. En ella, cada microservicio es un código que puede estar en un lenguaje de programación diferente, y que desempeña una función específica. Los microservicios se comunican entre sí a través de APIs, y cuentan con sistemas de almacenamiento propios, lo que evita la sobrecarga y caída de la aplicación.
-Los microservicios elegidos para la aplicación son: Empresas, Candidatos, Perfiles, Proceso de Selección, Motor de Emparejamiento, Pruebas Técnicas, pruebas Psicológicas y de Idioma.
+**Los microservicios elegidos para la aplicación son: Empresas, Candidatos, Perfiles, Proceso de Selección, Motor de Emparejamiento, Pruebas Técnicas, pruebas Psicológicas y de Idioma.**
 
 ## Tácticas
 ### Táctica Disponibilidad: Votación por Replicación   
