@@ -19,6 +19,7 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
    
 
 | Actividades | -- | -- |
+| -- | -- | -- |
 | ID | Descripción | Estimación de Horas |
 | 1 | Refinamiento   del Diseño | 1 |
 | 2 | Configuración   base de datos en la nube | 0,5 |
