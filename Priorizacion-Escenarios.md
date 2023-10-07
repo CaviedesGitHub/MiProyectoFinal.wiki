@@ -6,5 +6,13 @@ La valoración de escenarios se hace por una pareja de estimaciones. Las estimac
 
 ![Arbol de Utilidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Arbol_Utilidad.jpg)
 
-### Lista Priorizada de Escenarios
+### Lista Priorizada de Escenarios   
+1. DIS001 (A,A)
+2. DIS003 (A,A)
+3. DIS005 (A,A)
+4. ESC001 (A,A)
+5. ESC002 (A,A)
+6. FAM001 (A,A)
+7. FAM002 (A,A)
+
 
