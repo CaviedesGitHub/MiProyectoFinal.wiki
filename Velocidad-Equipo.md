@@ -49,14 +49,14 @@ Jhony Toro | 100% | 90 | 21,6
 Luis Edo Padilla | 100% | 90 | 21,6
 Horas efectivas del equipo por   sprint | | |43,2
 
-Velocidad = Horas Efectivas del equipo por sprint / #Horas/PHU
-Velocidad = 43 / 3
-Velocidad = 14,3 = 14 puntos de HU por Sprint
+Velocidad = Horas Efectivas del equipo por sprint / #Horas/PHU   
+Velocidad = 43 / 3   
+Velocidad = 14,3 = 14 puntos de HU por Sprint   
 
-Calcular el Número de Sprint que se necesitan para completar todo el backlog
-# Sprint = Total de puntos de usuario del Backlog / Velocidad del Equipo
+Calcular el Número de Sprint que se necesitan para completar todo el backlog   
+# Sprint = Total de puntos de usuario del Backlog / Velocidad del Equipo   
 
-Este es un dato aproximado del momento.
+Este es un dato aproximado del momento.   
 #Sprint = 180 /14 = 12,8 = 13 sprints
 
 
