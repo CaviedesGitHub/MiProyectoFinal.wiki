@@ -40,7 +40,12 @@ Sistema | Procesar las pruebas de los aspirantes | El Sistema | Operación norma
 Respuesta | Medida de la Respuesta |   |  
 Se generan satisfactoriamente los resultados de las calificaciones | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos |   |  
 
-
+ID | ESC002 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Usuario | Inicio de sesión | El Sistema | Operación normal |
+Respuesta | Medida de la Respuesta |   |  
+El usuario ingresa al sistema satisfactoriamente. | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos |   |  
 
 | ID| Atributo de calidad |Escenario |
 | --- | --- | --- |
