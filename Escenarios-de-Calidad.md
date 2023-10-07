@@ -173,3 +173,18 @@ Notificar al administrador de la prueba el error | Debe suceder en menos de 10 m
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment-->
+
+ID | CON003 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Empresa | Enviar información de los recursos de un proyecto | Sistema | Operación normal
+Respuesta | Medida de la Respuesta |   |  
+Solo la empresa autorizada puede ver su contenido | Debe suceder el 100% de las veces |   |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
