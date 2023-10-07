@@ -158,3 +158,18 @@ Se detecta el acceso no autorizado y se registra en un log de eventos | Debe suc
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment-->
+
+ID | CON002 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Administrador de pruebas | Creación de una prueba y su infraestructura con permisos incorrectos | Sistema | Operación normal
+Respuesta | Medida de la Respuesta |   |  
+Notificar al administrador de la prueba el error | Debe suceder en menos de 10 minutos |   |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
