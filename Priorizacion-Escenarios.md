@@ -18,8 +18,13 @@ La valoración de escenarios se hace por una pareja de estimaciones. Las estimac
 9. LAT001 (A,M)
 10. CON002 (A,M)
 11. CON003 (A,M)
-12. CON001 (M,M)
-13. CON004 (M,M)
+12. INT001 (A,B)
+13. INT002 (A,B)
+14. CON001 (M,M)
+15. CON004 (M,M)
+16. DIS002 (B,M)
+17. 
+18.
 
 
 
