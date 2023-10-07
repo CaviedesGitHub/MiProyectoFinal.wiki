@@ -9,13 +9,13 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 
 
 
-Historia de Usuario Base
---
-ID | HU001
-Titulo | Registro   de un Candidato
-Descripción |  
-Puntos   de Historia de Usuario asignados a la historia | 5
-Sumatoria   de Horas | 12
+|Historia de Usuario Base|
+|--|--|
+| ID | HU001|
+| Titulo | Registro   de un Candidato |
+| Descripción |  |
+| Puntos   de Historia de Usuario asignados a la historia | 5 |
+| Sumatoria   de Horas | 12 |
   |   |  
 Actividades
 ID | Descripción | Estimación de Horas
