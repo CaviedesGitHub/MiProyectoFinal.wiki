@@ -33,6 +33,13 @@ Motor de Emparejamiento | Produce una respuesta errónea | El Sistema | Operaci�
 Respuesta | Medida de la Respuesta |   |  
 El sistema debe reintentar obtener una respuesta correcta por lo menos 3 veces | Esto debe suceder el 100% de las veces |   |  
 
+ID | ESC001 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Sistema | Procesar las pruebas de los aspirantes | El Sistema | Operación normal |
+Respuesta | Medida de la Respuesta |   |  
+Se generan satisfactoriamente los resultados de las calificaciones | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos |   |  
+
 
 
 | ID| Atributo de calidad |Escenario |
@@ -343,4 +350,19 @@ ID	CON004	Versión	1
 Fuente	Estímulo	Artefacto	Ambiente
 Empresa	Consultar la información de los proyectos registrados	Sistema	Operación normal
 Respuesta	Medida de la Respuesta		
-Solo la empresa autorizada puede visualizarlos.	Debe suceder el 100% de las vece
+Solo la empresa autorizada puede visualizarlos.	Debe suceder el 100% de las vece[Escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad#escalabilidad)
+ID	ESC001	Versión	1
+Fuente	Estímulo	Artefacto	Ambiente
+Sistema	Procesar las pruebas de los aspirantes	El Sistema	Operacion normal
+Respuesta	Medida de la Respuesta		
+Se generan satisfactoriamente los resultados de las calificaciones	Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos		
+ID	ESC002	Versión	1
+Fuente	Estímulo	Artefacto	Ambiente
+Usuario	Inicio de sesión	El Sistema	Operacion normal
+Respuesta	Medida de la Respuesta		
+El usuario ingresa al sistema satisfactoriamente.	Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos		
+ID	ESC006	Versión	1
+Fuente	Estímulo	Artefacto	Ambiente
+Responsable de pruebas de ABC	cuando se programe un equipo para realizar pruebas en la nube,	El Sistema	dado que el sistema opera normalmente
+Respuesta	Medida de la Respuesta		
+Se generan satisfactoriamente los resultados de las calificaciones	Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos
