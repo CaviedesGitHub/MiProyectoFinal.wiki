@@ -12,3 +12,9 @@
 ### [Vista de Depliegue](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Despliegue)
 ### [Vista de Informacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Informacion)
 ### [Justificacion de la Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Justificacion-de-Arquitectura)
+
+# Escenarios de Calidad
+### [Escenarios de Calidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Escenarios-de-Calidad)
+### [Priorización Escenarios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Priorizacion-Escenarios)
+### [ASR's](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/ASR)
+### [Historias de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Historias-Arquitectura)
