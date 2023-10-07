@@ -2,9 +2,14 @@
 
 [Home](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki)
 
+## Definición
+* [Acta de Constitucion](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%201/Acta-de-Constitucion.pdf?csf=1&web=1&e=PJ27re)
+* [Épicas y features](https://proyecto-final-15.atlassian.net/jira/software/c/projects/AJ/boards/2/backlog)
+* [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+
 ## Objetivos y Restricciones
 * [Objetivos de Negocio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Objetivos%E2%80%90Negocio)
-* [Restricciones de Negocio y Tecnología] (https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Restricciones%E2%80%90Negocio%E2%80%90Tecnologia)
+* [Restricciones de Negocio y Tecnología](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Restricciones%E2%80%90Negocio%E2%80%90Tecnologia)
 * [Requisitos de Calidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Requisitos%E2%80%90Calidad)
 * [Backlog de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Backlog%E2%80%90de%E2%80%90Arquitectura)
 
