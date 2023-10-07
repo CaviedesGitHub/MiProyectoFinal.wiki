@@ -1,4 +1,10 @@
-## Vision de Arquitectura
+# Objetivos y Restricciones
+### [Objetivos de Negocio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Objetivos-Negocio)
+### [Restricciones de Negocio y Tecnología](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Restricciones-Negocio-Tecnologia)
+### [Requisitos de Calidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Requisitos-Calidad)
+### [Backlog de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Backlog-Arquitectura)
+
+# Vision de Arquitectura
 ### [Vision de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vision-de-Arquitectura)
 ### [Vista de Contexto](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Contexto)
 ### [Vista de Dominio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Dominio)
