@@ -68,123 +68,65 @@ Un Candidato | Responde una pregunta | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 La pregunta se evalúa satisfactoriamente. | Debe realizarse en menos de 0.3 segundos. |   |  
 
-<html>
-<body>
-<!--StartFragment-->
-
-ID | INT001 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Empresa | Guardar información de registro de la empresa | Sistema | Operación normal
+ID | INT001 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Empresa | Guardar información de registro de la empresa | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 Los datos guardados corresponden a los digitados en el formulario de registro | Debe suceder el 100% de las veces |   |  
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | INT002 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Empresa | Guardar información de los recursos de un proyecto | Sistema | Operación normal
+ID | INT002 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Empresa | Guardar información de los recursos de un proyecto | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 Solo la empresa autorizada puede modificar su contenido | Debe suceder el 100% de las veces
 
-<!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | INT003 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Candidato | Registrar las respuestas de las pruebas técnicas y psicológicas | Sistema | Operación normal
+ID | INT003 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Candidato | Registrar las respuestas de las pruebas técnicas y psicológicas | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
-Únicamente el motor calcula la calificación y guarda los resultados correctamente. | Debe suceder el 100% de las veces
+Únicamente el motor calcula la calificación y guarda los resultados correctamente. | Debe suceder el 100% de las veces |
 
-<!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | FAM001 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Desarrollador | Adicionar o cambiar nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos | Componente Clasificación de Candidatos | Tiempo de desarrollo.
+ID | FAM001 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Desarrollador | Adicionar o cambiar nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos | Componente Clasificación de Candidatos | Tiempo de desarrollo.|
 Respuesta | Medida de la Respuesta |   |  
 Realizar modificación exitosamente | Debe suceder en máximo 2 horas |   |  
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | FAM002 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Desarrollador | Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos | Componente de Pruebas Practicas | Tiempo de desarrollo
+ID | FAM002 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Desarrollador | Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos | Componente de Pruebas Practicas | Tiempo de desarrollo |
 Respuesta | Medida de la Respuesta |   |  
 El tipo de prueba es implementada correctamente. | Debe suceder en máximo 1 hora |   |  
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | CON001 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Candidato | Modificar el resultado de una prueba técnica y psicológica | Sistema | Bajo Ataque
+ID | CON001 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Candidato | Modificar el resultado de una prueba técnica y psicológica | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
-Se detecta el acceso no autorizado y se registra en un log de eventos | Debe suceder en menos de 3 segundos.
+Se detecta el acceso no autorizado y se registra en un log de eventos | Debe suceder en menos de 3 segundos. |
 
-<!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | CON002 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Administrador de pruebas | Creación de una prueba y su infraestructura con permisos incorrectos | Sistema | Operación normal
+ID | CON002 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Administrador de pruebas | Creación de una prueba y su infraestructura con permisos incorrectos | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 Notificar al administrador de la prueba el error | Debe suceder en menos de 10 minutos |   |  
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | CON003 | Versión | 1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Empresa | Enviar información de los recursos de un proyecto | Sistema | Operación normal
+ID | CON003 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Empresa | Enviar información de los recursos de un proyecto | Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
 Solo la empresa autorizada puede ver su contenido | Debe suceder el 100% de las veces |   |  
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
+ID | CON004 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Empresa | Consultar la información de los proyectos registrados | Sistema | Operación normal |
+Respuesta | Medida de la Respuesta |   |  
+Solo la empresa autorizada puede visualizarlos. | Debe suceder el 100% de las veces |
