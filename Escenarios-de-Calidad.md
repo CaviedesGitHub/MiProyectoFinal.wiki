@@ -19,7 +19,12 @@ Motor de Emparejamiento | Produce tres respuestas erróneas consecutivas | El Si
 Respuesta | Medida de la Respuesta |   |  
 Se activa el componente alterno y se remueve el componente en falla. | Esto debe ocurrir el 100% de las veces |   |  
 
-
+ID | DIS004 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Motor de Emparejamiento | Produce una respuesta errónea | El Sistema | Operación normal |
+Respuesta | Medida de la Respuesta |   |  
+El sistema enmascara el error y sigue funcionando con normalidad | Esto debe suceder el 100% de las veces |   |  
 
 
 | ID| Atributo de calidad |Escenario |
