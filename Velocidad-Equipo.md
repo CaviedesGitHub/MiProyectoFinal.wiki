@@ -15,7 +15,7 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | Titulo | Registro   de un Candidato |
 | Descripción |  |
 | Puntos   de Historia de Usuario asignados a la historia | 5 |
-| Sumatoria   de Horas | 12 |
+| Sumatoria   de Horas | 8 |
    
 
 | Actividades | -- | -- |
@@ -23,18 +23,18 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | ID | Descripción | Estimación de Horas |
 | 1 | Refinamiento   del Diseño | 1 |
 | 2 | Configuración   base de datos en la nube | 0,5 |
-| 3 | Desarrollo   del componente | 4 |
+| 3 | Desarrollo   del componente | 2 |
 | 4 | Despliegue   del backend en Elastic BeanStalk | 0,5 |
 | 5 | Pruebas   unitarias | 1 |
-| 6 | Creación   del frontend en angular | 3 |
-| 7 | Pruebas   de integración | 2 |
+| 6 | Creación   del frontend en angular | 2 |
+| 7 | Pruebas   de integración | 1 |
 | 8 |   |   |
 | 9 |   |   |
 | 10 |   |   |
 
 #Horas x Punto de Historia = Nro de Horas para completar Historia Base / Puntos de Historia de la Historia Base.   
-#Horas x Punto de Historia = 12 / 5   
-#Horas x Punto de Historia = 2,4 Horas = 3 horas
+#Horas x Punto de Historia = 8 / 5   
+#Horas x Punto de Historia = 1,6 Horas = 2 horas
 
 ### Cálculo de la Velocidad del Equipo (Puntos de Historia de Usuario por Sprint)   
 Sprint de 2 semanas   
@@ -45,17 +45,19 @@ Integrante | Dedicación | %Efectividad | Horas Efectivas x Sprint
 -- | -- | -- | --
 Jhony Toro | 100% | 90 | 21,6
 Luis Edo Padilla | 100% | 90 | 21,6
-Horas efectivas del equipo por   sprint | | |43,2
+Luis Edo Padilla(2) | 100% | 90 | 21,6
+Luis Edo Padilla(3) | 100% | 90 | 21,6
+Horas efectivas del equipo por   sprint | | |86,4
 
 Velocidad = Horas Efectivas del equipo por sprint / #Horas/PHU   
-Velocidad = 43 / 3   
-Velocidad = 14,3 = 14 puntos de HU por Sprint   
+Velocidad = 86 / 2   
+Velocidad = 43 = 43 puntos de HU por Sprint   
 
 ### Calcular el Número de Sprint que se necesitan para completar todo el backlog   
 #Sprint = Total de puntos de usuario del Backlog / Velocidad del Equipo   
 
 Este es un dato aproximado del momento.   
-#Sprint = 180 /14 = 12,8 = 13 sprints
+#Sprint = 305 /43 = 7,0 = 7 sprints
 
 
 
