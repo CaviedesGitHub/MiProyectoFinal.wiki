@@ -28,9 +28,9 @@ Se detecta el componente en falla y se remueve satisfactoriamente | Esto debe oc
 ID | DIS005 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Motor de Emparejamiento | Produce tres respuestas erróneas consecutivas | El Sistema | Operación normal |
+Motor de Emparejamiento | Produce una respuesta errónea | El Sistema | Operación normal |
 Respuesta | Medida de la Respuesta |   |  
-Se detecta el componente en falla y se remueve satisfactoriamente | Esto debe ocurrir el 100% de las veces |   |  
+El sistema debe reintentar obtener una respuesta correcta por lo menos 3 veces | Esto debe suceder el 100% de las veces |
 
 ID | ESC001 | Versión | 1 |
 -- | -- | -- | -- |
