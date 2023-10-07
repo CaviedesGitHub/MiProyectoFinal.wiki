@@ -1,5 +1,19 @@
 [Restricciones de negocio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Restricciones#restricciones-de-negocio)
 Restricción 1	
+| Column 1 | Column 2 | Column 3 |
+|----------|----------|----------|
+| Row 1    | Cell 2   | Cell 3   |
+| Row 2    | Cell 5   | Cell 6   |
+| Row 3    | Cell 8   | Cell 9   |
+
+| Column 1 | Column 2 | Column 3 |
+|----------|----------|----------|
+| Descripción de la restricción    | Cell 2   | Cell 3   |
+| Usuario que expresa esta restricción    | Cell 5   | Cell 6   |
+| Justificación para esta restricción    | Cell 8   | Cell 9   |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Cell 11  | Cell 12|
+
+
 Descripción de la restricción	El tiempo para realizar la arquitectura y el diseño de la solución deberá estar terminada en 8 semanas
 Usuario que expresa esta restricción	Restricción del curso
 Justificación para esta restricción	Es importante para lograr los objetivos de negocio planteados por ABC Jobs
