@@ -83,3 +83,18 @@ Los datos guardados corresponden a los digitados en el formulario de registro | 
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment-->
+
+ID | INT002 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Empresa | Guardar información de los recursos de un proyecto | Sistema | Operación normal
+Respuesta | Medida de la Respuesta |   |  
+Solo la empresa autorizada puede modificar su contenido | Debe suceder el 100% de las veces
+
+<!--EndFragment-->
+</body>
+</html>
+
