@@ -68,3 +68,6 @@ Nos permite aislar la conexión directa del cliente a los microservicios de la a
 ### Patrón Productor-Consumidor
 El patrón productor consumidor (producers/consumers) en un patrón de diseño que designa los procesos para ser productores de recursos, en nuestro caso, mensajes. O consumidores de los mismos.
 **Utilizare el patrón productor-consumidor para la comunicación asincrónica entre los componentes productores de mensajes "Pruebas técnicas" y "pruebas psicológicas y de idiomas" con el componente "Candidatos". Esto desacoplara los componentes involucrados y le permitirá escalar con más facilidad, al tiempo que mejora la disponibilidad del sistema y reduce la complejidad del desarrollo.** 
+
+### Patron MVVM
+Se caracteriza por tratar de desacoplar lo máximo posible la interfaz de usuario de la lógica de la aplicación.
