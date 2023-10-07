@@ -3,7 +3,7 @@
 [Home](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki)
 
 ## Definición
-* ![Acta de Constitucion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ActaConstitucion.pdf)
+* [Acta de Constitucion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ActaConstitucion.pdf)
 * [Épicas y features](https://proyecto-final-15.atlassian.net/jira/software/c/projects/AJ/boards/2/backlog)
 * [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
