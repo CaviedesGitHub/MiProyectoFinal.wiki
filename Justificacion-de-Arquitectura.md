@@ -1,8 +1,4 @@
-A continuación hacemos un desglose de cada vista que planteamos con su respectiva justificación, teniendo en cuenta:
-
-Estilo   
-Tácticas   
-Patrones   
+A continuación comento los estilos, tácticas y patrones utilizados en el diseño de la arquitectura.
 
 ## [Vista: Funcional](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Componentes)
 
@@ -64,49 +60,12 @@ la identificación biométrica proporcionan un medio para la autenticación. **E
 Autorizar significa asegurarse de que un actor autenticado tiene los derechos para acceder y modificar datos o servicios. Por lo general, este mecanismo se habilita mecanismos de control de acceso en un sistema. El control de acceso puede ser por actor o por clase de actor. Las clases
 de actores pueden definirse por grupos de actores, por roles de actores o por listas de individuos. **Esto lo implemento por el tipo de token generado por el microservicio Auth.**
 
-
 ## Patrones
 
-API Gateway: Nos permite aislar la conexión directa del cliente a los microservicios de la aplicación, logrando tener un control de orquestación y asegurando políticas de seguridad de los componentes antes de enviar toda la transacción. En el diagrama el componente API Gateway cumple esta función, junto con los componentes internos Orquestador, Validador, Autenticador y Autorizador.
+### Patrón CQRS: CQRS significa segregación de responsabilidades de comandos y consultas, un patrón que separa las operaciones de lectura y actualización de un almacén de datos. La implementación de CQRS en la aplicación puede maximizar el rendimiento, la escalabilidad y la seguridad.
+**Este patrón fue aplicado sobre el servicio "Perfiles" el cual va ser muy demandado por consultas que pueden afectar el rendimiento de los comandos y viceversa.**
 
-Intermediario o Broker: Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad, al tiempo que mejora la disponibilidad del sistema y reduce la complejidad del desarrollo. El Broker es el responsable de coordinar la comunicación (reenviar solicitudes & transmitir resultados o excepciones) entre el componente Pruebas y los componentes que se quieran comunicar con el.
+### Patrón API Gateway: Nos permite aislar la conexión directa del cliente a los microservicios de la aplicación, logrando tener un control de orquestación y asegurando políticas de seguridad de los componentes antes de enviar toda la transacción. 
 
-[Vista: Despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#vista-despliegue)
-[Modelo despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_despliegue)
-
-[Estilo: N-Niveles, Componente Conector y Asignación](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#estilo-n-niveles-componente-conector-y-asignaci%C3%B3n)
-[Tácticas:](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#t%C3%A1cticas-1)
-Incremento de recursos: Buscamos incrementar la capacidad de procesamiento de la infraestructura cuando se requiera mediante el uso de hilos que nos permitan trabajar en paralelo, esta táctica es importante para favorecer el procesamiento de pruebas de aspirantes.
-
-Reducir el tamaño de los módulos: Buscamos hacer componentes más pequeños con el fin de la modificar los componentes ya existentes, esto favorece el agregar o modificar pruebas y nuevos algoritmos.
-
-[Patrones:](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patrones-1)
-Alta cohesión: Buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes.
-
-Bajo acoplamiento: Mediante el uso del bróker buscamos tener comunicación asíncrona dentro del proceso esto ayuda a un bajo acoplamiento.
-
-Única responsabilidad: Cada componente se encarga de una sola parte de la funcionalidad del software.
-
-Fachada: Nos permite mediante un Api Gateway administrar el acceso a los microservicios del negocio.
-
-Subcriptor-Publicador: Para el microservicio Pruebas se escogió el patrón Publicador/Suscriptor, es un tipo de comunicación asíncrono y escalable que separa los microservicios que producen mensajes de los servicios que los procesan. En este caso El microservicio Pruebas va a recibir mensajes que procesara y luego publicara su respuesta. Los mensajes que recibe incluyen la respuesta a una pregunta de un examen en ejecución, la solicitud de comenzar una prueba y otras. Los mensajes que publica incluyen la respuesta de cierto nivel de complejidad seleccionada, el resultado de un examen entre otras.
-
-[Vista: Información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#vista-informaci%C3%B3n)
-[Modelo de información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
-
-[Estilo: N-Niveles](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#estilo-n-niveles)
-[Patrones:](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patrones-2)
-[Patrón 1: Cohesión](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patr%C3%B3n-1-cohesi%C3%B3n)
-En un sistema altamente cohesionado, las funciones relacionadas se agrupan, lo que da lugar a diseños más sencillos y menos propensos a errores. Un sistema diseñado e implementado de forma coherente es mucho más fácil de construir, probar, operar y evolucionar que uno con muchas incoherencias accidentales.
-
-[Patrón 2: Acoplamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patr%C3%B3n-2-acoplamiento)
-Los sistemas poco acoplados suelen ser más fáciles de construir, mantener y mejorar, pero pueden perder eficacia en comparación con un enfoque monolítico.
-
-[Patrón 3: Consistencia](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patr%C3%B3n-3-consistencia)
-Un sistema diseñado e implantado consistentemente es mucho más fácil de construir, probar, operar que uno con mucha inconsistencia accidental.
-
-[Patrón 4: Única Responsabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patr%C3%B3n-4-%C3%BAnica-responsabilidad)
-Una alta separación da lugar a un sistema más fácil de construir, mantener y mejorar, pero puede afectar negativamente al rendimiento y la escalabilidad en comparación con un enfoque monolítico.
-
-[Patrón 5: Simplicidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura#patr%C3%B3n-5-simplicidad)
-La complejidad hace que los sistemas sean difíciles y caros de construir, comprender, operar y evolucionar, pero un enfoque simplista puede no cumplir los requisitos de un sistema sofisticado.
+### Patrón Productor-Consumidor: El patrón productor consumidor (producers/consumers) en un patrón de diseño que designa los procesos para ser productores de recursos, en nuestro caso, mensajes. O consumidores de los mismos.
+**Utilizare el patrón productor-consumidor para la comunicación asincrónica entre los componentes productores de mensajes "Pruebas técnicas" y "pruebas psicológicas y de idiomas" con el componente "Candidatos". Esto desacoplara los componentes involucrados y le permitirá escalar con más facilidad, al tiempo que mejora la disponibilidad del sistema y reduce la complejidad del desarrollo.** 
