@@ -18,3 +18,11 @@
 ### [Priorización Escenarios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Priorizacion-Escenarios)
 ### [ASR's](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/ASR)
 ### [Historias de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Historias-Arquitectura)
+
+# Historias de Usuario
+### [Velocidad del Equipo]()
+### [Historias de Usuario]()
+
+# Documento de Pruebas
+### [Documento de Pruebas]()
+
