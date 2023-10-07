@@ -14,5 +14,8 @@ La valoración de escenarios se hace por una pareja de estimaciones. Las estimac
 5. ESC002 (A,A)
 6. FAM001 (A,A)
 7. FAM002 (A,A)
+8. DIS004 (A,M)
+9. LAT001 (A,M)
+10. CON002 (A,M)
 
 
