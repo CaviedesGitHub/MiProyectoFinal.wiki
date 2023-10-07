@@ -11,7 +11,8 @@ Restricción 1
 | Descripción de la restricción    | Cell 2   | Cell 3   |
 | Usuario que expresa esta restricción    | Cell 5   | Cell 6   |
 | Justificación para esta restricción    | Cell 8   | Cell 9   |
-| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Cell 11  | Cell 12|
+| Cómo considera que pueda afectar la   
+arquitectura del sistema esta restricción | Cell 11  | Cell 12|
 
 
 Descripción de la restricción	El tiempo para realizar la arquitectura y el diseño de la solución deberá estar terminada en 8 semanas
