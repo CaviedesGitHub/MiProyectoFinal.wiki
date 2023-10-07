@@ -20,7 +20,7 @@
 ### [Historias de Arquitectura](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Historias-Arquitectura)
 
 # Historias de Usuario
-### [Velocidad del Equipo]()
+### [Velocidad del Equipo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocidad-Equipo)
 ### [Historias de Usuario]()
 
 # Estrategia de Pruebas
