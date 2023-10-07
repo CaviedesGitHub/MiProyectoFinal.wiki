@@ -98,3 +98,17 @@ Solo la empresa autorizada puede modificar su contenido | Debe suceder el 100% d
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment-->
+
+ID | INT003 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Candidato | Registrar las respuestas de las pruebas técnicas y psicológicas | Sistema | Operación normal
+Respuesta | Medida de la Respuesta |   |  
+Únicamente el motor calcula la calificación y guarda los resultados correctamente. | Debe suceder el 100% de las veces
+
+<!--EndFragment-->
+</body>
+</html>
