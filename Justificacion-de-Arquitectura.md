@@ -18,17 +18,17 @@ La arquitectura de microservicios es un método de desarrollo de aplicaciones so
 Los microservicios elegidos para la aplicación son: Empresas, Candidatos, Perfiles, Proceso de Selección, Motor de Emparejamiento, Pruebas Técnicas, pruebas Psicológicas y de Idioma.
 
 ## Tácticas
-### Táctica Votación por Replicación   
+### Táctica Disponibilidad: Votación por Replicación   
 La realización más común de esta táctica se conoce como triple redundancia modular (TMR), que emplea tres componentes que hacen lo mismo, cada uno de los cuales recibe entradas idénticas, y envía su salida a la lógica de votación, utilizada para detectar cualquier incoherencia entre los tres estados de salida. Ante una incoherencia, el votante informa de un fallo. También debe decidir qué salida utilizar. Puede la regla de la mayoría, o elegir una media calculada de los resultados dispares. Esta táctica depende en gran medida de la lógica de la votación, que suele ser simple, rigurosamente revisada y probada para que la probabilidad de error sea baja.
 - La replicación es la forma más sencilla de votación; en este caso, los componentes son clones exactos unos de otros.
 Tener múltiples copias de componentes idénticos puede ser eficaz para protegerse contra fallos aleatorios del hardware, pero no puede proteger contra errores de diseño o implementación, en el hardware o en el software, porque no hay forma de evitarlos.
 Esta táctica es aplicable al motor de emparejamiento, ya que la respuesta de este proceso es muy importante se quieren evitar errores y si ocurren poder enmascararlos e informarlos.
 
-### Táctica Tratamiento de Excepciones
+### Táctica Disponibilidad: Tratamiento de Excepciones
 Una vez detectada una excepción, el sistema debe manejarla de alguna manera. Lo más fácil que puede hacer es simplemente bloquearse, pero, por supuesto, eso es una idea terrible desde el punto de vista de la disponibilidad, la usabilidad, la posibilidad de realizar pruebas y el simple sentido común. Hay posibilidades mucho más productivas. El mecanismo empleado para la gestión de excepciones depende en gran medida del entorno de programación empleado, desde simples códigos de retorno de función (códigos de error) hasta el uso de clases de excepción que contienen información útil en caso de fallo, como el nombre de la excepción lanzada, el origen de la excepción y la causa de la excepción lanzada. El software puede utilizar esta información para enmascarar el fallo, normalmente corrigiendo la causa de la excepción y reintentando la operación.
 Esta táctica se utiliza con el código que utiliza un objeto futuro que espera la respuesta de uno de los motores de emparejamiento-
 
-### Táctica Reintentar
+### Táctica Disponibilidad: Reintentar
 La táctica de reintento asume que el fallo que causó el fallo es transitorio y que reintentar la operación puede llevar al éxito. Esta táctica se utiliza en redes y en granjas de servidores donde los fallos son esperados y habituales. Debe haber un límite en el número de reintentos que se intentan antes de que se declare un fallo permanente. Esta táctica se utiliza cuando se intenta 3 veces obtener una respuesta correcta del motor de emparejamiento.
 
 
