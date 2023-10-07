@@ -26,63 +26,32 @@ Esta táctica es aplicable al motor de emparejamiento, ya que la respuesta de es
 
 ### Táctica Disponibilidad: Tratamiento de Excepciones
 Una vez detectada una excepción, el sistema debe manejarla de alguna manera. Lo más fácil que puede hacer es simplemente bloquearse, pero, por supuesto, eso es una idea terrible desde el punto de vista de la disponibilidad, la usabilidad, la posibilidad de realizar pruebas y el simple sentido común. Hay posibilidades mucho más productivas. El mecanismo empleado para la gestión de excepciones depende en gran medida del entorno de programación empleado, desde simples códigos de retorno de función (códigos de error) hasta el uso de clases de excepción que contienen información útil en caso de fallo, como el nombre de la excepción lanzada, el origen de la excepción y la causa de la excepción lanzada. El software puede utilizar esta información para enmascarar el fallo, normalmente corrigiendo la causa de la excepción y reintentando la operación.
-Esta táctica se utiliza con el código que utiliza un objeto futuro que espera la respuesta de uno de los motores de emparejamiento-
+**Esta táctica se utiliza con el código que utiliza un objeto futuro que espera la respuesta de uno de los motores de emparejamiento.**
 
 ### Táctica Disponibilidad: Reintentar
-La táctica de reintento asume que el fallo que causó el fallo es transitorio y que reintentar la operación puede llevar al éxito. Esta táctica se utiliza en redes y en granjas de servidores donde los fallos son esperados y habituales. Debe haber un límite en el número de reintentos que se intentan antes de que se declare un fallo permanente. Esta táctica se utiliza cuando se intenta 3 veces obtener una respuesta correcta del motor de emparejamiento.
+La táctica de reintento asume que el fallo que causó el fallo es transitorio y que reintentar la operación puede llevar al éxito. Esta táctica se utiliza en redes y en granjas de servidores donde los fallos son esperados y habituales. Debe haber un límite en el número de reintentos que se intentan antes de que se declare un fallo permanente. **Esta táctica se utiliza cuando se intenta 3 veces obtener una respuesta correcta del motor de emparejamiento.**
 
 ### Táctica de Modificabilidad: Reducir el tamaño de un módulo (Dividir el modulo)
-Si el módulo que se está modificando incluye una gran cantidad de capacidades, los costes de modificación serán probablemente elevados. Refinar el módulo en varios módulos más pequeños debería reducir el coste medio de futuras modificaciones. Esta táctica se cumple de dos maneras: con la división por capas(tiers) y por supuesto con la división en microservicios.
+Si el módulo que se está modificando incluye una gran cantidad de capacidades, los costes de modificación serán probablemente elevados. Refinar el módulo en varios módulos más pequeños debería reducir el coste medio de futuras modificaciones. **Esta táctica se cumple de dos maneras: con la división por capas(tiers) y por supuesto con la división en microservicios.**
 
 ### Táctica de Modificabilidad: Aumentar la cohesión (Aumentar la coherencia semántica)
 Varias tácticas implican trasladar responsabilidades de un módulo a otro. El objetivo de trasladar una responsabilidad de un módulo a otro es reducir la probabilidad de que los efectos secundarios de un cambio afecten a otras responsabilidades del módulo original.   
 
 Si las responsabilidades A y B de un módulo no sirven para lo mismo deben colocarse en módulos diferentes. Esto puede implicar la creación de un nuevo módulo o trasladar una responsabilidad a un módulo existente. Un método para identificar las responsabilidades que deben trasladarse consiste en formular hipótesis sobre los cambios probables que afectan a un módulo. Si algunas responsabilidades no se ven afectadas por estos cambios, es probable que deban eliminarse de este modulo.
 
-Esta táctica también es aplicada cuando dividimos la app en microservicios, cada microservicio va tener responsabilidades que esten relacionadas entre si.
+**Esta táctica también es aplicada cuando dividimos la app en microservicios, cada microservicio va tener responsabilidades que esten relacionadas entre si.**
 
 ### Táctica de Modificabilidad: Reducir el acoplamiento (Encapsular)
 La encapsulación introduce una interfaz explícita en un módulo. Esta interfaz incluye una interfaz de programación de aplicaciones (API) y sus responsabilidades asociadas, como "realizar una transformación sintáctica de un parámetro de entrada a una representación interna". Quizás la táctica de modificabilidad más común, la encapsulación reduce la probabilidad de que un cambio en un módulo se propague a otros módulos.
 Los puntos fuertes del acoplamiento que antes iban al módulo ahora van a la interfaz del módulo. Sin embargo, estos puntos fuertes se reducen porque la interfaz limita las formas en que las responsabilidades externas pueden interactuar con el módulo.   
-Esta táctica también es aplicada por los microservicios al ofrecer un api para comunicarse con el mundo exterior.
+**Esta táctica también es aplicada por los microservicios al ofrecer un api para comunicarse con el mundo exterior.**
 
 ### Táctica de Modificabilidad: Reducir el acoplamiento (Utilice un intermediario para romper una dependencia)
 Utilizar un intermediario rompe una dependencia. Dada una dependencia entre la responsabilidad A y
 responsabilidad B (por ejemplo, para llevar a cabo A primero hay que llevar a cabo B), la dependencia puede romperse utilizando un intermediario.
 El tipo de intermediario depende del tipo de dependencia. Por ejemplo, un intermediario de publicación-suscripción eliminará el conocimiento del productor de datos de sus consumidores. Lo mismo ocurre con un repositorio de datos compartido, que separa a los lectores de un dato de los escritores de ese dato. En una arquitectura orientada a servicios, en la que los servicios se descubren entre sí mediante búsquedas dinámicas, el servicio de directorio es un elemento clave.   
-Esta táctica la utilice entre los microservicios "Pruebas técnicas" y "Pruebas psicológicas y de Idiomas " que son productores de mensajes para el microservicio "Candidatos" que los consume por medio de una cola.
+**Esta táctica la utilice entre los microservicios "Pruebas técnicas" y "Pruebas psicológicas y de Idiomas " que son productores de mensajes para el microservicio "Candidatos" que los consume por medio de una cola.**
 
-
-Use an intermediary breaks a dependency. Given a dependency between responsibility A and
-responsibility B (for example, carrying out A first requires carrying out B), the dependency can be
-broken by using an intermediary. The type of intermediary depends on the type of dependency. For
-example, a publish-subscribe intermediary will remove the data producer’s knowledge of its
-consumers. So will a shared data repository, which separates readers of a piece of data from writers
-of that data. In a service-oriented architecture in which services discover each other by dynamic
-lookup, the directory service is an intermediary
-
-Use an intermediary breaks a dependency. Given a dependency between responsibility A and
-responsibility B (for example, carrying out A first requires carrying out B), the dependency can be
-broken by using an intermediary. The type of intermediary depends on the type of dependency. For
-example, a publish-subscribe intermediary will remove the data producer’s knowledge of its
-consumers. So will a shared data repository, which separates readers of a piece of data from writers
-of that data. In a service-oriented architecture in which services discover each other by dynamic
-lookup, the directory service is an intermediary
-
-- Aumentar la coherencia semántica. Si las responsabilidades A y B de un módulo no sirven para lo mismo
-deben colocarse en módulos diferentes. Esto puede implicar la creación de un nuevo módulo o
-trasladar una responsabilidad a un módulo existente. Un método para identificar las responsabilidades
-que deben trasladarse consiste en formular hipótesis sobre los cambios probables que afectan a un módulo. Si algunas responsabilidades no
-Si algunas responsabilidades no se ven afectadas por estos cambios, es probable que deban eliminarse.
-Reducir el acoplamiento
-Ahora pasamos a las tácticas que reducen el acoplamiento entre módulos.
-- Encapsular. La encapsulación introduce una interfaz explícita en un módulo. Esta interfaz incluye una
-interfaz de programación de aplicaciones (API) y sus responsabilidades asociadas, como "realizar una
-transformación sintáctica de un parámetro de entrada a una representación interna". Quizás la táctica de
-táctica de modificabilidad más común, la encapsulación reduce la probabilidad de que un cambio en un módulo se propague a otros módulos.
-se propague a otros módulos. Los puntos fuertes del acoplamiento que antes iban al módulo ahora van a
-la interfaz del módulo. Sin embargo, estos puntos fuertes se reducen porque la interfaz limita las formas en que las responsabilidades externas pueden interactuar con el módulo.
-formas en que las responsabilidades externas pueden interactuar con el módulo (quizás a través de una
 
 
 Detectar los ataques: Verificar la integridad de los mensajes que se envían a cada microservicio, el uso del HASH de sha256, en las propiedades del mensaje, para identificar que no ha cambiado y que se trata del mismo mensaje sin alteraciones y así determinar que los datos que se envían permitirán o no guardarse o actualizarse en la base de datos. En el diagrama tenemos los componentes Pruebas, Empresas, Entrevistas y Desempeño, cada uno de los cuales internamente implementan los componentes Token y Validacion, encargados de verificar la integridad de los mensajes recibidos.
