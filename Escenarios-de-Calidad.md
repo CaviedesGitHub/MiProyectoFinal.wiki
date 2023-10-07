@@ -61,4 +61,10 @@ Candidato | Responde correctamente a una pregunta | El Sistema | Operación norm
 Respuesta | Medida de la Respuesta |   |  
 Se recalcula el nivel de dificultad de la siguiente pregunta correctamente. | Debe ocurrir en menos 0.5 segundos |   |  
 
+ID | LAT002 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Un Candidato | Responde una pregunta | Sistema | Operación normal |
+Respuesta | Medida de la Respuesta |   |  
+La pregunta se evalúa satisfactoriamente. | Debe realizarse en menos de 0.3 segundos. |   |  
 
