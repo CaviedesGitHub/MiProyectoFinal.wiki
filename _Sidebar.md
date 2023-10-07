@@ -3,7 +3,7 @@
 [Home](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki)
 
 ## Definición
-* [Acta de Constitucion](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%201/Acta-de-Constitucion.pdf?csf=1&web=1&e=PJ27re)
+* [Acta de Constitucion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ActaConstitucion.pdf)
 * [Épicas y features](https://proyecto-final-15.atlassian.net/jira/software/c/projects/AJ/boards/2/backlog)
 * [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
