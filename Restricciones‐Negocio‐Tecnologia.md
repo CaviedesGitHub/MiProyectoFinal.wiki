@@ -7,8 +7,8 @@
 | Justificación para esta restricción    | Es importante para lograr los objetivos de negocio planteados por ABC Jobs   | 
 | Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El detalle debe ser mayor en los puntos a trabajar en el MVP, mientras que los otros puede ser diseñados de una forma más general | 
 
-| Restricción 2 |  | 
-|----------|----------|
+| Restricción 2                                 |  | 
+|-----------------------------------------------|----------|
 | Descripción de la restricción    | El tiempo para realizar el desarrollo e implementación de la solución deberá estar terminada en 8 semanas | 
 | Usuario que expresa esta restricción    | Restricción del curso   | 
 | Justificación para esta restricción    | Es importante para lograr los objetivos de negocio planteados por ABC Jobs   | 
