@@ -127,3 +127,18 @@ Realizar modificación exitosamente | Debe suceder en máximo 2 horas |   |  
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+ID | FAM002 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Desarrollador | Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos | Componente de Pruebas Practicas | Tiempo de desarrollo
+Respuesta | Medida de la Respuesta |   |  
+El tipo de prueba es implementada correctamente. | Debe suceder en máximo 1 hora |   |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
