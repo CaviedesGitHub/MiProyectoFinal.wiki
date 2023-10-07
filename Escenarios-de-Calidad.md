@@ -112,3 +112,18 @@ Respuesta | Medida de la Respuesta |   |  
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+ID | FAM001 | Versión | 1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Desarrollador | Adicionar o cambiar nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos | Componente Clasificación de Candidatos | Tiempo de desarrollo.
+Respuesta | Medida de la Respuesta |   |  
+Realizar modificación exitosamente | Debe suceder en máximo 2 horas |   |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
