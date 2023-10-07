@@ -23,6 +23,6 @@
 ### [Velocidad del Equipo]()
 ### [Historias de Usuario]()
 
-# Documento de Pruebas
-### [Documento de Pruebas]()
+# Estrategia de Pruebas
+### [Estrategia de Pruebas]()
 
