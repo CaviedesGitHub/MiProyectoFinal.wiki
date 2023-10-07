@@ -32,4 +32,13 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | 9 |   |   |
 | 10 |   |   |
 
+#Horas x Punto de Historia = Nro de Horas para completar Historia Base / Puntos de Historia de la Historia Base.
+#Horas x Punto de Historia = 12 / 5
+#Horas x Punto de Historia = 2,4 Horas = 3 horas
+
+Cálculo de la Velocidad del Equipo (Puntos de Historia de Usuario por Sprint)
+Sprint de 2 semanas
+12 horas por semana
+24 horas por sprint
+
 
