@@ -21,18 +21,15 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | Actividades | -- | -- |
 | -- | -- | -- |
 | ID | Descripción | Estimación de Horas |
-| 1 | Diseño Pantalla | 1 |
+| 1 | Diseño Pantalla | 0,4 |
 | 2 | Implementación frontend en angular | 2 |
-| 2 | Diseño de la tabla | 0,5 |
-| 2 | Diseño del Api | 0,5 |
-| 2 | Implementación del backend | 0,5 |
-| 3 | Desarrollo   del componente | 1 |
-| 4 | Despliegue   del backend en ElasticBeanStalk | 0,5 |
+| 3 | Diseño del Api | 0,6 |
+| 4 | Implementación del backend | 2 |
 | 5 | Pruebas unitarias escritas y comprobadas| 1 |
-| 7 | Pruebas de integración | 0,5 |
-| 8 | Entrega y Despliegue continuo sin errores| 0,5 |
+| 6 | Pruebas de integración | 0,5 |
+| 7 | Entrega y Despliegue continuo sin errores| 0,5 |
+| 8 |   |   |
 | 9 |   |   |
-| 10 |   |   |
 
 #Horas x Punto de Historia = Nro de Horas para completar Historia Base / Puntos de Historia de la Historia Base.   
 #Horas x Punto de Historia = 7 / 5   
