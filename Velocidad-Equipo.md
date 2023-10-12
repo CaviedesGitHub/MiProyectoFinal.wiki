@@ -21,14 +21,14 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | Actividades | -- | -- |
 | -- | -- | -- |
 | ID | Descripción | Estimación de Horas |
-| 1 | Refinamiento   del Diseño | 1 |
-| 2 | Configuración   base de datos en la nube | 0,5 |
+| 1 | Refinamiento  del Diseño | 1 |
+| 2 | Configuración  base de datos en la nube | 0,5 |
 | 3 | Desarrollo   del componente | 1 |
 | 4 | Despliegue   del backend en Elastic BeanStalk | 0,5 |
-| 5 | Pruebas   unitarias | 1 |
-| 6 | Creación   del frontend en angular | 2 |
-| 7 | Pruebas   de integración | 1 |
-| 8 |   |   |
+| 5 | Pruebas   unitarias escritas y comprobadas| 1 |
+| 6 | Impolementacion frontend en angular | 2 |
+| 7 | Pruebas de integración | 0,5 |
+| 8 |  Entrega y Despliegue continuo | 0,5 |
 | 9 |   |   |
 | 10 |   |   |
 
