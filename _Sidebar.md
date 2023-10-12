@@ -4,7 +4,7 @@
 
 ## Definición
 * [Acta de Constitucion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ActaConstitucion.pdf)
-* [Épicas y features](https://proyecto-final-15.atlassian.net/jira/software/c/projects/AJ/boards/2/backlog)
+* [Épicas y features](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
 * [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 ## Objetivos y Restricciones
@@ -30,7 +30,7 @@
 
 ## Historias de Usuario
 * [Velocidad del Equipo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocidad-Equipo)
-* [Historias de Usuario](https://proyecto-final-15.atlassian.net/jira/software/c/projects/AJ/boards/2/backlog)
+* [Historias de Usuario](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
 
 ## Estrategia de Pruebas
 * [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-RefinadaSemana5.docx)
