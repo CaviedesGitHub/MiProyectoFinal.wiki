@@ -21,7 +21,7 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | Actividades | -- | -- |
 | -- | -- | -- |
 | ID | Descripción | Estimación de Horas |
-| 1 | Diseño Pantalla | 0,4 |
+| 1 | Implementar Diseño Pantalla | 0,4 |
 | 2 | Implementación frontend en angular | 2 |
 | 3 | Diseño del Api | 0,6 |
 | 4 | Implementación del backend | 2 |
