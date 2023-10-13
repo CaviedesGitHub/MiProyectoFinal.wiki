@@ -5,7 +5,7 @@
 * [Sprint Backlog y asignación por integrante](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
 * [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits-y-PullRequests)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia-Versionamiento)
-* [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Pruebas)
+* [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas)
    
 ### Evidencias de avance semanal 
 * [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart) 
