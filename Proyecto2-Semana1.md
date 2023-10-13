@@ -1,10 +1,7 @@
 # Evidencias   
 
 ### Configuración del ambiente de trabajo DevOps
-* Parametrización de integración continua / despliegue continuo  
-
-[Parametrización de integración continua / despliegue continuo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Parametros-Devops)
-
+* [Parametrización de integración continua / despliegue continuo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Parametros-Devops)
 * [Sprint Backlog y asignación por integrante](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
 * Commits / pullrequest  
 * Flujo de trabajo y estrategia de versionamiento 
