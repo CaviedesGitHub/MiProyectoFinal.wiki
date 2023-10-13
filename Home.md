@@ -12,8 +12,8 @@
 En el lado derecho se encuentran todos los elementos que hacen parte de la documentación del proyecto, estos se actualizan cada semana según los criterios que correspondan en cada una. Algunos elementos se redireccionan a herramientas externas como Jira, One Drive u otros. 
 
 ## Entregables   
-**- [Proyecto2 Semana1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Proyecto2-Semana1)**
-**- [Propuesta Personal](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Propuesta-Personal)**
+**- [Proyecto2 Semana1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Proyecto2-Semana1)**   
+**- [Propuesta Personal](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Propuesta-Personal)**   
 - [Entregable Semana 1](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_1)
 - [Entregable Semana 2](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_2)
 - [Entregable Semana 3](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_3)
