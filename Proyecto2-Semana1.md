@@ -7,12 +7,12 @@
 * Flujo de trabajo y estrategia de versionamiento 
 * Ejecución de pruebas   
    
-## Evidencias de avance semanal 
-### Burndown chart 
-### Velocity chart 
-### Value chart 
+### Evidencias de avance semanal 
+* Burndown chart 
+* Velocity chart 
+* Value chart 
 
 
-## Tablero del Proyecto 
+### Tablero del Proyecto 
 
-## Vídeo con evidencias 
+### Vídeo con evidencias 
