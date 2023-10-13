@@ -1,6 +1,6 @@
 ## NOTA
 El servicio elegido para el despliegue de los microservicios fue Elasticbeanstalk, esta plataforma en la cuenta AWS gratuita que estoy usando no me ha dejado subir mas de cinco microservicios en sus respectivos entornos. Me informa de un error en el numero de maquinas ec2. Por tal razón la solución adoptada fue la de crear una segunda cuenta gratuita y colocar otros 5 microservicios ahí.
-La comunicación que es necesaria entre los microservicios sigue igual. los cambios en la arquitectura son mostrados aquí:
+La comunicación que es necesaria entre los microservicios sigue igual. Los cambios en la arquitectura son mostrados aquí:
 
 ## Cuenta AWS 1
 
