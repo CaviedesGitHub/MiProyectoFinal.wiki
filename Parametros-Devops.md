@@ -1,10 +1,10 @@
 ## Cuenta AWS 1
 
-[Vista de Dominio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/repos.png)
-![Vista de Dominio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/repos.png)
+
 
 Evidencia Repos (CodeCommit)
-* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Dominio)
+* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/repos.png)
+* ![Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/repos.png)
 Evidencia Projectos de Compilacion (CodeBuild)
 * ![Evidencia Projectos de Compilación]()
 Evidencia Projectos de Compilacion (CodePipeline)
