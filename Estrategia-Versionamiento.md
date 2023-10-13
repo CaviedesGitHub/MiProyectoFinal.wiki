@@ -1,4 +1,5 @@
 La estrategia seleccionada en este proyecto es el Desarrollo basado en troncos o Trunk-based development. En esta estrategia solo va haber una rama principal o tronco donde los desarrolladores van hacer sus commits. Estos commits deben ser pequeños y frecuentes para ayudar a la CI/CD.   
+   
 La siguiente gráfica explica el proceso. Cada “C” verde es un commit, de cualquier desarrollador, que se hace sobre una rama principal o trunk. Existe in ingeniero de lanzamiento que selecciona uno de estos commit, las “C” en naranja y hace un commit, la “C” de azul a la rama reléase y de allí a producción.   
 
 [Trunk-based development](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Trunk.jpg)   
