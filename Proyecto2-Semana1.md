@@ -4,7 +4,7 @@
 * [Parametrización de integración continua / despliegue continuo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Parametros-Devops)
 * [Sprint Backlog y asignación por integrante](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
 * Commits / pullrequest  
-* Flujo de trabajo y estrategia de versionamiento 
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia-Versionamiento)
 * Ejecución de pruebas   
    
 ### Evidencias de avance semanal 
