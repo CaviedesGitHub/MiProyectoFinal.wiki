@@ -1,8 +1,8 @@
 ## Modelo de Despliegue
-[Vista de Despliegue Proyectado](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Despliegue3.jpg)   
+[Vista de Despliegue Proyectado](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue3.jpg)   
 La arquitectura realmente implementada hasta el momento de escribir esta pagina es la que se muestra mas adelante. Sin embargo creo que se puede mejorar porque dos de los componentes gateway-orquestador no son necesarios. Por lo tanto la arquitectura proyectada para antes de terminar el sprint1 es la siguiente:
    
-![Vista de Despliegue Real](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Despliegue3.jpg) 
+![Vista de Despliegue Real](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue3.jpg) 
 
 
 [Vista de Despliegue Real](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/DespliegueAWS.jpg)   
