@@ -17,4 +17,5 @@
 * [Tablero del Proyecto](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2)
 
 ### Vídeo con evidencias
-* Vídeo con evidencias
+* Vídeo con evidencias Wiki
+* Video evidencias VoiceThread
