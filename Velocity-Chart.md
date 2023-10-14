@@ -1,1 +1,2 @@
-ok
+* [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Velocity_chart.jpg)
+![Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Velocity_chart.jpg)
