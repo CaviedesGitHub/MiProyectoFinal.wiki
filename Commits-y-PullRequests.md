@@ -1,4 +1,4 @@
-Todos los commits los he realizado yo. Soy la única persona en el grupo 31. Aqui un ejemplo de commits hecho en el repositorio de candidatos:
+Todos los commits los he realizado yo. Soy la única persona en el grupo 31. Aquí un ejemplo de commits hecho en el repositorio de candidatos:
 
 Como se puede ver los commits que están al tope de esta lista tienen el mismo mensaje, porque estaba luchando por encontrar la sintaxis correcta del shell de linux para que me aceptara la condición del porcentaje de cobertura.
 
