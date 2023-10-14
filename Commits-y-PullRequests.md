@@ -1,5 +1,9 @@
 Todos los commits los he realizado yo. Soy la única persona en el grupo 31. Aqui un ejemplo de commits hecho en el repositorio de candidatos:
 
+Como se puede ver los commits que están al tope de esta lista tienen el mismo mensaje, porque estaba luchando por encontrar la sintaxis correcta del shell de linux para que me aceptara la condición del porcentaje de cobertura.
+
+### Lista ejemplo de commits realizados, en esta caso repositorio candidato
+
 commit a53bd69265cc3e82ce76f9c619f45486f0578957
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sat Oct 14 06:58:39 2023 -0500
@@ -156,4 +160,3 @@ Date:   Wed Oct 11 06:26:23 2023 -0500
 
     Initial commit
 
-Como se puede ver los commits que están al tope de esta lista tienen el mismo mensaje, porque estaba luchando por encontrar la sintaxis correcta del shell de linux para que me aceptara la condición del porcentaje de cobertura.
