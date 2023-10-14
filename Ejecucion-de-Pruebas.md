@@ -10,7 +10,7 @@ También he avanzado en las pruebas de integración del backend que se vaya cons
 [parte config](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/parteconfig.png)
 ![parte config](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/parteconfig.png)
 
-En la gráfica anterior evidencia la configuración de una base de datos de prueba diferente de la de producción.
+La gráfica anterior evidencia, en la primea y la ultima fila la configuración de una base de datos de prueba diferente de la de producción.
 
 Las pruebas unitarias del frontend, objetivo no. 21, también serán tenidas en cuenta, sino que hasta ahora no se ha empezado el desarrollo del frontend. Por lo que también quedan de lado las pruebas exploratorias automatizadas con rippers y monkeys.
 
