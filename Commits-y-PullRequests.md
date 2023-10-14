@@ -1,1 +1,1 @@
-ok
+Todos los commits los he realizado yo. Soy la única persona en el grupo 31.
