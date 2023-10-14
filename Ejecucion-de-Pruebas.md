@@ -3,6 +3,8 @@ Hasta el momento de escribir esta pagina, las pruebas han estado enfocadas en el
 [buildspec yaml](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/buildspec.png)
 ![buildspec yaml](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/buildspec.png)
 
+Este código anterior esta configurado de tal manera que si el porcentaje de cobertura no alcanza el 95% se aborta el proceso y no se permite el despliegue. Se hace así porque la estrategia de versionamiento que utilizo es el desarrollo basado en una troncal o rama principal y en nuestro caso los commits van integrándose y desplegándose continuamente lo que me obliga a ser mas riguroso con las pruebas unitarias y de integración. Sin embargo como apenas el desarrollo esta comenzando este valor de porcentaje de cobertura de pruebas lo tengo en 40.
+
 También he avanzado en las pruebas de integración del backend que se vaya construyendo. Especialmente el objetivo 17, validar el emparejamiento de un perfil a una lista de candidatos. Estas pruebas van a ejecutarse sobre bases de datos diferentes, exclusivas para la ejecución de las pruebas de integración. Aquí una parte del archivo de configuración:
 
 [parte config](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/parteconfig.png)
