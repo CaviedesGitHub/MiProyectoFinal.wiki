@@ -1,2 +1,2 @@
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Value_chart.jpg)
-![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Value_chart.jpg)
+* [Business chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Business_chart.jpg)
+![Business chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Business_chart.jpg)
