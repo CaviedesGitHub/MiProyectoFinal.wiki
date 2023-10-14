@@ -1,2 +1,2 @@
-* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart.jpg)
-![Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart.jpg)
+* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart.jpg)
+![Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart.jpg)
