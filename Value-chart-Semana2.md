@@ -1,3 +1,6 @@
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Value_chart2.jpg)
+![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Value_chart2.jpg)
+
 Tuve un buen repunte en esta gráfica debido a la estructuración nueva de los puntos de valor(porque cambiaron los sprint) y al trabajo alcanzado en la segunda semana.
 
 ### Sprint1
