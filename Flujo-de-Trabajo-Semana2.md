@@ -47,6 +47,8 @@ En lo posible es deseable tener estas prácticas en el proyecto:
 
 Las practicas 4, 5 y 6 son para un equipo, pero es bueno saberlas.
 
+### SISTEMA DE VERSIONAMIENTO
+
 **VERSIONADO SEMANTICO**
 
 Para lanzar nuevas versiones de este proyecto de forma fácil y segura, evitando el infierno de las dependencias utilizaremos el sistema de versionado semántico. El cual se resume así:
