@@ -4,4 +4,4 @@
 |55%|Empresas.application.py |
 |34%|Perfiles.application.py |
 |72%|Validador.application.py |
-|65%|Gateway.application.py |
+|47%|Gateway.application.py |
