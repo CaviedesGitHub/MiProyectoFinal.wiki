@@ -1,4 +1,4 @@
-|semana1|semana1|semana2|semana2|semana3|semana3|semana4|semana4|semana5|semana5|semana6|semana6|semana7|semana7|
+|sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Real | Planeado |Real | Planeado |Real | Planeado |Real | Planeado |Real | Planeado |Real | Planeado |Real | Planeado |
+|Real | Plan |Real | Plan |Real | Plan |Real | Plan |Real | Plan |Real | Plan |Real | Plan |
 |13 | 28 |13 | 28 |13 | 28 |13 | 28 |13 | 28 |13 | 28 |13 | 28 |
