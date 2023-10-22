@@ -15,16 +15,16 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | Titulo | Registro   de un Candidato |
 | Descripción |  |
 | Puntos   de Historia de Usuario asignados a la historia | 5 |
-| Sumatoria   de Horas | 7 |
+| Sumatoria   de Horas | 6 |
    
 
 | Actividades | -- | -- |
 | -- | -- | -- |
 | ID | Descripción | Estimación de Horas |
-| 1 | Implementar Diseño Pantalla | 0,4 |
+| 1 | Implementar Diseño Pantalla | 0,2 |
 | 2 | Implementación frontend  | 2 |
-| 3 | Diseño del Api | 0,6 |
-| 4 | Implementación del backend | 2 |
+| 3 | Diseño del Api | 0,3 |
+| 4 | Implementación del backend | 1,5 |
 | 5 | Pruebas unitarias escritas y comprobadas| 1 |
 | 6 | Pruebas de integración | 0,5 |
 | 7 | Entrega y Despliegue continuo sin errores| 0,5 |
@@ -32,8 +32,8 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 | 9 |   |   |
 
 #Horas x Punto de Historia = Nro de Horas para completar Historia Base / Puntos de Historia de la Historia Base.   
-#Horas x Punto de Historia = 7 / 5   
-#Horas x Punto de Historia = 1,4 Horas 
+#Horas x Punto de Historia = 6 / 5   
+#Horas x Punto de Historia = 1,2 Horas 
 
 ### Cálculo de la Velocidad del Equipo (Puntos de Historia de Usuario por Sprint)   
 Sprint de 2 y 3 semanas   
@@ -46,8 +46,11 @@ Luis Edo Padilla | 100% | 90 | 10,8
 Horas efectivas del equipo por   sprint | | |10,8
 
 Velocidad = Horas Efectivas del equipo por semana / #Horas/PHU   
-Velocidad = 10,8 / 1,4   
-Velocidad = 7,7 = 7 puntos de HU por Semana
+Velocidad = 10,8 / 1,2   
+Velocidad = 9 puntos de HU por Semana
+
+18 puntos de HU en sprint de 2 semanas
+27 puntos de HU en sprint de 3 semanas
 
 
 
