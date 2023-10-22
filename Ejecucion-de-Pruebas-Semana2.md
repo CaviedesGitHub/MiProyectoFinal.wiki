@@ -1,4 +1,8 @@
-Documento Estrategia de Pruebas
+### Documento Estrategia de Pruebas
+
+Basicamente esta semana se realizaran pruebas unitarias y de integración de los componentes desarrollados: Auth, Empresas(incluye dominio proyectos y perfiles de proyectos), Perfiles, Validador y Gateway.
+
+Documento estrategia de Pruebas
 
 **Pruebas Componente Autorizador**
 
@@ -303,7 +307,7 @@ Documento Estrategia de Pruebas
         self.assertEqual(respuesta_consulta_perfil['id_perfil'], id_perfil)
         self.assertEqual(solicitud_consulta_perfil.status_code, 200)
 
-**Prueba componente Validador ** 
+**Prueba componente Validador** 
 
     def test_ping(self):
         endpoint_ping='/validador/ping'
