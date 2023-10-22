@@ -1,12 +1,12 @@
 
 
-###Tabla datos gráfico
+### Tabla datos gráfico
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|
 |13 | 28 |34 | 29 |  | 9 |  | 9 |  | 9 |  | 9 |  | 9 |
 
-##Puntos de Historia
+## Puntos de Historia
 ### Sprint1
 Historias   de Usuario | Puntos de Historia | Puntos de Valor | Semana
 -- | -- | -- | --
