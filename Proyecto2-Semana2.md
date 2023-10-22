@@ -6,12 +6,12 @@
 * [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas-Semana2)   
 
 ### Evidencias de avance semanal 
-* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart) 
-* [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity-chart) 
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value-chart)
-* [Releaseburndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart) 
-* [Codecoverage chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity-chart) 
-* [Retrospectiva ](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value-chart)   
+* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart-Semana2) 
+* [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity-chart-Semana2) 
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value-chart-Semana2)
+* [Releaseburndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Releaseburndown-chart-Semana2) 
+* [Codecoverage chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Codecoverage-chart-Semana2) 
+* [Retrospectiva ](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Retrospectiva-Semana2)   
 
 ### Historias de usuario detalladas del Sprint 2 
 * [Detalle de las historias de usuario del Sprint 2](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2)   
