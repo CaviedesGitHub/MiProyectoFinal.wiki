@@ -17,6 +17,7 @@ Se va a utilizar un repositorio remoto central para el producto y un repositorio
 **Rama Master.** Es la única rama permanente, todo commit que llegue a esta rama lo va a tomar un proceso de integración y despliegue continuo, en este caso una canalización del servicio Amazon CodePipeline, y lo desplegara en el entorno respectivo de la aplicación ABC Jobs alojada en el servicio ElasticBeanstalk de Amazon. El hecho de que todo commit vaya directamente a producción hace que el proceso de ejecución de pruebas sea muy importante, este debe ser estricto y solo dejar pasar a despliegue los commits que cumplan con todas las pruebas y ademas con un alta cobertura del código probado.
 
 **Ramas Temporales**   
+   
 **Ramas Feature.** Esta rama las creare ocasionalmente, cuando crea que sea conveniente u oportuno. En esta rama se pueden desarrollar nuevas características o hacer cambios. Los cambios se hacen en los repositorios locales y frecuentemente se sincronizan los cambios con la rama feature del repositorio central. Aquí podría tener un paso intermedio con la espera de una aprobación de un pull request, que me podría servir para revisar el trabajo por ultima vez antes de enviarlo a master. Tengo que recordar que la filosofía de la estrategia basada en troncales es minimizar el tiempo que demoramos para hacer commit a la rama principal. Por eso se aconseja cambios pequeños y frecuentes y no demorar mucho tiempo en una rama temporal.
 
 **Ramas HotFixes.** Se crean cuando se encuentran errores en producción y deben ser solucionados rápidamente. Los cambios se hacen en los repositorios locales y frecuentemente se sincronizan los cambios con la rama hotfix del repositorio central. Una vez que los cambios están listos para ser desplegados se solicita un pull request a la rama master para que los cambios sean verificados y aprobados antes de la integración. repito, me sirve para una ultima verificación de mi trabajo.
@@ -28,7 +29,7 @@ Si hay un error en la versión de la aplicación desplegada y necesitamos retira
 ![Version Anterior](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/EBSverAPP.png)
 
 **AMBIENTES**   
-En este proyecto solo se utilizarán tres ambientes: de desarrollo local, de preproducción y de producción. El ambiente de producción solo es alimentado por versiones de la rama master, los demás ambientes son alimentados por las ramas temporales.
+El software esta configurado para usar 5 ambientes, inicialmente pensé en tres ambientes: de desarrollo local, de pre producción y de producción. Pero debido a la carga operativa demasiado alta para tener otro ambiente el de preproduccion no sera usado. Cuando el proyecto de compilación ejecuta las pruebas, los microservicios están configurados para utilizar una base de datos distinta para pruebas.
 
 
 **BUENAS PRACTICAS CONTROL DE VERSIONES**
@@ -48,6 +49,7 @@ En lo posible es deseable tener estas prácticas en el proyecto:
 Las practicas 4, 5 y 6 son para un equipo, pero es bueno saberlas.
 
 ### SISTEMA DE VERSIONAMIENTO
+En este proyecto voy a utilizar el sistema de versionado semántico. En este momento mi aplicación esta en la versión 0.3.0 porque la Api todavía no es estable, sin embargo para cuando finalice el sprint 1, va a pasar a la version 1.0.0. A continuacion un resumen:
 
 **VERSIONADO SEMANTICO**
 
