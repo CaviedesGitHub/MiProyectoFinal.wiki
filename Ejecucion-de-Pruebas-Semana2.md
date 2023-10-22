@@ -1,6 +1,6 @@
 ## Ejecución de Pruebas   
 
-Básicamente esta semana se realizaran pruebas unitarias y de integración de los componentes desarrollados: Auth, Empresas(incluye dominio proyectos y perfiles de proyectos), Perfiles, Validador y Gateway.
+Básicamente esta semana se realizaron pruebas unitarias y de integración de los componentes desarrollados: Auth, Empresas(incluye dominio proyectos y perfiles de proyectos), Perfiles, Validador y Gateway.
 
 ### Documento Estrategia de Pruebas
 
