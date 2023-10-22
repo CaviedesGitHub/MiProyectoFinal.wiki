@@ -21,6 +21,6 @@
 * [Tablero del Proyecto](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2)   
 
 ### Video con evidencias incluido funcionalidad
-* [Vídeo MP4 con evidencias](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/entrega2.mkv)
-* [Vídeo MKV con evidencias](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/entrega2.mp4)
+* [Vídeo MP4 con evidencias](https://drive.google.com/file/d/1QGx0qWr8Z78gfqcrtZFEC8smBXhOtPhc/view?usp=share_link)
+* [Vídeo MKV con evidencias](https://drive.google.com/file/d/1W2t5NOiHiHBmNQIPefp9malGunAS8B4j/view?usp=share_link)
 * [Video con evidencias VoiceThread](https://uniandes.voicethread.com/share/25143628/)
