@@ -1,7 +1,7 @@
 # Evidencias   
 
 ### Evidencias de avance DevOps
-* [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits-y-PullRequests)
+* [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits-y-PullRequest-Semana2)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia-Versionamiento)
 * [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas)   
 
