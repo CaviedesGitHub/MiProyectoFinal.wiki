@@ -14,6 +14,7 @@
 * [Retrospectiva ](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Retrospectiva-Semana2)   
 
 ### Historias de usuario detalladas del Sprint 2 
+* [Nueva Velocidad Equipo ](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Nueva-Velocidad-Equipo)   
 * [Detalle de las historias de usuario del Sprint 2](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2)   
 
 ### Tablero del Proyecto
