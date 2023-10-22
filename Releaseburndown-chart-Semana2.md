@@ -1,1 +1,2 @@
-ok
+* [ReleaseBurndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Releaseburndown_chart2.jpg)
+![ReleaseBurndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Releaseburndown_chart2.jpg)
