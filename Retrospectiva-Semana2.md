@@ -13,5 +13,6 @@ Desde que afronte proyecto2 solo, sabia que no iba a ser fácil. Sin embargo ha 
 * Mejorar la coordinación. Por el hecho de estar solo, el tiempo es un factor crucial y poder coordinar el trabajo con el resto de actividades del día es primordial para que se optimice la cantidad de tiempo trabajando.
 
 ### ¡Nunca más! (Stop doing)
+* Comprometerse en trabajos que exceden tu capacidad laboral, ya sea por tiempo o carga.
 
 ### Comenzar a (Start doing)
