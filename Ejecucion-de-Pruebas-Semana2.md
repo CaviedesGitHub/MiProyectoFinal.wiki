@@ -2,7 +2,8 @@
 
 Basicamente esta semana se realizaran pruebas unitarias y de integración de los componentes desarrollados: Auth, Empresas(incluye dominio proyectos y perfiles de proyectos), Perfiles, Validador y Gateway.
 
-Documento estrategia de Pruebas
+* [Estrategia de Pruebas ver Pdf](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/Entrega2Final.pdf)
+* [Estrategia de Pruebas ver Word](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/Entrega2Final.docx)
 
 **Pruebas Componente Autorizador**
 
