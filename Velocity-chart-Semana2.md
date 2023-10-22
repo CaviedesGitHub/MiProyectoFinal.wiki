@@ -1,6 +1,8 @@
 [Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Velocity_chart2.jpg)   
 ![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Velocity_chart2.jpg)
 
+Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados.
+
 ### Tabla datos gráfico
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
