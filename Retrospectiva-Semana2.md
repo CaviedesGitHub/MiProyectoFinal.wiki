@@ -1,10 +1,16 @@
 ## Retrospectiva
+
+Desde que afronte proyecto2 solo, sabia que no iba a ser fácil. Sin embargo ha sido más difícil de lo que pensé. El tiempo escasea ante tantas actividades por desarrollar y muchas de esas actividades son de aprendizaje por lo que te demoran un poco más. Sin embargo el reto me motiva, estoy aprendiendo más que antes porque me toca hacer todo. Desde colocar un numerito de estimación en una tarea hasta una decisión de diseño de alto nivel, como donde se va a desplegar la aplicación. Hacer todas las tareas me ha permitido fortalecer aquellas habilidades o competencias que casi no había desarrollado en la carrera. Hasta ahora estoy contento estando solo, pero creo que he trabajado en exceso y he descuidado otras actividades. De ahora en adelante voy a bajar las expectativas o el alcance del trabajo porque de las 12 horas semanales que debo dedicar a este curso, creo que utilice como 48 horas.
+
 ### Seguir Haciendo (Keep doing)
 * La disciplina. Creo que la disciplina en estas dos primeras semanas fue muy importante. El trabajo que afronte en este periodo superaba por mucho mis capacidades. Pero con la disciplina, constancia y dedicación se logro hacer un trabajo bastante extenso.
+* Templanza. Muchas veces me quiso embargar un sentimiento de esto es demasiado, pero con fortaleza pude seguir adelante. No me rendi.
+* Concentración. Existen muchas distracciones que lo tratan de apartar del camino trazado.
 
 ### Menos de (Less of)
 
 ### Mas de (More of)
+* Mejorar la coordinación. Por el hecho de estar solo, el tiempo es un factor crucial y poder coordinar el trabajo con el resto de actividades del día es primordial para que se optimice la cantidad de tiempo trabajando.
 
 ### ¡Nunca más! (Stop doing)
 
