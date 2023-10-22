@@ -1,8 +1,11 @@
-Teniendo en cuenta que el control de versiones es 90% proceso y 10% la herramienta, es decir, las políticas y procedimientos que establezca el grupo para organizar y sincronizar su trabajo son más importantes que el dominio técnico de la herramienta que utilicemos, en este proyecto se va a utilizar de ahora en adelante el flujo de trabajo GitHub Flow. En la primera semana había elegido la estrategia de versionamiento basado en troncal, pero a partir de ahora se va a utilizar GitHub flow que también favorece el despliegue rápido a producción y en la entrega continua permite integrar rápida y continuamente cambios pequeños.
+### Flujo de Trabajo y Sistema de Versionamiento
 
+Después de un debate interno, voy a seguir utilizando la estrategia de versionamiento basado en troncal. Estuve pensando cambiar a Github Flow que tiene bastante en común con mi estrategia inicial ya que convergen en apoyar la integración continua y el despliegue a producción rápido. Sin embargo, el hecho de utilizar obligatoriamente una rama temporal para cada feature o cambio y luego esperar la aprobación de un pull request para llevar el código a la rama principal me genera una carga metodológica que en mi situación de trabajo individual no me favorece. De todas maneras, mi estrategia, la troncal, me permite si quiero crear una rama temporal para una feature ocasionalmente.   
+
+Teniendo en cuenta que el control de versiones es 90% proceso y 10% la herramienta, es decir, las políticas y procedimientos que establezca el grupo para organizar y sincronizar su trabajo son más importantes que el dominio técnico de la herramienta que utilicemos, en este proyecto se va a seguir las siguientes:   
 
 LOS REPOSITORIOS
-Se va a utilizar un repositorio remoto central para el producto y un repositorio local para el programador.
+Se va a utilizar un repositorio remoto central para el producto y un repositorio local para el programador. Hay que tener en cuenta que tengo varios productos (microservicios) y que por cada microservicio hay un repositorio central remoto en el servicio amazon CodeCommit y un repositorio local.
 
 LAS RAMAS
 
