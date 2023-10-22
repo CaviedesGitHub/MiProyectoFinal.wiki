@@ -49,7 +49,7 @@ Velocidad = Horas Efectivas del equipo por semana / #Horas/PHU
 Velocidad = 10,8 / 1,2   
 Velocidad = 9 puntos de HU por Semana
 
-18 puntos de HU en sprint de 2 semanas
+18 puntos de HU en sprint de 2 semanas   
 27 puntos de HU en sprint de 3 semanas
 
 
