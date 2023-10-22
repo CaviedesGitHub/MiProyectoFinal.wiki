@@ -23,4 +23,4 @@
 ### Video con evidencias incluido funcionalidad
 * [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1w05UA8V6tRSQyP-mjWC6mxt_ATnSGziM/view?usp=drive_link)
 * [Vídeo MKV con evidencias Google Drive](https://drive.google.com/file/d/1YLjI78Iaz23Q82xOk9faK9qJiJztEwfC/view?usp=drive_link)
-* [Video con evidencias VoiceThread]()
+* [Video con evidencias VoiceThread](https://uniandes.voicethread.com/share/25143628/)
