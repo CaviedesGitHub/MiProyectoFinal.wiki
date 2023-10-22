@@ -1,7 +1,7 @@
 | Cubrimiento | Archivo |
 |--|--|
 |83%|Auth.application.py |
-|65%|Empresas.application.py |
+|66%|Empresas.application.py |
 |65%|Perfiles.application.py |
 |82%|Validador.application.py |
 |65%|Gateway.application.py |
