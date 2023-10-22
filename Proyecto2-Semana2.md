@@ -3,7 +3,7 @@
 ### Evidencias de avance DevOps
 * [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits-y-PullRequest-Semana2)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Flujo-de-Trabajo-Semana2)
-* [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas=Semana2)   
+* [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas-Semana2)   
 
 ### Evidencias de avance semanal 
 * [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart) 
