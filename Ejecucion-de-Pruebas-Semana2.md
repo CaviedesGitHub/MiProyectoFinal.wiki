@@ -1,9 +1,13 @@
-### Documento Estrategia de Pruebas
+## Ejecución de Pruebas   
 
-Basicamente esta semana se realizaran pruebas unitarias y de integración de los componentes desarrollados: Auth, Empresas(incluye dominio proyectos y perfiles de proyectos), Perfiles, Validador y Gateway.
+Básicamente esta semana se realizaran pruebas unitarias y de integración de los componentes desarrollados: Auth, Empresas(incluye dominio proyectos y perfiles de proyectos), Perfiles, Validador y Gateway.
+
+### Documento Estrategia de Pruebas
 
 * [Estrategia de Pruebas ver Pdf](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/Entrega2Final.pdf)
 * [Estrategia de Pruebas ver Word](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/Entrega2Final.docx)
+
+### Códigos de Prueba
 
 **Pruebas Componente Autorizador**
 
