@@ -6,7 +6,7 @@
 * [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas-Semana2)   
 
 ### Evidencias de avance semanal 
-* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart-Semana2) 
+* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndownchart-Semana2) 
 * [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity-chart-Semana2) 
 * [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value-chart-Semana2)
 * [Releaseburndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Releaseburndown-chart-Semana2) 
