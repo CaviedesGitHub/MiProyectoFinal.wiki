@@ -1,3 +1,5 @@
+Tuve un buen repunte en esta gráfica debido a la estructuración nueva de los puntos de valor(porque cambiaron los sprint) y al trabajo alcanzado en la segunda semana.
+
 ### Sprint1
 Historias   de Usuario | Puntos de Historia | Puntos de Valor | Semana
 -- | -- | -- | --
