@@ -1,5 +1,5 @@
-Resultados de ejecutar las pruebas   
-Prueba Microservicio Auth
+# Resultados de ejecutar las pruebas   
+## Prueba Microservicio Auth
    
 [Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
 ![Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
