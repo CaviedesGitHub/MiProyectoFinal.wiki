@@ -23,7 +23,7 @@
 ![Prueba Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasempresa.png)
    
 [Coverage Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageempresa.png)
-![Coverage Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageEmpresa.png)
+![Coverage Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageempresa.png)
 
 
 ## Prueba Microservicio Candidato
