@@ -1,2 +1,4 @@
-* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart.jpg)
-![Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart.jpg)
+* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart2.jpg)
+![Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Burndown_chart2.jpg)
+
+El gráfico burndown chart nos dice que no alcance a implementar todas las historias de usuario programadas para el sprint1. Sin embargo de los 57 puntos de historia que habían al comienzo desarrolle 47 e hicieron falta 10 puntos de historia. Siempre estuve por encima de la linea ideal, talvez por estar enfrentado a una carga de trabajo por encima de mis capacidades. Se cumplió la linea de tendencia del gráfico anterior.
