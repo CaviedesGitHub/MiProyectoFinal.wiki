@@ -8,6 +8,42 @@
 ![Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
 
 
+## Prueba Microservicio Perfiles
+   
+[Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+![Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+   
+[Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+![Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+
+
+## Prueba Microservicio Empresas
+   
+[Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+![Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+   
+[Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+![Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+
+
+## Prueba Microservicio Candidato
+   
+[Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+![Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+   
+[Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+![Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+
+
+## Prueba Microservicio Validador
+   
+[Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+![Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+   
+[Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+![Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+
+
 
 Hasta el momento de escribir esta pagina, las pruebas han estado enfocadas en el objetivo No. 20 de la estrategia de pruebas. El objetivo No. 20 es encontrar errores en los métodos del Backend de ABC Jobs. Es decir estoy concentrado en las pruebas unitarias de todo el backend que construya. Estas pruebas unitarias serán automatizadas y ejecutadas por el pipeline de automatización en la etapa build, por medio de la instrucción que le voy a dar en el archivo de configuración buildspec.yml. Un ejemplo a continuación:
 
