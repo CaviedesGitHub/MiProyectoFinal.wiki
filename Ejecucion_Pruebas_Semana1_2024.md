@@ -1,0 +1,45 @@
+# Resultados de ejecutar las pruebas   
+## Prueba Microservicio Auth
+   
+[Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+![Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
+   
+[Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+![Coverage Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageauth.png)
+
+
+## Prueba Microservicio Perfiles
+   
+[Prueba Microservicio Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasperfil.png)
+![Prueba Microservicio Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasperfil.png)
+   
+[Coverage Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageperfil.png)
+![Coverage Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageperfil.png)
+
+
+## Prueba Microservicio Empresas
+   
+[Prueba Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasempresa.png)
+![Prueba Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasempresa.png)
+   
+[Coverage Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageempresa.png)
+![Coverage Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverageempresa.png)
+
+
+## Prueba Microservicio Candidato
+   
+[Prueba Microservicio Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebascandidato.png)
+![Prueba Microservicio Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebascandidato.png)
+   
+[Coverage Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coveragecandidato.png)
+![Coverage Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coveragecandidato.png)
+
+
+## Prueba Microservicio Validador
+   
+[Prueba Microservicio Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasvalidador.png)
+![Prueba Microservicio Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasvalidador.png)
+   
+[Coverage Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coveragevalidador.png)
+![Coverage Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coveragevalidador.png)
+
