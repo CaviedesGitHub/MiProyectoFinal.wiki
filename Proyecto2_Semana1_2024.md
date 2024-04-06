@@ -9,7 +9,7 @@
 
    
 ### Evidencias de avance semanal 
-* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Burndown-chart) 
+* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana1_2024)
 * [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity_Chart_Semana1_2024)
 * [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value-chart)
 
