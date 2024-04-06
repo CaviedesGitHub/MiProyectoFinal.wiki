@@ -3,7 +3,7 @@
 ### Configuración del ambiente de trabajo DevOps
 * [Parametrización de integración continua / despliegue continuo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Parametros_DevOps_2024)
 * [Sprint Backlog y asignación por integrante](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3/backlog)
-* [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits-y-PullRequests)
+* [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits_And_PullRequests_Semana12024)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia-Versionamiento)
 * [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion-de-Pruebas)
    
