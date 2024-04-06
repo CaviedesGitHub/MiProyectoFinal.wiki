@@ -10,6 +10,10 @@
 En el lado derecho se encuentran todos los elementos que hacen parte de la documentación del proyecto, estos se actualizan cada semana según los criterios que correspondan en cada una. Algunos elementos se redireccionan a herramientas externas como Jira, One Drive u otros. 
 
 ## Entregables   
+- [Proyecto2 Semana1 2024](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Proyecto2-Semana1)
+
+***
+
 **- [Proyecto2 Semana3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Proyecto2-Semana3)**  
 **- [Proyecto2 Semana2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Proyecto2-Semana2)**  
 **- [Proyecto2 Semana1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Proyecto2-Semana1)**   
