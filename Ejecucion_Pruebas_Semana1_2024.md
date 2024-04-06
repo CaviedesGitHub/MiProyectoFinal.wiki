@@ -1,4 +1,15 @@
 # Resultados de ejecutar las pruebas   
+
+## Pruebas e2e
+
+### Pruebas e2e Microservicio Auth. Historias de usuario Login y Signup.
+[Resultado Pruebas e2e Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
+![Resultado Pruebas e2e Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
+
+### Pruebas e2e Microservicio Empresa. Historias de usuario registrar empresa, ver empresa, crear proyecto, ver proyecto, crear perfil y emparejar.
+[Resultado Pruebas e2e Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+![Resultado Pruebas e2e Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+
 ## Prueba Microservicio Auth
    
 [Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
