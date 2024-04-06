@@ -13,6 +13,8 @@
 ## Pruebas Backend
 ### Pruebas de Integracion
 #### Microservicio Validador
+[Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
+![Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
 
 ## Prueba Microservicio Auth
    
