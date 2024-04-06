@@ -10,6 +10,10 @@
 [Resultado Pruebas e2e Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
 ![Resultado Pruebas e2e Microservicio Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
 
+## Pruebas Backend
+### Pruebas de Integracion
+#### Microservicio Validador
+
 ## Prueba Microservicio Auth
    
 [Prueba Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebasauth.png)
