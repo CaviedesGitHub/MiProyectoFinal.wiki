@@ -63,3 +63,10 @@
 [Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
 ![Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
 
+#### Pruebas Unitarias FrontEnd. Historia de usuario: Login, Signup y Ver Proyecto
+[Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Empresas_2024_sem1.png)
+![Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Empresas_2024_sem1.png)
+
+[Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
+![Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
+
