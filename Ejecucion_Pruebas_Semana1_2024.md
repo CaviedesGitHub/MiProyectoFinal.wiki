@@ -16,8 +16,8 @@
 [Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
 ![Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
 
-[Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
-![Coverage Prueba Integracion Validador] (https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
+[Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
+![Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
 
 
 
