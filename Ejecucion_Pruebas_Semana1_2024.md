@@ -19,7 +19,19 @@
 [Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
 ![Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
 
+#### Microservicio MotorEmp
+[Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Motor_2024_Sem1.png)
+![Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Motor_2024_Sem1.png)
 
+[Coverage Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
+![Coverage Prueba Integracion motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
+
+#### Microservicio Empresa
+[Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Empresas_2024_sem1.png)
+![Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Empresas_2024_sem1.png)
+
+[Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
+![Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
 
 ## Prueba Microservicio Auth
    
