@@ -2,6 +2,10 @@
 
 ## Pruebas e2e
 
+### Videos
+* [Vídeo MKV Pruebas e2e Auth](https://drive.google.com/file/d/1YLjI78Iaz23Q82xOk9faK9qJiJztEwfC/view?usp=drive_link)
+* [Vídeo MKV Pruebas e2e Empresa](https://drive.google.com/file/d/1YLjI78Iaz23Q82xOk9faK9qJiJztEwfC/view?usp=drive_link)
+
 ### Pruebas e2e Microservicio Auth. Historias de usuario Login y Signup.
 [Resultado Pruebas e2e Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
 ![Resultado Pruebas e2e Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
