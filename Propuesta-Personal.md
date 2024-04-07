@@ -24,5 +24,5 @@
 ### [Historias de Usuario](https://proyecto-final-15.atlassian.net/jira/software/c/projects/AJ/boards/2/backlog)
 
 # Estrategia de Pruebas
-### [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-RefinadaSemana5.docx)
+### [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-refinada.docx)
 
