@@ -1,5 +1,5 @@
-[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Velocity_chart2.jpg)   
-![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Velocity_chart2.jpg)
+[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem1.jpg)   
+![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem1.jpg)
 
 Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. La primera y segunda semana los puntos de historia planeados se tomaron en base a una velocidad de equipo mucho mayor(4 integrantes), la cual fue corregida a partir de la semana 3 con una velocidad de equipo mucho menor. El trabajo que tuve que hacer para llegar a 47 puntos de usuario, en las primeras 2 semanas, de 57 fue muchísimo, como 6 horas o mas de trabajo diarias.
 
