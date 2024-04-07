@@ -33,7 +33,7 @@
 * [Historias de Usuario](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
 
 ## Estrategia de Pruebas
-* [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-RefinadaSemana5.docx)
+* [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-refinada.docx)
 
 ## Frameworks y ambientes
 * [Frameworks y ambientes](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Frameworks-y-Ambientes)
