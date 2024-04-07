@@ -13,14 +13,21 @@ Los datos de este gráfico son los puntos de historias de usuario planeados por 
 ### Sprint1
 Historias   de Usuario | Puntos de Historia | Puntos de Valor | Semana
 -- | -- | -- | --
-Preparativos Iniciales | 13 | 1 | 1
-Búsqueda de candidatos que cumplan un   perfil (Web) | 13 | 10 | 2
-Registro de una empresa (Web) | 5 | 10 | 2
-Login de una empresa (Web) | 3 | 3 | 2
-Crear proyecto (Web) | 5 | 7 | 2
-Agregar Perfiles necesitados a un   Proyecto (Web) | 8 | 7 | 2
-Crear Empleado de Empresa (Web) | 5 | 2 |  
-Asignar empleado a un proyecto | 5 | 2 |  
+Registro de Usuario (Web) | 5 | 1 | 1
+Login (Web) | 5 | 1 | 1
+Registro de una Empresa (Web) | 5 | 3 | 1
+Ver empresa (Web) | 5 | 1 | 1
+Crear Proyecto (Web) | 5 | 1 | 1
+Ver Proyecto (Web) | 5 | 1 | 1
+Agregar Perfiles necesitados a un   Proyecto (Web) | 8 | 4 | 1
+Búsqueda de candidatos que cumplan un   perfil (Web) | 13 | 7 | 1
+Registro de usuario (Móvil) | 5 | 1 | 2
+Login (Móvil) | 5 | 1 | 2
+Registro candidato (Móvil) | 8 | 3 | 2
+Ver candidato (Móvil) | 5 | 1 | 2
+Listado de entrevistas del Candidato   (Móvil) | 5 | 1 | 2
+Ver resultado entrevista (Móvil) | 3 | 1 | 2
+
 
 ### Sprint2
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
@@ -41,21 +48,7 @@ Login empresa (Movil) | 3 | 3 |  
 Totales | 104 | 100 |  
 
 
-Registro de Usuario   (Web) | 5 | 1
--- | -- | --
-Login (Web) | 5 | 1
-Registro de una Empresa (Web) | 5 | 3
-Ver empresa (Web) | 5 | 1
-Crear Proyecto (Web) | 5 | 1
-Ver Proyecto (Web) | 5 | 1
-Agregar Perfiles necesitados a un   Proyecto (Web) | 8 | 4
-Búsqueda de candidatos que cumplan un   perfil (Web) | 13 | 7
-Resgistro de usuario (Movil) | 5 | 1
-Login (Movil) | 5 | 1
-Registro candidato (Movil) | 8 | 3
-Ver candidato (Movil) | 5 | 1
-Listado de entrevistas del Candidato   (Movil) | 5 | 1
-Ver resultado entrevista (Movil) | 3 | 1
+
 
 
 
