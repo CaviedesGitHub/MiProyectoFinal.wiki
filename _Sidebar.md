@@ -30,7 +30,7 @@
 
 ## Historias de Usuario
 * [Velocidad del Equipo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocidad-Equipo)
-* [Historias de Usuario](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
+* [Historias de Usuario](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3/backlog)
 
 ## Estrategia de Pruebas
 * [Estrategia de Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/estrategia-pruebas-refinada.docx)
