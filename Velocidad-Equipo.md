@@ -42,10 +42,7 @@ Sprint de 2 semanas
 
 Integrante | Dedicación | %Efectividad | Horas Efectivas x Sprint
 -- | -- | -- | --
-Jhony Toro | 100% | 90 | 21,6
 Luis Edo Padilla | 100% | 90 | 21,6
-Luis Edo Padilla(2) | 100% | 90 | 21,6
-Luis Edo Padilla(3) | 100% | 90 | 21,6
 Horas efectivas del equipo por   sprint | | |86,4
 
 Velocidad = Horas Efectivas del equipo por sprint / #Horas/PHU   
