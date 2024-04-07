@@ -39,3 +39,23 @@ Consulta resultado de entrevistas (Movil) | 5 | 7 |  
 Consulta entrevistas programadas (Movil) | 5 | 7 |  
 Login empresa (Movil) | 3 | 3 |  
 Totales | 104 | 100 |  
+
+
+Registro de Usuario   (Web) | 5 | 1
+-- | -- | --
+Login (Web) | 5 | 1
+Registro de una Empresa (Web) | 5 | 3
+Ver empresa (Web) | 5 | 1
+Crear Proyecto (Web) | 5 | 1
+Ver Proyecto (Web) | 5 | 1
+Agregar Perfiles necesitados a un   Proyecto (Web) | 8 | 4
+Búsqueda de candidatos que cumplan un   perfil (Web) | 13 | 7
+Resgistro de usuario (Movil) | 5 | 1
+Login (Movil) | 5 | 1
+Registro candidato (Movil) | 8 | 3
+Ver candidato (Movil) | 5 | 1
+Listado de entrevistas del Candidato   (Movil) | 5 | 1
+Ver resultado entrevista (Movil) | 3 | 1
+
+
+
