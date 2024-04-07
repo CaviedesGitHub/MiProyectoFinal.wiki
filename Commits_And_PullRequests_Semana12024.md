@@ -1,74 +1,74 @@
 Todos los commits los he realizado yo. Soy el único integrante del grupo 18. 
 
-## listado Commits Repositorio FrontEnd
+## Listado Commits Repositorio FrontEnd
 ### Archivo con listado completo
 ### Listado parcial de commits Repositorio FrontEnd
 
-commit 0ac5be53f9579bd261500077b0c076927ff6f12f
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Thu Apr 4 11:24:55 2024 -0500
+`commit 0ac5be53f9579bd261500077b0c076927ff6f12f`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Thu Apr 4 11:24:55 2024 -0500`
 
-    fix pruebas frontend
+    `fix pruebas frontend`
 
-commit 07a3cfffc505e7d141299d19f8d303e2fdebd240
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Mar 29 18:37:10 2024 -0500
+`commit 07a3cfffc505e7d141299d19f8d303e2fdebd240`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Fri Mar 29 18:37:10 2024 -0500`
 
-    fix url imagenes
+    `fix url imagenes`
 
-commit 1153c056020a88cdae2beb8b9c14a53050efac3c
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Tue Mar 12 22:31:28 2024 -0500
+`commit 1153c056020a88cdae2beb8b9c14a53050efac3c`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Tue Mar 12 22:31:28 2024 -0500`
 
-    ahora si. ingles y espanol
+    `ahora si. ingles y espanol`
 
-commit 7ca50c75060d9ffe15e93c90776b214a5fe1ff18
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Feb 28 10:31:35 2024 -0500
+`commit 7ca50c75060d9ffe15e93c90776b214a5fe1ff18`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Feb 28 10:31:35 2024 -0500`
 
-    fix evaluaciones y otros detalles
+    `fix evaluaciones y otros detalles`
 
-commit 5cd515e7b51bae4d59af7767f74b69cc0c9233d5
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Feb 24 23:09:30 2024 -0500
+`commit 5cd515e7b51bae4d59af7767f74b69cc0c9233d5`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Sat Feb 24 23:09:30 2024 -0500`
 
-    Etiquetas i18n faltantes
+    `Etiquetas i18n faltantes`
 
-commit 122cacfb61b5f5109c9d378846736a286191efc4
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Jan 19 11:50:35 2024 -0500
+`commit 122cacfb61b5f5109c9d378846736a286191efc4`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Fri Jan 19 11:50:35 2024 -0500`
 
-    Pruebas e2e Resultados Entrevistas y ver entrevistas
+    `Pruebas e2e Resultados Entrevistas y ver entrevistas`
 
-commit 4ed6ac54e16d674753aac10240348b33015fc3e1
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Jan 19 08:22:19 2024 -0500
+`commit 4ed6ac54e16d674753aac10240348b33015fc3e1`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Fri Jan 19 08:22:19 2024 -0500`
 
-    Pruebas e2e Entrevistas y otros fix
+    `Pruebas e2e Entrevistas y otros fix`
 
-commit 1e726a266c99b42dc2d38e5b0a144fa3c86c184d
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Jan 17 23:17:34 2024 -0500
+`commit 1e726a266c99b42dc2d38e5b0a144fa3c86c184d`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Jan 17 23:17:34 2024 -0500`
 
-    Pruebas e2e Asignacion, fix abc
+    `Pruebas e2e Asignacion, fix abc`
 
-commit 517fbaf418dcee0299f5ea8f40048f57942d65a0
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Jan 17 11:11:22 2024 -0500
+`commit 517fbaf418dcee0299f5ea8f40048f57942d65a0`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Jan 17 11:11:22 2024 -0500`
 
-    Pruebas e2e Examenes parte final
+    `Pruebas e2e Examenes parte final`
 
-commit 8ea42b477493b2123fc2f5633ffd93cf0e3db88c
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Jan 17 07:37:11 2024 -0500
+`commit 8ea42b477493b2123fc2f5633ffd93cf0e3db88c`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Jan 17 07:37:11 2024 -0500`
 
-    Pruebas e2e cumplenPerfil, Examenes primera parte
+    `Pruebas e2e cumplenPerfil, Examenes primera parte`
 
-commit ecfdfd68695bea04a6fc830360f1ab9a4b53b616
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Mon Jan 15 20:07:04 2024 -0500
+`commit ecfdfd68695bea04a6fc830360f1ab9a4b53b616`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Mon Jan 15 20:07:04 2024 -0500`
 
-    Pruebas e2e Puestos Primera parte
+    `Pruebas e2e Puestos Primera parte`
 
 
 
