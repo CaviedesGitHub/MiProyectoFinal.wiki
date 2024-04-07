@@ -4,8 +4,8 @@
 
 ## Definición
 * [Acta de Constitucion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ActaConstitucion.pdf)
-* [Épicas y features](https://proyectofinal15.atlassian.net/jira/software/c/projects/JOBS/boards/2/backlog)
-* [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+* [Épicas y features](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3/backlog)
+* [Plan de trabajo y tablero](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3)
 
 ## Objetivos y Restricciones
 * [Objetivos de Negocio](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Objetivos%E2%80%90Negocio)
