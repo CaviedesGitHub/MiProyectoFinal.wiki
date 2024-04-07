@@ -50,18 +50,28 @@ Ver resultado entrevista (Movil) | 3 | 1 |
 ### Sprint3
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
 -- | -- | -- | --
-Login candidato (Móvil) | 3 | 3 |  
-Presentar prueba técnica (Móvil) | 8 | 10 |  
-Evaluación desempeño candidato seleccionado (Móvil) | 5 | 5 |  
-Consulta resultado de entrevistas (Movil) | 5 | 7 |  
-Consulta entrevistas programadas (Movil) | 5 | 7 |  
-Login empresa (Movil) | 3 | 3 |  
-Totales | 104 | 100 |  
-
-
-
-
-
-
-
+Registro de un   candidato (Web) | 5 | 3 |
+Ver candidato (Web) | 5 | 1 |
+Crear nuevo perfil (Web) | 5 | 2 |
+Lista de entrevistas (Web) | 5 | 1 |
+Lista de pruebas del candidato (Web) | 5 | 2 |
+Nueva prueba (web) | 3 | 3 |
+Emparejamiento Habilidades (Web) | 8 | 3 |
+Lista trabajos plataforma (Web) | 8 | 2 |
+Asignación candidato a trabajo (Web) | 5 | 3 |
+Lista entrevistas trabajo ABC (Web) | 8 | 3 |
+Nueva entrevista (Web) | 5 | 3 |
+Lista de candidatos (Web) | 8 | 1 |
+Lista entrevistas plataforma (Web) | 5 | 3 |
+Lista pruebas plataforma (Web) | 8 | 2 |
+Nueva Prueba ABC (Web) | 5 | 3 |
+Actualiza Pruebas (Web) | 3 | 3 |
+Menú ABC Jobs (Móvil) | 3 | 1 |
+Lista de trabajo sin asignación ABC   (Móvil) | 8 | 1 |
+Asignación (Móvil) | 8 | 3 |
+Lista de entrevistas ABC (Móvil) | 8 | 1 |
+Editar entrevista (Móvil) | 5 | 1 |
+Listado de pruebas (Móvil) | 8 | 1 |
+Calificar Prueba (Móvil) | 5 | 3 |
+Totales | 297 | 100 |  
 
