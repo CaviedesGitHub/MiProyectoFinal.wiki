@@ -18,6 +18,5 @@
 * [Tablero del Proyecto](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3)
 
 ### Vídeo con evidencias
-* [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1w05UA8V6tRSQyP-mjWC6mxt_ATnSGziM/view?usp=drive_link)
-* [Vídeo MKV con evidencias Google Drive](https://drive.google.com/file/d/1YLjI78Iaz23Q82xOk9faK9qJiJztEwfC/view?usp=drive_link)
+* [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1v95Ksi9t-U-OOBqiEZzhtYyjZVF1GIAp/view?usp=drive_link)
 * [Video con evidencias VoiceThread]()
