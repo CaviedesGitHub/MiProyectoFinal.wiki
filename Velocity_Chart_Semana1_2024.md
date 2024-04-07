@@ -32,9 +32,20 @@ Ver resultado entrevista (Móvil) | 3 | 1 | 2
 ### Sprint2
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
 -- | -- | -- | --
-Registrar datos básicos de Candidato (Web) | 5 | 10 |  
-Presentar prueba técnica (Web) | 8 | 10 |  
-Ver detalle de prueba técnica presentada (Web) | 5 | 3 |  
+Lista de Trabajos   de la empresa (Web) | 8 | 3 | 
+Asignación candidato a trabajo (Web) | 5 | 3 | 
+Ver resultado entrevista (Web) | 3 | 1 | 
+Editar resultado entrevista (Web) | 5 | 1 | 
+Lista entrevistas de la empresa (Web) | 8 | 1 | 
+Ver empresa (Movil) | 5 | 1 | 
+Lista trabajos asignados empresa (Movil) | 8 | 2 | 
+Lista evaluaciones trabajo (Movil) | 5 | 2 |
+Agregar evaluacion (Movil) | 5 | 3 |
+Lista de trabajo sin asignación (Movil) | 8 | 2 |
+Asignar candidato a trabajo (Movil) | 8 | 2 |
+Listado Entrevistas de la Empresa (Movil) | 8 | 2 |
+Ver resultado entrevista (Movil) | 3 | 1 |
+
 
 ### Sprint3
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
@@ -46,6 +57,8 @@ Consulta resultado de entrevistas (Movil) | 5 | 7 |  
 Consulta entrevistas programadas (Movil) | 5 | 7 |  
 Login empresa (Movil) | 3 | 3 |  
 Totales | 104 | 100 |  
+
+
 
 
 
