@@ -42,3 +42,23 @@ La comunicación que es necesaria entre los microservicios sigue igual. Los camb
 ### Evidencia despliegues Microservicios en su Entorno (Environment ElasticBeanstalk)
 * [Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue2aws1.png)
 ![Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue2aws1.png)
+
+
+
+## Cuenta AWS 3
+
+### Evidencia Repos (CodeCommit)
+* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Repo.png)
+![Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Repo.png)
+### Evidencia Projectos de Compilacion (CodeBuild)
+* [Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3CodeBuild.png)
+![Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3CodeBuild.png)
+### Evidencia Evidencia Pipeline de automatización (CodePipeline)
+* [Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Pipeline.png)
+![Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Pipeline.png)
+### Evidencia despliegue APP (Elastic Beanstalk)
+* [Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3EBSapp.png)
+![Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3EBSapp.png)
+### Evidencia despliegues Microservicios en su Entorno (Environment ElasticBeanstalk)
+* [Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3MicroOk.png)
+![Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3MicroOk.png)
