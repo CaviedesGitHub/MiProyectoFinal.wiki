@@ -37,23 +37,23 @@ Las actividades a realizar en la historia de usuario base se determinan a partir
 
 ### Cálculo de la Velocidad del Equipo (Puntos de Historia de Usuario por Sprint)   
 Sprint de 2 semanas   
-12 horas por semana   
-24 horas por sprint   
+69 horas por semana   
+138 horas por sprint   
 
 Integrante | Dedicación | %Efectividad | Horas Efectivas x Sprint
 -- | -- | -- | --
-Luis Edo Padilla | 100% | 90 | 21,6
-Horas efectivas del equipo por   sprint | | |86,4
+Luis Edo Padilla | 100% | 90% | 124,2
+Horas efectivas del equipo por   sprint | | | 124,2
 
 Velocidad = Horas Efectivas del equipo por sprint / #Horas/PHU   
-Velocidad = 86 / 1,4   
-Velocidad = 61,42 = 61 puntos de HU por Sprint   
+Velocidad = 124,2 / 1,4   
+Velocidad = 88,7 = 88 puntos de HU por Sprint   
 
 ### Calcular el Número de Sprint que se necesitan para completar todo el backlog   
 #Sprint = Total de puntos de usuario del Backlog / Velocidad del Equipo   
 
 Este es un dato aproximado del momento.   
-#Sprint = 305 /61 = 5,0 = 5 sprints
+#Sprint = 297 /88 = 3,3 = 4 sprints
 
 
 
