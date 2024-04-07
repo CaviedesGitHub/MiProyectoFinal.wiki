@@ -1,7 +1,7 @@
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Value_chart2.jpg)
-![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Value_chart2.jpg)
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem1.jpg)
+![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem1.jpg)
 
-Tuve un buen repunte en esta gráfica debido a la estructuración nueva de los puntos de valor(porque cambiaron los sprint) y al trabajo alcanzado en la segunda semana. Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados.
+Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la primera semana se logro entregar los puntos de valor planeados.
 
 ### Tabla datos gráfico
 _ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
