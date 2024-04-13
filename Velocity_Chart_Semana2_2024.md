@@ -37,8 +37,8 @@ Asignación candidato a trabajo (Web) | 5 | 3 |
 Ver resultado entrevista (Web) | 3 | 1 | 
 Editar resultado entrevista (Web) | 5 | 1 | 
 Lista entrevistas de la empresa (Web) | 8 | 1 | 
-Lista entrevistas de la empresa (Web) | 5 | 2 | 
-Lista entrevistas de la empresa (Web) | 5 | 2 | 
+Listar evaluaciones de un trabajo (Web) | 5 | 2 | 
+Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 
 Ver empresa (Movil) | 5 | 1 | 
 Lista trabajos asignados empresa (Movil) | 8 | 2 | 
 Lista evaluaciones trabajo (Movil) | 5 | 2 |
@@ -46,7 +46,6 @@ Agregar evaluacion (Movil) | 5 | 3 |
 Lista de trabajo sin asignación (Movil) | 8 | 2 |
 Asignar candidato a trabajo (Movil) | 8 | 2 |
 Listado Entrevistas de la Empresa (Movil) | 8 | 2 |
-Ver resultado entrevista (Movil) | 3 | 1 |
 
 
 ### Sprint3
