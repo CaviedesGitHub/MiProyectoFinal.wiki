@@ -74,5 +74,5 @@ Lista de entrevistas ABC (Móvil) | 8 | 1 |
 Editar entrevista (Móvil) | 5 | 1 |
 Listado de pruebas (Móvil) | 8 | 1 |
 Calificar Prueba (Móvil) | 5 | 3 |
-Totales | 297 | 100 |  
+Totales | 304 | 100 |  
 
