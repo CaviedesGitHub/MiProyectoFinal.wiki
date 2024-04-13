@@ -7,7 +7,7 @@ Los datos de este gráfico son los puntos de historias de usuario planeados por 
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|
-|51 | 51 | 31 | 31 |  | 42 |  | 37 |  | 44 |  | 47 |  | 45 |
+|51 | 51 | 31 | 31 |  | 39 |  | 47 |  | 44 |  | 47 |  | 45 |
 
 ## Puntos de Historia
 ### Sprint1
