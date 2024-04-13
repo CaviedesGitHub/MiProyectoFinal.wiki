@@ -53,7 +53,7 @@ Velocidad = 88,7 = 88 puntos de HU por Sprint
 #Sprint = Total de puntos de usuario del Backlog / Velocidad del Equipo   
 
 Este es un dato aproximado del momento.   
-#Sprint = 297 /88 = 3,3 = 4 sprints
+#Sprint = 304 /88 = 3,45 = 4 sprints
 
 
 
