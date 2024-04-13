@@ -7,12 +7,12 @@
 
    
 ### Evidencias de avance semana2 
-* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana1_2024)
-* [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity_Chart_Semana1_2024)
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value_Chart_Semana1_2024)
 * [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana2_2024)
 * [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity_Chart_Semana2_2024)
 * [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value_Chart_Semana2_2024)
+* [Releaseburndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/ReleaseBurnDown_Chart_Semana2_2024)
+* [CodeCoverage chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/CodeCoverage_Chart_Semana2_2024)
+* [Retrospectiva](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Retrospectiva_Semana2_2024)
 
 
 ### Tablero del Proyecto 
