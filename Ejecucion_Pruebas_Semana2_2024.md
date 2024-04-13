@@ -1,5 +1,7 @@
 # Resultados de ejecutar las pruebas   
+# Ejecución pruebas Segunda Semana
 
+#Ejecución Pruebas Primera Semana
 ## Pruebas e2e
 
 ### Videos
