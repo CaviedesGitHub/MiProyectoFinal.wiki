@@ -57,13 +57,13 @@ Crear nuevo perfil (Web) | 5 | 2 |
 Lista de entrevistas (Web) | 5 | 1 |
 Lista de pruebas del candidato (Web) | 5 | 2 |
 Nueva prueba (web) | 3 | 3 |
-Emparejamiento Habilidades (Web) | 8 | 3 |
+Emparejamiento Habilidades (Web) | 8 | 2 |
 Lista trabajos plataforma (Web) | 8 | 2 |
 Asignación candidato a trabajo (Web) | 5 | 3 |
-Lista entrevistas trabajo ABC (Web) | 8 | 3 |
+Lista entrevistas trabajo ABC (Web) | 8 | 2 |
 Nueva entrevista (Web) | 5 | 3 |
 Lista de candidatos (Web) | 8 | 1 |
-Lista entrevistas plataforma (Web) | 5 | 3 |
+Lista entrevistas plataforma (Web) | 5 | 2 |
 Lista pruebas plataforma (Web) | 8 | 2 |
 Nueva Prueba ABC (Web) | 5 | 3 |
 Actualiza Pruebas (Web) | 3 | 3 |
