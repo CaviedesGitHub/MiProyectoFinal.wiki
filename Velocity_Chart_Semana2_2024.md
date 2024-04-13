@@ -7,7 +7,7 @@ Los datos de este gráfico son los puntos de historias de usuario planeados por 
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|
-|51 | 51 | | 31 |  | 42 |  | 37 |  | 44 |  | 47 |  | 45 |
+|51 | 51 | 31 | 31 |  | 42 |  | 37 |  | 44 |  | 47 |  | 45 |
 
 ## Puntos de Historia
 ### Sprint1
@@ -21,12 +21,12 @@ Crear Proyecto (Web) | 5 | 1 | 1
 Ver Proyecto (Web) | 5 | 1 | 1
 Agregar Perfiles necesitados a un   Proyecto (Web) | 8 | 4 | 1
 Búsqueda de candidatos que cumplan un   perfil (Web) | 13 | 7 | 1
-Registro de usuario (Móvil) | 5 | 1 | 
-Login (Móvil) | 5 | 1 | 
-Registro candidato (Móvil) | 8 | 3 | 
-Ver candidato (Móvil) | 5 | 1 | 
-Listado de entrevistas del Candidato   (Móvil) | 5 | 1 | 
-Ver resultado entrevista (Móvil) | 3 | 1 | 
+Registro de usuario (Móvil) | 5 | 1 | 2
+Login (Móvil) | 5 | 1 | 2
+Registro candidato (Móvil) | 8 | 3 | 2
+Ver candidato (Móvil) | 5 | 1 | 2
+Listado de entrevistas del Candidato   (Móvil) | 5 | 1 | 2
+Ver resultado entrevista (Móvil) | 3 | 1 | 2
 
 
 ### Sprint2
