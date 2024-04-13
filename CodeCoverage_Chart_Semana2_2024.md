@@ -1,0 +1,1 @@
+ok CodeCoverage_Chart_Semana2_2024
