@@ -6,8 +6,8 @@ Los datos de esta gráfica salen de la columna puntos de valor de cada historia 
 ### Tabla datos gráfico
 _ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
 -- | -- | -- | -- | -- | -- | -- | --
-real | 19 |   |   |   |   |   |  
-planeado | 19 | 27 | 39 | 51 | 68 | 89 | 100
+real | 19 | 27 |   |   |   |   |  
+planeado | 19 | 27 | 40 | 54 | 70 | 89 | 100
 
 ## Puntos de Valor
 ### Sprint1
