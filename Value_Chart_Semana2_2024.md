@@ -21,12 +21,12 @@ Crear Proyecto (Web) | 5 | 1 | 1
 Ver Proyecto (Web) | 5 | 1 | 1
 Agregar Perfiles necesitados a un   Proyecto (Web) | 8 | 4 | 1
 Búsqueda de candidatos que cumplan un   perfil (Web) | 13 | 7 | 1
-Registro de usuario (Móvil) | 5 | 1 | 
-Login (Móvil) | 5 | 1 | 
-Registro candidato (Móvil) | 8 | 3 | 
-Ver candidato (Móvil) | 5 | 1 | 
-Listado de entrevistas del Candidato   (Móvil) | 5 | 1 | 
-Ver resultado entrevista (Móvil) | 3 | 1 | 
+Registro de usuario (Móvil) | 5 | 1 | 2
+Login (Móvil) | 5 | 1 | 2
+Registro candidato (Móvil) | 8 | 3 | 2
+Ver candidato (Móvil) | 5 | 1 | 2
+Listado de entrevistas del Candidato   (Móvil) | 5 | 1 | 2
+Ver resultado entrevista (Móvil) | 3 | 1 | 2
 
 
 ### Sprint2
@@ -37,6 +37,8 @@ Asignación candidato a trabajo (Web) | 5 | 3 |
 Ver resultado entrevista (Web) | 3 | 1 | 
 Editar resultado entrevista (Web) | 5 | 1 | 
 Lista entrevistas de la empresa (Web) | 8 | 1 | 
+Listar evaluaciones de un trabajo (Web) | 5 | 2 | 
+Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 
 Ver empresa (Movil) | 5 | 1 | 
 Lista trabajos asignados empresa (Movil) | 8 | 2 | 
 Lista evaluaciones trabajo (Movil) | 5 | 2 |
@@ -44,7 +46,6 @@ Agregar evaluacion (Movil) | 5 | 3 |
 Lista de trabajo sin asignación (Movil) | 8 | 2 |
 Asignar candidato a trabajo (Movil) | 8 | 2 |
 Listado Entrevistas de la Empresa (Movil) | 8 | 2 |
-Ver resultado entrevista (Movil) | 3 | 1 |
 
 
 ### Sprint3
@@ -56,13 +57,13 @@ Crear nuevo perfil (Web) | 5 | 2 |
 Lista de entrevistas (Web) | 5 | 1 |
 Lista de pruebas del candidato (Web) | 5 | 2 |
 Nueva prueba (web) | 3 | 3 |
-Emparejamiento Habilidades (Web) | 8 | 3 |
+Emparejamiento Habilidades (Web) | 8 | 2 |
 Lista trabajos plataforma (Web) | 8 | 2 |
 Asignación candidato a trabajo (Web) | 5 | 3 |
-Lista entrevistas trabajo ABC (Web) | 8 | 3 |
+Lista entrevistas trabajo ABC (Web) | 8 | 2 |
 Nueva entrevista (Web) | 5 | 3 |
 Lista de candidatos (Web) | 8 | 1 |
-Lista entrevistas plataforma (Web) | 5 | 3 |
+Lista entrevistas plataforma (Web) | 5 | 2 |
 Lista pruebas plataforma (Web) | 8 | 2 |
 Nueva Prueba ABC (Web) | 5 | 3 |
 Actualiza Pruebas (Web) | 3 | 3 |
@@ -73,4 +74,4 @@ Lista de entrevistas ABC (Móvil) | 8 | 1 |
 Editar entrevista (Móvil) | 5 | 1 |
 Listado de pruebas (Móvil) | 8 | 1 |
 Calificar Prueba (Móvil) | 5 | 3 |
-Totales | 297 | 100 |  
+Totales | 304 | 100 |  
