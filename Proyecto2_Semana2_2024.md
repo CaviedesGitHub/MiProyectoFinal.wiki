@@ -14,6 +14,8 @@
 * [CodeCoverage chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/CodeCoverage_Chart_Semana2_2024)
 * [Retrospectiva](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Retrospectiva_Semana2_2024)
 
+### Historias de usuario detalladas del Sprint 2 
+* [Detalle de las historias de usuario del sprint 2](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3/backlog)
 
 ### Tablero del Proyecto 
 * [Tablero del Proyecto](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3)
