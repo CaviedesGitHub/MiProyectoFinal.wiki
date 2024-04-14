@@ -1,5 +1,16 @@
 # Resultados de ejecutar las pruebas   
-# Ejecución pruebas Segunda Semana
+# Ejecución pruebas Segunda Semana (Historias Móvil)
+## Pruebas e2e
+### Historias para acceso a la plataforma (Registro Candidato, Login y Signup)
+* [Vídeo MKV Pruebas e2e Móvil Auth](https://drive.google.com/file/d/1X_C4cXkC99FpTl55l0cSSUXWyHN2uxv1/view?usp=drive_link)
+
+### Historias del Candidato (Ver Candidato, Lista entrevistas y Resultado Entrevista)
+* [Vídeo MKV Pruebas e2e Móvil Candidato](https://drive.google.com/file/d/1Y2rTZ8bfmlVKxIV57xPW_0MO99O81ELE/view?usp=drive_link)
+
+## Pruebas de Accesibilidad
+### Herramienta de Google
+### Small Talk
+### Lint
 
 # Ejecución Pruebas Primera Semana
 ## Pruebas e2e
