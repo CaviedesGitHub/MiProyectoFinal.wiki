@@ -3,20 +3,12 @@ Todos los commits los he realizado yo. Soy el único integrante del grupo 18.
 ## Listado Commits Repositorio FrontEnd
 
 ### FrontendABCrepo
+ID de confirmación | Mensaje de confirmación | Fecha de confirmación | Fecha de creación | Autor | Confirmador | Acciones 
+-- | -- | -- | -- | -- | -- | -- 
+real | 19 | 27 |   |   |   |   
+planeado | 19 | 27 | 40 | 54 | 70 | 89 
+	
 
-ID de confirmación
-	
-Mensaje de confirmación
-	
-Fecha de confirmación
-	
-Fecha de creación
-	
-Autor
-	
-Confirmador
-	
-Acciones
 
 [dfd474a9](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2)	fix url imagenes	hace 15 díasCambiar al formato de hora hace 15 díasUTC-5:00Cambiar al formato de hora hace 15 díasUTC-5:00	hace 15 díasCambiar al formato de hora hace 15 díasUTC-5:00Cambiar al formato de hora hace 15 díasUTC-5:00	CaviedesGitHub	CaviedesGitHub	
 Copiar el ID
