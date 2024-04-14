@@ -5,14 +5,9 @@ Todos los commits los he realizado yo. Soy el único integrante del grupo 18.
 ### FrontendABCrepo
 ID de confirmación | Mensaje de confirmación | Fecha de confirmación | Fecha de creación | Autor | Confirmador | Acciones 
 -- | -- | -- | -- | -- | -- | -- 
-real | 19 | 27 |   |   |   |   
+[dfd474a9](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2) | fix url imagenes | hace 15 días | hace 15 días  | CaviedesGitHub  | CaviedesGitHub  | [Examinar](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/browse/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2)
 planeado | 19 | 27 | 40 | 54 | 70 | 89 
 	
-
-
-[dfd474a9](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2)	fix url imagenes	hace 15 díasCambiar al formato de hora hace 15 díasUTC-5:00Cambiar al formato de hora hace 15 díasUTC-5:00	hace 15 díasCambiar al formato de hora hace 15 díasUTC-5:00Cambiar al formato de hora hace 15 díasUTC-5:00	CaviedesGitHub	CaviedesGitHub	
-Copiar el ID
-[Examinar](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/browse/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2)
 [25136c63](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/25136c63ced3c2e6c51ac1be47d67ece82e2b685?region=us-east-2)	Borrar anterior	hace 15 díasCambiar al formato de hora hace 15 díasUTC-5:00Cambiar al formato de hora hace 15 díasUTC-5:00	hace 15 díasCambiar al formato de hora hace 15 díasUTC-5:00Cambiar al formato de hora hace 15 díasUTC-5:00	CaviedesGitHub	CaviedesGitHub	
 Copiar el ID
 [Examinar](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/browse/25136c63ced3c2e6c51ac1be47d67ece82e2b685?region=us-east-2)
