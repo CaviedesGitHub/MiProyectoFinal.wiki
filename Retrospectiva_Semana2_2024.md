@@ -1,12 +1,11 @@
 ## Retrospectiva
 
-Desde que afronte proyecto2 solo, sabia que no iba a ser fácil. Sin embargo ha sido más difícil de lo que pensé. El tiempo escasea ante tantas actividades por desarrollar y muchas de esas actividades son de aprendizaje por lo que te demoran un poco más. Sin embargo el reto me motiva, estoy aprendiendo más que antes porque me toca hacer todo. Desde colocar un numerito de estimación en una tarea hasta una decisión de diseño de alto nivel, como donde se va a desplegar la aplicación. Hacer todas las tareas me ha permitido fortalecer aquellas habilidades o competencias que casi no había desarrollado en la carrera. Hasta ahora estoy contento estando solo, pero creo que he trabajado en exceso y he descuidado otras actividades. De ahora en adelante voy a bajar las expectativas o el alcance del trabajo porque de las 12 horas semanales que debo dedicar a este curso, creo que utilice como 48 horas.
+Desde que afronte proyecto2 solo, sabia que no iba a ser fácil. Afortunadamente le coordinador de la maestría me asigno un tiempo que me permitió realizar el trabajo. El tiempo escasea ante tantas actividades por desarrollar y muchas de esas actividades son de aprendizaje por lo que te demoran un poco más. Sin embargo el reto me motivo, estoy aprendiendo más que antes porque me toca hacer todo. Desde colocar un numerito de estimación en una tarea hasta una decisión de diseño de alto nivel, como donde se va a desplegar la aplicación. Hacer todas las tareas me ha permitido fortalecer aquellas habilidades o competencias que casi no había desarrollado en la carrera. 
 
 Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De como eliminar actividades, o cambiar la forma o frecuencia con que se ejecutan esas actividades con tal de lograr minimizar el tiempo perdido. Toda decisión que tomaba la tomaba teniendo en cuenta como haría el trabajo más rápido. 
 
 ### Seguir Haciendo (Keep doing)
-* La disciplina. Creo que la disciplina en estas dos primeras semanas fue muy importante. El trabajo que afronte en este periodo superaba por mucho mis capacidades. Pero con la disciplina, constancia y dedicación se logro hacer un trabajo bastante extenso.
-* Templanza. Muchas veces me quiso embargar un sentimiento de esto es demasiado, pero con fortaleza pude seguir adelante. No me rendi.
+* La disciplina. Creo que la disciplina a lo largo de estos meses fue muy importante. Aunque el tiempo que tuve fue bueno, sino fuera por la disciplina y constancia posiblemente no habría alcanzado a realizar el trabajo tampoco. 
 * Concentración. Existen muchas distracciones que lo tratan de apartar del camino trazado.
 
 ### Menos de (Less of)
@@ -21,3 +20,4 @@ Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De co
 
 ### Comenzar a (Start doing)
 * Tratar de dominar todo el espectro de la ingeniería de software. A veces me quedo mucho en el backend y descuido el frontend, la administración u otros campos.
+* Tratar todos los aspectos de una historia de usuario de una vez y no volver posteriormente al código de la historia para introducir etiquetas i18n, o etiquetas para referenciar los elementos desde cypress u otros aspectos.
