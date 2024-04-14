@@ -8,8 +8,8 @@
 * [Vídeo MKV Pruebas e2e Móvil Candidato](https://drive.google.com/file/d/1Y2rTZ8bfmlVKxIV57xPW_0MO99O81ELE/view?usp=drive_link)
 
 ### Resultado Pruebas e2e Historias de usuario móvil Login, Signup y Crear Candidato.
-[Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
-![Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
+[Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Auth.png)
+![Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Candidato.png)
 
 ### Resultado Pruebas e2e. Historias de usuario móvil ver candidato, lista de entrevistas, ver entrevista.
 [Resultado Pruebas e2e Historias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
@@ -61,9 +61,9 @@ Inicial | Final
 
 ### Lint
 #### inicial
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/CrearCandidato1.jpg)
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint1.png)
 #### Final
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/CrearCandidato1.jpg)
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint2.png)
 
 # Ejecución Pruebas Primera Semana (Historias Web)
 ## Pruebas e2e
