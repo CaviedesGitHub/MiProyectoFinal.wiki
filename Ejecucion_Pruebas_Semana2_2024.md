@@ -14,10 +14,10 @@
 ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login2.jpg)
 
 #### Historia Signup
-_ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
--- | -- | -- | -- | -- | -- | -- | --
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/SignUp1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) | 27 |   |   |   |   |  
-planeado | 19 | 27 | 40 | 54 | 70 | 89 | 100
+_ | semana1 | semana2 | semana3 
+-- | -- | -- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/SignUp1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) | 27 |   
+planeado | 19 | 27 | 40 
 
 
 _ | semana1 | semana2 
