@@ -1,8 +1,8 @@
 Todos los commits los he realizado yo. Soy el único integrante del grupo 18. 
 
-## Listado Commits Repositorio FrontEnd
+## Listado Commits Repositorios FrontEnd
 
-### FrontendABCrepo
+### FrontendABCrepo (Repositorio en CodeCommit)
 ID de confirmación | Mensaje de confirmación | Fecha de confirmación | Fecha de creación | Autor | Confirmador | Acciones 
 -- | -- | -- | -- | -- | -- | -- 
 [dfd474a9](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2) | fix url imagenes | hace 15 días | hace 15 días  | CaviedesGitHub  | CaviedesGitHub  | [Examinar](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/browse/dfd474a9e4e4200e622b87709f831d846b5324df?region=us-east-2)
@@ -21,7 +21,7 @@ ID de confirmación | Mensaje de confirmación | Fecha de confirmación | Fecha 
 [d978cb68](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/d978cb6852d0e26d4bfef38d3b519ffd8704a10d?region=us-east-2) | Con nueva baseref | hace 4 meses | hace 4 meses  | CaviedesGitHub  | CaviedesGitHub  | [Examinar](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/browse/d978cb6852d0e26d4bfef38d3b519ffd8704a10d?region=us-east-2)
 [e1cfacf8](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/commit/e1cfacf8667307102eaab5ee603c3b5b60b9941b?region=us-east-2) | Primer Commit | hace 4 meses | hace 4 meses  | CaviedesGitHub  | CaviedesGitHub  | [Examinar](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/FrontendABCrepo/browse/e1cfacf8667307102eaab5ee603c3b5b60b9941b?region=us-east-2)
 
-
+### ABC_Jobs (Repositorio en Github)
 ### Archivo con listado completo
 * [Archivo Commits FrontEnd](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/CommitsFrontend.txt)
 
