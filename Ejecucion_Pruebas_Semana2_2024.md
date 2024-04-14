@@ -9,6 +9,9 @@
 
 ## Pruebas de Accesibilidad
 ### Herramienta de Google
+#### Historia Login
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login1.jpg)
+![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login2.jpg)
 ### Small Talk
 ### Lint
 
