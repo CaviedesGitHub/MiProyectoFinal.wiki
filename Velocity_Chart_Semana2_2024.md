@@ -1,5 +1,5 @@
-[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem1.jpg)   
-![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem1.jpg)
+[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem2.jpg)   
+![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem2.jpg)
 
 Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. Para la primera semana cumplimos con los puntos planeados por hacer.
 
