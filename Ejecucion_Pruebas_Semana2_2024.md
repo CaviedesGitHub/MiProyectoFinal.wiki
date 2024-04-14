@@ -12,7 +12,7 @@
 ### Small Talk
 ### Lint
 
-# Ejecución Pruebas Primera Semana
+# Ejecución Pruebas Primera Semana (Historias Web)
 ## Pruebas e2e
 
 ### Videos
