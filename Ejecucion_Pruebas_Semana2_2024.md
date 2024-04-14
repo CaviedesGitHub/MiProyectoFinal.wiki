@@ -7,6 +7,14 @@
 ### Historias del Candidato (Ver Candidato, Lista entrevistas y Resultado Entrevista)
 * [Vídeo MKV Pruebas e2e Móvil Candidato](https://drive.google.com/file/d/1Y2rTZ8bfmlVKxIV57xPW_0MO99O81ELE/view?usp=drive_link)
 
+### Resultado Pruebas e2e Historias de usuario móvil Login, Signup y Crear Candidato.
+[Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
+![Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
+
+### Resultado Pruebas e2e. Historias de usuario móvil ver candidato, lista de entrevistas, ver entrevista.
+[Resultado Pruebas e2e Historias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+![Resultado Pruebas e2e Historias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+
 ## Pruebas de Accesibilidad
 ### Herramienta de Google
 
