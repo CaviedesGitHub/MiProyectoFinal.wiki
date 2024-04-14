@@ -9,9 +9,6 @@
 
 ## Pruebas de Accesibilidad
 ### Herramienta de Google
-#### Historia Login
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login1.jpg)
-![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login2.jpg)
 
 #### Historia Login
 Inicial | Final 
@@ -23,13 +20,25 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/SignUp1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
 
+#### Historia Crear Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/CrearCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ProblemaCreaCandidato.jpg) 
 
-_ | semana1 | semana2 
--- | -- | -- 
-real | 19 | 27 
-planeado | 19 | 27 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/SignUp1.jpg)
-![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg)
+#### Historia Ver Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato2.jpg) 
+
+#### Historia Ver Lista Entrevistas Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand2.jpg) 
+
+#### Historia Ver Entrevista Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
 
 ### Small Talk
 ### Lint
