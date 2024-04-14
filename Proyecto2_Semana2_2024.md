@@ -18,7 +18,8 @@
 * [Detalle de las historias de usuario del sprint 2](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3/backlog)
 
 ### Tablero del Proyecto 
-* [Tablero del Proyecto](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3)
+* [Tablero del Proyecto Sprint2](https://proyectofinal15.atlassian.net/jira/software/c/projects/ABC/boards/3)
+* [Cierre Tablero del Proyecto Sprint1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Cierre_Tablero_Proyecto_Sprint1)
 
 ### Vídeo con evidencias
 * [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1v95Ksi9t-U-OOBqiEZzhtYyjZVF1GIAp/view?usp=drive_link)
