@@ -15,6 +15,8 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login2.jpg) 
 
+La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
+
 #### Historia Signup
 Inicial | Final 
 -- | -- 
@@ -25,15 +27,21 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/CrearCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ProblemaCreaCandidato.jpg) 
 
+La herramienta aquí señala el mismo problema múltiples veces. Lo curioso es que solo ocurre en este fragmento. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material por que una vez que se comienza a editar el campo la herramienta no señala error.
+
 #### Historia Ver Candidato
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato2.jpg) 
 
+Quedo una sugerencia pendiente es la misma del scroll fijo.
+
 #### Historia Ver Lista Entrevistas Candidato
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand2.jpg) 
+
+Quedo una sugerencia pendiente es la misma del scroll fijo. Cuando la lista es lo suficientemente larga no muestra el error.
 
 #### Historia Ver Entrevista Candidato
 Inicial | Final 
