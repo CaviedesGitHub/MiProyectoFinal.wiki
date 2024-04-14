@@ -56,10 +56,8 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
 
-### Small Talk
-* [Vídeo MKV Pruebas SmallTalk Auth](https://drive.google.com/file/d/1z0Ydus6WwhfW5qn4zIMQ2M_BplBA6z62/view?usp=drive_link)
-* [Vídeo MKV Pruebas SmallTalk candidato](https://drive.google.com/file/d/1L1KN3dU7F-TFxB_JMcLeFtrHm9Wwv_yu/view?usp=drive_link)
-* [Vídeo MKV Pruebas SmallTalk](https://drive.google.com/file/d/1dEf0e6zhgYL7AytrotZc66PYxJSkpVFx/view?usp=drive_link)
+### TalkBack
+* [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1dEf0e6zhgYL7AytrotZc66PYxJSkpVFx/view?usp=drive_link)
 
 ### Lint
 #### inicial
