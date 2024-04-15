@@ -97,6 +97,63 @@ Date:   Mon Jan 15 20:07:04 2024 -0500
 ### Archivo con listado completo
 * [Archivo Commits ABC Movil](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/CommitsMovil.txt)
 
+
+`commit e94b7e76bb4800f66fc3d5f1819a878a6cfd0f0b`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Sun Apr 14 18:57:34 2024 -0500`
+
+    `fix fecha, dimensiones, y presen verCand`
+
+`commit b7334b8d99ab4697d909dde6c7a8087f7f6afbe4`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Thu Apr 11 06:40:16 2024 -0500`
+
+    `Accesibilidad`
+
+`commit 57647928b77df307cff1fa811fc4b231f1ad43f8`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Apr 10 13:05:42 2024 -0500`
+
+    `e2e Candidato`
+
+`commit 7654e3f32a93e4896ae57c12883c377f12bd0475`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Thu Feb 22 21:57:11 2024 -0500`
+
+    `Internacionalizacion y fix varios`
+
+`commit 57ac3047475b1bd9de24f92f38a6f48de879151c`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Feb 21 07:38:03 2024 -0500`
+
+    `fix E2e entrega1`
+
+`commit 97e494e3685edabf42ccea24de7ead69c1aa1792`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Feb 21 07:13:30 2024 -0500`
+
+    `fix E2e quitar comentario a tests`
+
+`commit 3536e3a2498f4817bc5f61fe8163d63e76b090dd`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Wed Feb 21 07:10:08 2024 -0500`
+
+    `E2e Parte2 final sin depuracion`
+
+`commit 825dfe29cc82fbe8dd9f1232d68ac4e332fb8f84`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Tue Feb 20 11:16:03 2024 -0500`
+
+    `E2e Parte1`
+
+`commit 5fda93f491aac1295acd4ac682deef99288d03d3`
+`Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>`
+`Date:   Sun Feb 18 22:29:16 2024 -0500`
+
+    `Filtros y Pags en historias de Empresa`
+
+
+
 ### Listado parcial de commits Repositorio ABC Movil
 commit 7654e3f32a93e4896ae57c12883c377f12bd0475
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
