@@ -75,4 +75,5 @@ Y los primeros pasos de su especificación son:
 8. La versión mayor (X.y.z  X > 0) DEBE ser incrementada solamente si se introducen cambios incompatibles con la versión anterior del API público. Este PUEDE incluir cambios de nivel menor y parches. Versiones parche y menores DEBEN ser reiniciadas a 0 cuando una versión mayor es incrementada.
 
 ## Release v1.0
-* [Release v1.0](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ABC_Jobs-1.0.zip)
+* [Web Release v1.0](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ABC_Jobs-1.0.zip)
+* [Movil Release v1.0](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ABC_JobsMovil-1.0.zip)
