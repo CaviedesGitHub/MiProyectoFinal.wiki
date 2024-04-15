@@ -22,5 +22,5 @@
 * [Cierre Tablero del Proyecto Sprint1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Cierre_Tablero_Proyecto_Sprint1)
 
 ### Vídeo con evidencias
-* [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1v95Ksi9t-U-OOBqiEZzhtYyjZVF1GIAp/view?usp=drive_link)
+* [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1jFSPbtTdYFAtEpl0fjCqp5nkMbw5O73B/view?usp=drive_link)
 * [Video con evidencias VoiceThread](https://uniandes.voicethread.com/share/27893575/)
