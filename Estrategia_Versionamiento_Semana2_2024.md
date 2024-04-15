@@ -76,5 +76,5 @@ Y los primeros pasos de su especificación son:
 
 ## Release v1.0
 * [Web Release v1.0](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ABC_Jobs-1.0.zip)
-* [Movil Release v1.0](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/AbcJobsMovil-1.0.zip)
-* [APK Sprint1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ABC1.apk)
+* [Movil Release v1.0](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/AbcJobsMovil-1.1.zip)
+* [APK Sprint1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/archivos/ABC11.apk)
