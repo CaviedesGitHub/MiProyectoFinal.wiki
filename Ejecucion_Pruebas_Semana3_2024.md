@@ -9,20 +9,20 @@
 * [Vídeo MKV Pruebas e2e Entrevistas](https://drive.google.com/file/d/1QX_bXgQ0VzeKoNScpaycncF2AZmHcfWO/view?usp=drive_link)
 
 ### Pruebas e2e: Historia de usuario Listar Puestos.
-[Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
-![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eAuth_2024_Sem1.png)
+[Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
+![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
 
 ### Pruebas e2e: Historias de usuario asignación candidato.
-[Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
-![Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+[Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_asignacion.png)
+![Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_asignacion.png)
 
 ### Pruebas e2e: Historias de usuario listar evaluaciones y crear evaluación.
-[Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
-![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+[Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_evaluaciones.png)
+![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_evaluaciones.png)
 
 ### Pruebas e2e: Historias de usuario listar entrevistas, editar entrevista y ver entrevista.
-[Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
-![Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+[Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_entrevistas.png)
+![Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_entrevistas.png)
 
 
 ## Pruebas Backend
