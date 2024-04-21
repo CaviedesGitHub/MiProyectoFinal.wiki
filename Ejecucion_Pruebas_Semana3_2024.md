@@ -20,6 +20,11 @@
 [Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
 ![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
 
+### Pruebas e2e: Historias de usuario listar entrevistas, editar entrevista y ver entrevista.
+[Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+![Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2eEmpresa_2024_Sem1.png)
+
+
 ## Pruebas Backend
 ### Pruebas Unitarias
 #### Microservicio Auth
