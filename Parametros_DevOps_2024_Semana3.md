@@ -5,17 +5,17 @@ La comunicación que es necesaria entre los microservicios sigue igual. Los camb
 
 Para esta tercera semana y como lo sugirió el tutor se va cambiar y a aumentar el parámetro de cobertura de pruebas unitarias. De este parámetro depende si el despliegue del nuevo Commit se hace o se cancela. Para esta semana los parámetros quedaron así:
 
-| Cubrimiento | Archivo |
-|--|--|
-|79%|Microservicio Auth |
-|64%|Microservicio Empresas |
-|71%|Microservicio Candidato |
-|62%|Microservicio Perfiles |
-|80%|Microservicio PruebasTec |
-|90%|Microservicio Validador |
-|86%|Microservicio Motor1 |
-|86%|Microservicio Motor2 |
-|86%|Microservicio Motor3 |
+| Cubrimiento Minimo| Archivo | Cubrimiento Real
+|--|--|--|
+|79%|Microservicio Auth | 82%
+|64%|Microservicio Empresas | 66%
+|71%|Microservicio Candidato | 74%
+|62%|Microservicio Perfiles | 64%
+|80%|Microservicio PruebasTec | 84% 
+|90%|Microservicio Validador | 94%
+|86%|Microservicio Motor1 | 91%
+|86%|Microservicio Motor2 | 91%
+|86%|Microservicio Motor3 | 91%
 
 
 ## Cuenta AWS 1
