@@ -3,6 +3,7 @@ El servicio elegido para el despliegue de los microservicios fue Elasticbeanstal
 La comunicación que es necesaria entre los microservicios sigue igual. Los cambios en la arquitectura son mostrados aquí:
 [Diagramas de Despliegue](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Despliegue)
 
+Para esta tercera semana y como lo sugirió el tutor se va cambiar y a aumentar el parámetro de cobertura de pruebas unitarias. De este parámetro depende si el despliegue del nuevo Commit se hace o se cancela. Para esta semana los parámetros quedaron así:
 
 ## Cuenta AWS 1
 
