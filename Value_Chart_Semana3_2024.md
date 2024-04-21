@@ -1,12 +1,12 @@
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem2.jpg)
-![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem2.jpg)
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem3.jpg)
+![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem3.jpg)
 
-Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para el primer sprint se logro entregar los puntos de valor planeados.
+Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la tercera semana se logro entregar los puntos de valor planeados.
 
 ### Tabla datos gráfico
 _ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
 -- | -- | -- | -- | -- | -- | -- | --
-real | 19 | 27 |   |   |   |   |  
+real | 19 | 27 |  40 |   |   |   |  
 planeado | 19 | 27 | 40 | 54 | 70 | 89 | 100
 
 ## Puntos de Valor
@@ -32,13 +32,13 @@ Ver resultado entrevista (Móvil) | 3 | 1 | 2
 ### Sprint2
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
 -- | -- | -- | --
-Lista de Trabajos   de la empresa (Web) | 8 | 3 | 
-Asignación candidato a trabajo (Web) | 5 | 3 | 
-Ver resultado entrevista (Web) | 3 | 1 | 
-Editar resultado entrevista (Web) | 5 | 1 | 
-Lista entrevistas de la empresa (Web) | 8 | 1 | 
-Listar evaluaciones de un trabajo (Web) | 5 | 2 | 
-Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 
+Lista de Trabajos   de la empresa (Web) | 8 | 3 | 3
+Asignación candidato a trabajo (Web) | 5 | 3 | 3
+Ver resultado entrevista (Web) | 3 | 1 | 3
+Editar resultado entrevista (Web) | 5 | 1 | 3
+Lista entrevistas de la empresa (Web) | 8 | 1 | 3
+Listar evaluaciones de un trabajo (Web) | 5 | 2 | 3
+Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 3
 Ver empresa (Movil) | 5 | 1 | 
 Lista trabajos asignados empresa (Movil) | 8 | 2 | 
 Lista evaluaciones trabajo (Movil) | 5 | 2 |
