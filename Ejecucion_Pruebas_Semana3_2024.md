@@ -28,11 +28,17 @@
 ### Pruebas Unitarias
 
 #### Microservicio Empresa
-[Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Empresa_2024_Sem1.png)
-![Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Empresa_2024_Sem1.png)
+[Pruebas Unitarias Empresa Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte1.png)
+![Pruebas Unitarias Empresa Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte1.png)
 
-[Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Empresas_2024_Sem1.png)
-![Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Empresas_2024_Sem1.png)
+[Pruebas Unitarias Empresa Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte2.png)
+![Pruebas Unitarias Empresa Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte2.png)
+
+[Pruebas Unitarias Empresa Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte3.png)
+![Pruebas Unitarias Empresa Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte3.png)
+
+[Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_unitarias_empresa.png)
+![Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_unitarias_empresa.png)
 
 #### Microservicio Auth
 [Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Auth_2024Sem1.png)
@@ -55,11 +61,11 @@
 ### Pruebas de Integración
 
 #### Microservicio Empresa
-[Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Empresas_2024_sem1.png)
-![Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Empresas_2024_sem1.png)
+[Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_integracion_empresas.png)
+![Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_integracion_empresas.png)
 
-[Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
-![Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_EmpresasInt_2024_Sem1.png)
+[Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_integracion_empresas.png)
+![Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_integracion_empresas.png)
 
 #### Microservicio Validador
 [Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
