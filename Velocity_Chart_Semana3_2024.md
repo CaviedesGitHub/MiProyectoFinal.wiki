@@ -1,5 +1,5 @@
-[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem2.jpg)   
-![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem2.jpg)
+[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem3.jpg)   
+![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem3.jpg)
 
 Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. Para el primer sprint cumplí con los puntos planeados por hacer.
 
@@ -7,7 +7,7 @@ Los datos de este gráfico son los puntos de historias de usuario planeados por 
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|
-|51 | 51 | 31 | 31 |  | 39 |  | 47 |  | 44 |  | 47 |  | 45 |
+|51 | 51 | 31 | 31 | 39 | 39 |  | 47 |  | 44 |  | 47 |  | 45 |
 
 ## Puntos de Historia
 ### Sprint1
@@ -32,13 +32,13 @@ Ver resultado entrevista (Móvil) | 3 | 1 | 2
 ### Sprint2
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
 -- | -- | -- | --
-Lista de Trabajos   de la empresa (Web) | 8 | 3 | 
-Asignación candidato a trabajo (Web) | 5 | 3 | 
-Ver resultado entrevista (Web) | 3 | 1 | 
-Editar resultado entrevista (Web) | 5 | 1 | 
-Lista entrevistas de la empresa (Web) | 8 | 1 | 
-Listar evaluaciones de un trabajo (Web) | 5 | 2 | 
-Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 
+Lista de Trabajos   de la empresa (Web) | 8 | 3 | 3
+Asignación candidato a trabajo (Web) | 5 | 3 | 3
+Ver resultado entrevista (Web) | 3 | 1 | 3
+Editar resultado entrevista (Web) | 5 | 1 | 3
+Lista entrevistas de la empresa (Web) | 8 | 1 | 3
+Listar evaluaciones de un trabajo (Web) | 5 | 2 | 3
+Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 3
 Ver empresa (Movil) | 5 | 1 | 
 Lista trabajos asignados empresa (Movil) | 8 | 2 | 
 Lista evaluaciones trabajo (Movil) | 5 | 2 |
