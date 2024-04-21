@@ -11,6 +11,9 @@
 * [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana1_2024)
 * [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity_Chart_Semana1_2024)
 * [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value_Chart_Semana1_2024)
+* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana3_2024)
+* [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity_Chart_Semana3_2024)
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value_Chart_Semana3_2024)
 
 
 ### Tablero del Proyecto 
