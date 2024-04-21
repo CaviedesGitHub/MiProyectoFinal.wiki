@@ -1,5 +1,195 @@
 Todos los commits los he realizado yo. Soy el único integrante del grupo 18. 
 
+## Listado Commits backend 
+
+### Repositorio Empresas
+
+commit a08db761c46cd904ebba02bf0a575f0354851cb9
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Apr 21 14:25:54 2024 -0500
+
+    Activacion otros tests de integracion
+
+commit 88bb67a789dd2a32c6db269dae844a37852ebbdc
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 20 21:46:08 2024 -0500
+
+    Pruebas unitarias y fix de cobertura minima
+
+commit 7f53e858bde2391edfce9e466f90889a1fcf0a64
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 20 17:16:07 2024 -0500
+
+    Pruebas de Integracion para cada historia
+
+commit ba2dbc7c13dd1e5d57ea74e271eac189f5f920cf
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Mon Mar 11 08:01:48 2024 -0500
+
+    Pruebas unitarias
+
+commit e04a5df36339481e6cc5c856e1255f56ed3d6fc8
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Mar 1 07:10:44 2024 -0500
+
+    commit inicial con uri bien  de nuevo
+
+commit 699baf8726f5e81ff1c596f1e65c4fe5355f4752
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Mar 1 06:54:38 2024 -0500
+
+    commit inicial otra bd de nuevo
+
+commit b361b03e639dcbdcb926d57703a8fed6c725d791
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Mar 1 06:07:44 2024 -0500
+
+    commit inicial fix uri bd
+
+commit a80409a9992099d435cfe2458c9fd1da89a67a86
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Mar 1 05:59:34 2024 -0500
+
+    commit inicial de nuevo
+
+commit 5dc411da999b6dbd9f44b449f3161c79425533f2
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Mar 1 05:47:36 2024 -0500
+
+    commit inicial conex otra bd
+
+commit 6e1984890a254e70a6d50a904b483cd93d954203
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Thu Feb 29 23:07:59 2024 -0500
+
+    commit inicial sin tests
+
+commit 61142b6663cd00f4d329c305ba11cbedf79c4e1e
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Thu Feb 29 21:54:15 2024 -0500
+
+    commit inicial
+
+commit 5c97ea0ba405ed6ab8372cbc3323f9b93e45f3b6
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Jan 20 08:44:14 2024 -0500
+
+    version2
+
+commit bf3a154caf280d150dacb1dae6435a1d9f0f9b50
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Mon Dec 18 23:32:04 2023 -0500
+
+    cambio del sistema
+
+commit cd48cef7f9bab47d50216ddd6d18a0e206fc8370
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Dec 8 19:32:12 2023 -0500
+
+    Config Nueva Base de Datos
+
+commit 6acdb384983885c8915cd9b63d30f9b0a6599ae5
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Thu Dec 7 22:59:36 2023 -0500
+
+    Ajustes Varios
+
+commit dc3adcadf91ad4be04fd9b998b4341ac86870e72
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Oct 28 21:31:55 2023 -0500
+
+    prueba empresas
+
+commit 8ab4ce09289fe917eb8dba6bffe61bbfa7adcfc5
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Fri Oct 27 08:41:30 2023 -0500
+
+    ver pruebas empresas
+
+commit 99ec24b5c93176846ad9fb071a685ba370918ea6
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Wed Oct 25 04:59:39 2023 -0500
+
+    fix repeticion prueba
+
+commit ae15f937eb6d3f48e6d6bb56541bbeb41737dea3
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Oct 22 16:16:49 2023 -0500
+
+    ver coverage
+
+commit 5dfb9be354b94a94beca4a4e0d40fa639ebfde66
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Oct 21 21:41:06 2023 -0500
+
+    pruebas unitarias y de integracion
+
+commit fe2066ece6c025693e025d1e34468c716cea1423
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Oct 21 11:13:23 2023 -0500
+
+    version 0.3.0
+
+commit 287008f9638eb706e36b90d01da03323ff8978bc
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Thu Oct 19 09:32:24 2023 -0500
+
+    Empresas version2
+
+commit 933ff3edb52027e8a454cd082e5f07eded0d9603
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Tue Oct 17 10:17:08 2023 -0500
+
+    EndPoint DetalleEmpresaUsuario
+
+commit d0367d4110fabb1b8887ab5ff3867f2056a19877
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Tue Oct 17 09:51:44 2023 -0500
+
+    EndPoint Empresa Detalle
+
+commit 012721134d866c91bd86cd927f1200092b51bbbc
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Tue Oct 17 05:29:15 2023 -0500
+
+    endpoit miempresa
+
+commit 9cbc517c85664c8097c4970c0713d7100cbbf961
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Oct 15 23:18:16 2023 -0500
+
+    Diferencia de mensajes
+
+commit a6124bb86bee7fa1553642b6d605296fa0ec6be6
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Oct 15 22:56:56 2023 -0500
+
+    Authorizacion Empresa
+
+commit f694eff9c08a24c2665755512aec28f3411f3855
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Oct 15 13:26:09 2023 -0500
+
+    fix CORS
+
+commit 2a6a0d4ce8e7b185c0da99ee349922f727d7aad6
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Wed Oct 11 20:51:00 2023 -0500
+
+    Fix Config AWS Direcciones
+
+commit a275942588d9ecb47b6d231b31f4686218cdbedf
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Wed Oct 11 20:00:00 2023 -0500
+
+    Config AWS Direcciones
+
+commit 10933f005efdd1d63860c9e6f791a8a387f58164
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Wed Oct 11 18:17:10 2023 -0500
+
+    Inicio Empresas
+
 ## Listado Commits Repositorios FrontEnd
 
 ### FrontendABCrepo (Repositorio en CodeCommit)
@@ -152,166 +342,3 @@ Date:   Sun Feb 18 22:29:16 2024 -0500
 
     Filtros y Pags en historias de Empresa
 
-## Listado Commits Repositorio backend Candidatos 
-
-Aquí un ejemplo de commits hecho en el repositorio de candidatos:
-
-Como se puede ver los commits que están al tope de esta lista tienen el mismo mensaje, porque estaba luchando por encontrar la sintaxis correcta del shell de linux para que me aceptara la condición del porcentaje de cobertura.
-
-### Lista ejemplo de commits realizados, en este caso repositorio candidato
-
-commit a53bd69265cc3e82ce76f9c619f45486f0578957
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 06:58:39 2023 -0500
-
-    inicio pruebas
-
-commit 62280ff3ed7aa077f9d8a306cb97af54b1d5a20f
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 06:48:43 2023 -0500
-
-    inicio pruebas
-
-commit f5db668602c7114020595e3fdbf98e69b1b664ba
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 06:44:47 2023 -0500
-
-    inicio pruebas
-
-commit 20d182fe77a87e52dfd6ccfceebd9d6ba8a1fdd9
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 00:37:46 2023 -0500
-
-    inicio pruebas
-
-commit a34b4dc4dcb41decbe045fc5ebe6b523d8188e90
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 00:21:22 2023 -0500
-
-    inicio pruebas
-
-commit 02745fbeff367343173003ec1373251e4be4f33d
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 00:17:20 2023 -0500
-
-    inicio pruebas
-
-commit e8d8d5ed8036b23be326401d966f79911cb00afa
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 14 00:10:54 2023 -0500
-
-    inicio pruebas
-
-commit 17c61fd15e934055579372a7e59f6629ca2b0fc4
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 23:57:59 2023 -0500
-
-    inicio pruebas
-
-commit 4cf83c9dcdc07b5a5faf7a1917caf5df715ca005
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 23:50:15 2023 -0500
-
-    inicio pruebas
-
-commit 8a391d5eaa1b5f8631022167e8aa5fc95f46c87d
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 23:46:14 2023 -0500
-
-    inicio pruebas
-
-commit 9e227966e0cf8efb2d9224e881e619c5810d5a72
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 21:44:08 2023 -0500
-
-    inicio pruebas
-
-commit a614c96cee46d53ec6c39e538c0c04de492e8266
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 21:21:21 2023 -0500
-
-    inicio pruebas
-
-commit df2c23a4c714be26ab20df1947fa044cf5cdda56
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 16:14:39 2023 -0500
-
-    inicio pruebas
-
-commit 390c1fcaead8412a36cba785804c58c2ef2ba5ff
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 15:53:04 2023 -0500
-
-    inicio pruebas
-
-commit f5ee489f80d25dd3c49c0547fcee15cddbf9828b
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 15:27:08 2023 -0500
-
-    inicio pruebas
-
-commit 5faac0d1f3c420fbb266e6d3e7d9b811296385bb
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 15:22:00 2023 -0500
-
-    inicio pruebas
-
-commit 87368835eef0513cc8a27ad3ae689e62f0f0b69f
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 15:02:06 2023 -0500
-
-    inicio pruebas
-
-commit 85bf93e6949975e4b7b60b251e3206bb2061d60f
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 14:40:18 2023 -0500
-
-    inicio pruebas
-
-commit e056bde3e9bab096a8487923175618c02a297c69
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 13 14:28:04 2023 -0500
-
-    inicio pruebas
-
-commit fe62f4d464e788cbd746f654d123e0ec9c343971
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 20:55:22 2023 -0500
-
-    Fix Config AWS Direcciones
-
-commit bb5928c6494590fb32ecb84dff549ba2befac76f
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 19:57:06 2023 -0500
-
-    Config AWS Direcciones
-
-commit a9065d0152b4bffd1e8d7cfb71a0c95e8a2503d0
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 15:36:07 2023 -0500
-
-    config BD
-
-commit 4460fa54751cb524c9c7c968acaaf0fcb897edff
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 06:57:14 2023 -0500
-
-    buildspec.yml
-
-commit 128de59ae0add648450c6a82d3c17ffe24af59d6
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 06:44:06 2023 -0500
-
-    config ebs aws
-
-commit acb60ee51828a327974c8ad3aad97ec5388416ba
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 06:29:33 2023 -0500
-
-    Candidato Inicial
-
-commit 3e148cd11a4458036a2f5b4b1f20ba772022af10
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 06:26:23 2023 -0500
-
-    Initial commit
