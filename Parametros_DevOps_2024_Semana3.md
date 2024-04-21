@@ -1,1 +1,64 @@
-ok
+## NOTA
+El servicio elegido para el despliegue de los microservicios fue Elasticbeanstalk, esta plataforma en la cuenta AWS gratuita que estoy usando no me ha dejado subir mas de cinco microservicios en sus respectivos entornos. Me informa de un error en el numero de maquinas ec2. Por tal razón la solución adoptada fue la de crear una segunda cuenta gratuita y colocar otros 5 microservicios ahí.
+La comunicación que es necesaria entre los microservicios sigue igual. Los cambios en la arquitectura son mostrados aquí:
+[Diagramas de Despliegue](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Despliegue)
+
+
+## Cuenta AWS 1
+
+### Evidencia Repos (CodeCommit)
+* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/repos.png)
+![Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/repos.png)
+### Evidencia Projectos de Compilacion (CodeBuild)
+* [Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/build.png)
+![Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/build.png)
+### Evidencia Pipeline de automatización (CodePipeline)
+* [Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pipes.png)
+![Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pipes.png)
+### Evidencia despliegue APP (Elastic Beanstalk)
+* [Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegueapp.png)
+![Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegueapp.png)
+### Evidencia despliegues Microservicios en su Entorno (Environment ElasticBeanstalk)
+* [Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue2.png)
+![Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue2.png)
+
+   
+   
+
+## Cuenta AWS 2
+
+### Evidencia Repos (CodeCommit)
+* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/reposaws1.png)
+![Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/reposaws1.png)
+### Evidencia Projectos de Compilacion (CodeBuild)
+* [Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/buildaws1.png)
+![Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/buildaws1.png)
+### Evidencia Evidencia Pipeline de automatización (CodePipeline)
+* [Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pipesaws1.png)
+![Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pipesaws1.png)
+### Evidencia despliegue APP (Elastic Beanstalk)
+* [Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegueappaws1.png)
+![Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegueappaws1.png)
+### Evidencia despliegues Microservicios en su Entorno (Environment ElasticBeanstalk)
+* [Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue2aws1.png)
+![Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/despliegue2aws1.png)
+
+
+
+## Cuenta AWS 3
+
+### Evidencia Repos (CodeCommit)
+* [Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Repo.png)
+![Evidencia Repos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Repo.png)
+### Evidencia Projectos de Compilacion (CodeBuild)
+* [Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3CodeBuild.png)
+![Evidencia Projectos de Compilación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3CodeBuild.png)
+### Evidencia Evidencia Pipeline de automatización (CodePipeline)
+* [Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Pipeline.png)
+![Evidencia Pipeline de automatizacion](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3Pipeline.png)
+### Evidencia despliegue APP (Elastic Beanstalk)
+* [Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3EBSapp.png)
+![Evidencia despliegue APP](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3EBSapp.png)
+### Evidencia despliegues Microservicios en su Entorno (Environment ElasticBeanstalk)
+* [Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3MicroOk.png)
+![Evidencia despliegues Microservicios](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS3MicroOk.png)
