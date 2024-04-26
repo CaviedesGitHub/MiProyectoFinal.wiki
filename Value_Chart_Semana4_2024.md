@@ -1,7 +1,7 @@
 * [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem4.jpg)
 ![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem4.jpg)
 
-Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la tercera semana se logro entregar los puntos de valor planeados.
+Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la cuarta semana se logro entregar los puntos de valor planeados.
 
 ### Tabla datos gráfico
 _ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
