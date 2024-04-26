@@ -6,4 +6,4 @@ Este grafico muestra la cantidad de trabajo en puntos de historia que hay que ha
 | | Inicio | sprint1 | sprint2 | sprint3
 |--|-- | -- | -- | --
 | |0 | 1 | 2 | 3
-|Puntos HU faltantes|304 | 222 |   |  
+|Puntos HU faltantes|304 | 222 | 136  |  
