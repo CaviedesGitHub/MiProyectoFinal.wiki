@@ -5,6 +5,7 @@ Desde que afronte proyecto2 solo, sabia que no iba a ser fácil. Afortunadamente
 Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De como eliminar actividades, o cambiar la forma o frecuencia con que se ejecutan esas actividades con tal de lograr minimizar el tiempo perdido. Toda decisión que tomaba la tomaba teniendo en cuenta como haría el trabajo más rápido. 
 
 ### Seguir Haciendo (Keep doing)
+* A medida que repito actividades, aprendo métodos para hacerlas más eficientemente. Demoro menos tiempo ahora en ciertas actividades que cuando comencé el proyecto.
 * La disciplina. Creo que la disciplina a lo largo de estos meses fue muy importante. Aunque el tiempo que tuve fue bueno, sino fuera por la disciplina y constancia posiblemente no habría alcanzado a realizar el trabajo tampoco. 
 * Concentración. Existen muchas distracciones que lo tratan de apartar del camino trazado.
 
