@@ -1,4 +1,72 @@
 # Resultados de ejecutar las pruebas   
+ 
+# Ejecución pruebas Cuarta semana Semana (Historias Móvil)
+## Pruebas e2e
+### Historias para acceso a la plataforma (Registro Candidato, Login y Signup)
+* [Vídeo MKV Pruebas e2e Móvil Auth](https://drive.google.com/file/d/1X_C4cXkC99FpTl55l0cSSUXWyHN2uxv1/view?usp=drive_link)
+
+### Historias del Candidato (Ver Candidato, Lista entrevistas y Resultado Entrevista)
+* [Vídeo MKV Pruebas e2e Móvil Candidato](https://drive.google.com/file/d/1Y2rTZ8bfmlVKxIV57xPW_0MO99O81ELE/view?usp=drive_link)
+
+### Resultado Pruebas e2e Historias de usuario móvil Login, Signup y Crear Candidato.
+[Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Auth.png)
+![Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Auth.png)
+
+### Resultado Pruebas e2e. Historias de usuario móvil ver candidato, lista de entrevistas, ver entrevista.
+[Resultado Pruebas e2e Historias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Candidato.png)
+![Resultado Pruebas e2e Historias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Candidato.png)
+
+## Pruebas de Accesibilidad
+### Herramienta de Google
+
+#### Historia Login
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Login2.jpg) 
+
+La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
+
+#### Historia Signup
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/SignUp1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
+
+#### Historia Crear Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/CrearCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ProblemaCreaCandidato.jpg) 
+
+La herramienta aquí señala el mismo problema múltiples veces. Lo curioso es que solo ocurre en este fragmento. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material por que una vez que se comienza a editar el campo la herramienta no señala error.
+
+#### Historia Ver Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato2.jpg) 
+
+Quedo una sugerencia pendiente es la misma del scroll fijo.
+
+#### Historia Ver Lista Entrevistas Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand2.jpg) 
+
+Quedo una sugerencia pendiente es la misma del scroll fijo. Cuando la lista es lo suficientemente larga no muestra el error.
+
+#### Historia Ver Entrevista Candidato
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
+
+### TalkBack
+* [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1dEf0e6zhgYL7AytrotZc66PYxJSkpVFx/view?usp=drive_link)
+
+### Lint
+#### inicial
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint1.png)
+#### Final
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint2.png)
+
+# Ejecución pruebas Cuarta semana Semana (Historias Web)
 
 ## Pruebas e2e
 
