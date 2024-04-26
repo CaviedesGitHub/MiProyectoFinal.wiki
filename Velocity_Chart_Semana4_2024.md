@@ -1,5 +1,5 @@
-[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem3.jpg)   
-![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem3.jpg)
+[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem4.jpg)   
+![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem4.jpg)
 
 Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. Para el tercer sprint cumplí con los puntos planeados por hacer.
 
@@ -7,7 +7,7 @@ Los datos de este gráfico son los puntos de historias de usuario planeados por 
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|
-|51 | 51 | 31 | 31 | 39 | 39 |  | 47 |  | 44 |  | 47 |  | 45 |
+|51 | 51 | 31 | 31 | 39 | 39 | 47 | 47 |  | 44 |  | 47 |  | 45 |
 
 ## Puntos de Historia
 ### Sprint1
@@ -39,13 +39,13 @@ Editar resultado entrevista (Web) | 5 | 1 | 3
 Lista entrevistas de la empresa (Web) | 8 | 1 | 3
 Listar evaluaciones de un trabajo (Web) | 5 | 2 | 3
 Agregar nueva evaluación de un trabajo (Web) | 5 | 2 | 3
-Ver empresa (Movil) | 5 | 1 | 
-Lista trabajos asignados empresa (Movil) | 8 | 2 | 
-Lista evaluaciones trabajo (Movil) | 5 | 2 |
-Agregar evaluacion (Movil) | 5 | 3 |
-Lista de trabajo sin asignación (Movil) | 8 | 2 |
-Asignar candidato a trabajo (Movil) | 8 | 2 |
-Listado Entrevistas de la Empresa (Movil) | 8 | 2 |
+Ver empresa (Movil) | 5 | 1 | 4
+Lista trabajos asignados empresa (Movil) | 8 | 2 | 4
+Lista evaluaciones trabajo (Movil) | 5 | 2 | 4
+Agregar evaluacion (Movil) | 5 | 3 | 4
+Lista de trabajo sin asignación (Movil) | 8 | 2 | 4
+Asignar candidato a trabajo (Movil) | 8 | 2 | 4
+Listado Entrevistas de la Empresa (Movil) | 8 | 2 | 4
 
 
 ### Sprint3
