@@ -1,6 +1,6 @@
 # Resultados de ejecutar las pruebas   
  
-# Ejecución pruebas Cuarta semana Semana (Historias Móvil)
+# Ejecución pruebas Cuarta Semana (Historias Móvil)
 ## Pruebas e2e
 ### Historias para acceso a la plataforma (Registro Candidato, Login y Signup)
 * [Vídeo MKV Pruebas e2e Móvil Auth](https://drive.google.com/file/d/1X_C4cXkC99FpTl55l0cSSUXWyHN2uxv1/view?usp=drive_link)
