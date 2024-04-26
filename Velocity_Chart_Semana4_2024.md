@@ -1,7 +1,7 @@
 [Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem4.jpg)   
 ![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem4.jpg)
 
-Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. Para el tercer sprint cumplí con los puntos planeados por hacer.
+Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. Para la cuarta semana (fin del sprint 2) cumplí con los puntos planeados por hacer.
 
 ### Tabla datos gráfico
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
