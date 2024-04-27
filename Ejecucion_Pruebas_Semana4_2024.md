@@ -29,34 +29,39 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstEvals_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ListaEvals_Imagen2.jpg) 
 
-La herramienta aquí señala el mismo problema múltiples veces. Lo curioso es que solo ocurre en este fragmento. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material por que una vez que se comienza a editar el campo la herramienta no señala error.
+La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
 
 #### Historia Crear Evaluación
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_CrearEval_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_CrearEvaluacion_Imagen2.jpg) 
 
-Quedo una sugerencia pendiente es la misma del scroll fijo.
+Este es un problema de contraste del color. Lo curioso es que solo ocurre en este fragmento y solo en ese control. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material design por que una vez que se comienza a editar el campo la herramienta no señala error.
+
 
 #### Historia Ver Lista trabajos sin Asignación
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ListJobsSinAsig_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
 
-Quedo una sugerencia pendiente es la misma del scroll fijo. Cuando la lista es lo suficientemente larga no muestra el error.
+No Quedo ninguna sugerencia pendiente.
 
 #### Historia Asignar Candidato
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_AsignarCandidato_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
 
+No Quedo ninguna sugerencia pendiente.
+
 #### Historia Listar Entrevistas
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstEntrevistas_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
 
+No Quedo ninguna sugerencia pendiente.
+
 ### TalkBack
-* [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1dEf0e6zhgYL7AytrotZc66PYxJSkpVFx/view?usp=drive_link)
+* [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1lU92rvEn74L_zRQIHcTNl3zDRSkhg41h/view?usp=drive_link)
 
 ### Lint
 #### inicial
