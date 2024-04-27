@@ -31,31 +31,36 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstJobsAsig_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
 
-#### Historia Crear Candidato
+#### Historia Lista Evaluaciones de un Trabajo
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/CrearCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ProblemaCreaCandidato.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstEvals_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ListaEvals_Imagen2.jpg) 
 
 La herramienta aquí señala el mismo problema múltiples veces. Lo curioso es que solo ocurre en este fragmento. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material por que una vez que se comienza a editar el campo la herramienta no señala error.
 
-#### Historia Ver Candidato
+#### Historia Crear Evaluación
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerCandidato2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_CrearEval_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_CrearEvaluacion_Imagen2.jpg) 
 
 Quedo una sugerencia pendiente es la misma del scroll fijo.
 
-#### Historia Ver Lista Entrevistas Candidato
+#### Historia Ver Lista trabajos sin Asignación
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ListaEVCand2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ListJobsSinAsig_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
 
 Quedo una sugerencia pendiente es la misma del scroll fijo. Cuando la lista es lo suficientemente larga no muestra el error.
 
-#### Historia Ver Entrevista Candidato
+#### Historia Asignar Candidato
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VerEVCand1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_AsignarCandidato_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
+
+#### Historia Listar Entrevistas
+Inicial | Final 
+-- | -- 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstEntrevistas_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
 
 ### TalkBack
 * [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1dEf0e6zhgYL7AytrotZc66PYxJSkpVFx/view?usp=drive_link)
