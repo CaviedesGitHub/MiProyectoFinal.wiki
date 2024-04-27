@@ -10,7 +10,7 @@ Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De co
 * Concentración. Existen muchas distracciones que lo tratan de apartar del camino trazado.
 
 ### Menos de (Less of)
-* Realizar trabajo de tipos de tareas distintos. El hecho de cambiar entre trabajar una tarea a otra de un tipo diferente incrementa el tiempo invertido. Es mejor tratar de desarrollar o realizar las tareas de un mismo tipo y después de acabar pasar a las de otro tipo en la medida de lo posible.
+* Realizar trabajo de tipos de tareas distintos. El hecho de cambiar entre trabajar una tarea a otra de un tipo diferente incrementa el tiempo invertido. Es mejor tratar de desarrollar o realizar las tareas de un mismo tipo y después de acabar pasar a las de otro tipo, esto en la medida de lo posible.
 * Me gustaría dejar de consultar tanto en internet u otras fuentes, referencia sobre los comandos de los lenguajes de programación. Me gustaría tener un mayor dominio de ellos y bueno si, de vez en cuando consultar por un tema, pero que esto no sea tan frecuente como ahora.
 * Casi siempre estoy corriendo contra el tiempo. Me gustaría disminuir eso, aunque a veces es imposible y hasta bueno que ocurra pero no con tanta frecuencia.
 
