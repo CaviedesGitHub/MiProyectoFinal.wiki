@@ -2,11 +2,8 @@
  
 # Ejecución pruebas Cuarta Semana (Historias Móvil)
 ## Pruebas e2e
-### Historias para acceso a la plataforma (Registro Candidato, Login y Signup)
-* [Vídeo MKV Pruebas e2e Móvil Auth](https://drive.google.com/file/d/1X_C4cXkC99FpTl55l0cSSUXWyHN2uxv1/view?usp=drive_link)
-
-### Historias del Candidato (Ver Candidato, Lista entrevistas y Resultado Entrevista)
-* [Vídeo MKV Pruebas e2e Móvil Candidato](https://drive.google.com/file/d/1Y2rTZ8bfmlVKxIV57xPW_0MO99O81ELE/view?usp=drive_link)
+### Historias Móviles Semana4 (Lista Trabajos Sin Asig, Asignación candidato, Lista Trabajos con Asig, Lista de Evaluaciones, crear Evaluación, Ver Empresa, listar entrevistas empresa)
+* [Vídeo MKV Pruebas e2e Móvil Semana4](https://drive.google.com/file/d/1MlIOmJWxkbR3tX-hnsGhsP4SZgxo6bs_/view?usp=drive_link)
 
 ### Resultado Pruebas e2e Historias de usuario móvil Login, Signup y Crear Candidato.
 [Resultado Pruebas e2e Historias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/E2E_Results_Auth.png)
