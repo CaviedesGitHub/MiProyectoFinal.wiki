@@ -2,6 +2,36 @@ Todos los commits los he realizado yo. Soy el único integrante del grupo 18.
 
 ## Listado Commits Repositorio ABC Movil 
 
+commit 19288fe942c6c2198b7ff627e8e299fb92a2f172
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 27 13:58:29 2024 -0500
+
+    Nuevo APK
+
+commit 66f303da6aab198805c475f666e0e08a66dd66bf
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 27 13:55:55 2024 -0500
+
+    Borrar apk anterior
+
+commit 90dc8082309e30678e6d7b2c733d0a74af1b434c
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 27 13:52:21 2024 -0500
+
+    fix version spanish
+
+commit 6e302ed966f0524bf64fae9a2e4f16a91c4da884
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 27 13:29:11 2024 -0500
+
+    fix nombre cumplen perfil
+
+commit 4180093c96c1ba8f9fa21d9a9763aee77fd85ef4
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat Apr 27 09:43:43 2024 -0500
+
+    APK segundo Sprint
+
 commit fd8e84d158181521e5ef8dcb426e50a0742fade7
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sat Apr 27 09:28:46 2024 -0500
