@@ -15,6 +15,7 @@ Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De co
 * Casi siempre estoy corriendo contra el tiempo. Me gustaría disminuir eso, aunque a veces es imposible y hasta bueno que ocurra pero no con tanta frecuencia.
 
 ### Mas de (More of)
+* No dejar trabajo para ultima hora. Afortunadamente he empezado a terminar el trabajo con un tiempo de holgura, lo que me ha permitido trabajar tranquilo y sin tanta presión.
 * Mejorar la coordinación. Por el hecho de estar solo, el tiempo es un factor crucial y poder coordinar el trabajo con el resto de actividades del día es primordial para que se optimice la cantidad de tiempo trabajando.
 
 ### ¡Nunca más! (Stop doing)
