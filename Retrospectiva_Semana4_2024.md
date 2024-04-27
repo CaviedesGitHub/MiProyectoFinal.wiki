@@ -19,6 +19,7 @@ Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De co
 * Mejorar la coordinación. Por el hecho de estar solo, el tiempo es un factor crucial y poder coordinar el trabajo con el resto de actividades del día es primordial para que se optimice la cantidad de tiempo trabajando.
 
 ### ¡Nunca más! (Stop doing)
+* Practicas sin el adecuado respaldo. Nunca realizar actividades que pongan en riesgo la integridad del software. O asegurar la manera de volver al estado inicial.
 * Comprometerse en trabajos que exceden tu capacidad laboral, ya sea por tiempo o carga.
 
 ### Comenzar a (Start doing)
