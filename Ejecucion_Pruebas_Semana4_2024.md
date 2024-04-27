@@ -7,7 +7,7 @@
 
 ### Resultado Pruebas e2e Historias de usuario móvil (Lista Trabajos Sin Asig, Asignación candidato, Lista Trabajos con Asig, Lista de Evaluaciones, crear Evaluación, Ver Empresa, listar entrevistas empresa).
 [Resultado Pruebas e2e Historias Móviles Semana4](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebas_e2e_moviles_semana4.png)
-![Resultado Pruebas e2e Historias Móviles Semana4](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/pruebas_e2e_moviles_semana4.png)
+![Resultado Pruebas e2e Historias Móviles Semana4](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebas_e2e_moviles_semana4.png)
 
 ## Pruebas de Accesibilidad
 ### Herramienta de Google
