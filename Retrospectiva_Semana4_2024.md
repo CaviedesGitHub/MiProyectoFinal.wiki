@@ -23,6 +23,7 @@ Al querer ser más rápido, creo que entendí algo de la filosofía ágil. De co
 * Comprometerse en trabajos que exceden tu capacidad laboral, ya sea por tiempo o carga.
 
 ### Comenzar a (Start doing)
+* Estar seguro de que la app esta en su estado definitivo antes de generar lanzamientos(releases) y/o APKs
 * Dominar de mejor manera el idioma ingles, tanto en escucha como en lectura. Eso me ahorraría tiempo.
 * Tratar de dominar todo el espectro de la ingeniería de software. A veces me quedo mucho en el backend y descuido el frontend, la administración u otros campos.
 * Tratar todos los aspectos de una historia de usuario de una vez y no volver posteriormente al código de la historia para introducir etiquetas i18n, o etiquetas para referenciar los elementos desde cypress u otros aspectos.
