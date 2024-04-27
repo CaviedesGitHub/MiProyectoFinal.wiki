@@ -2,7 +2,6 @@ Todos los commits los he realizado yo. Soy el único integrante del grupo 18.
 
 ## Listado Commits Repositorio ABC Movil 
 
-### Listado commits Repositorio ABC Movil
 commit fd8e84d158181521e5ef8dcb426e50a0742fade7
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sat Apr 27 09:28:46 2024 -0500
