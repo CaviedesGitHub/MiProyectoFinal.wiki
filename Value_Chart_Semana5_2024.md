@@ -1,12 +1,12 @@
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem4.jpg)
-![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem4.jpg)
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem5.jpg)
+![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem5.jpg)
 
-Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la cuarta semana se logro entregar los puntos de valor planeados.
+Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la quinta semana se logro entregar los puntos de valor planeados.
 
 ### Tabla datos gráfico
 _ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
 -- | -- | -- | -- | -- | -- | -- | --
-real | 19 | 27 |  40 | 54 |   |   |  
+real | 19 | 27 |  40 | 54 | 70 |   |  
 planeado | 19 | 27 | 40 | 54 | 70 | 89 | 100
 
 ## Puntos de Valor
@@ -51,14 +51,14 @@ Listado Entrevistas de la Empresa (Móvil) | 8 | 2 | 4
 ### Sprint3
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
 -- | -- | -- | --
-Registro de un   candidato (Web) | 5 | 3 |
-Ver candidato (Web) | 5 | 1 |
-Crear nuevo perfil (Web) | 5 | 2 |
-Lista de entrevistas (Web) | 5 | 1 |
-Lista de pruebas del candidato (Web) | 5 | 2 |
-Nueva prueba (web) | 3 | 3 |
-Emparejamiento Habilidades (Web) | 8 | 2 |
-Lista trabajos plataforma (Web) | 8 | 2 |
+Registro de un   candidato (Web) | 5 | 3 | 5
+Ver candidato (Web) | 5 | 1 | 5
+Crear nuevo perfil (Web) | 5 | 2 | 5
+Lista de entrevistas (Web) | 5 | 1 | 5
+Lista de pruebas del candidato (Web) | 5 | 2 | 5
+Nueva prueba (web) | 3 | 3 | 5
+Emparejamiento Habilidades (Web) | 8 | 2 | 5
+Lista trabajos plataforma (Web) | 8 | 2 | 5
 Asignación candidato a trabajo (Web) | 5 | 3 |
 Lista entrevistas trabajo ABC (Web) | 8 | 2 |
 Nueva entrevista (Web) | 5 | 3 |
