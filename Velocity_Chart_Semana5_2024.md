@@ -1,5 +1,5 @@
-[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem4.jpg)   
-![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem4.jpg)
+[Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem5.jpg)   
+![Velocity Chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VelocityChart_2024Sem5.jpg)
 
 Los datos de este gráfico son los puntos de historias de usuario planeados por hacer cada semana vs los puntos de usuario realmente entregados. Para la cuarta semana (fin del sprint 2) cumplí con los puntos planeados por hacer.
 
@@ -7,7 +7,7 @@ Los datos de este gráfico son los puntos de historias de usuario planeados por 
 |sem1|sem1|sem2|sem2|sem3|sem3|sem4|sem4|sem5|sem5|sem6|sem6|sem7|sem7|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|Real|Plan|
-|51 | 51 | 31 | 31 | 39 | 39 | 47 | 47 |  | 44 |  | 47 |  | 45 |
+|51 | 51 | 31 | 31 | 39 | 39 | 47 | 47 | 44 | 44 |  | 47 |  | 45 |
 
 ## Puntos de Historia
 ### Sprint1
@@ -51,14 +51,14 @@ Listado Entrevistas de la Empresa (Movil) | 8 | 2 | 4
 ### Sprint3
 Historias de Usuario | Puntos   de Historia | Puntos   de Valor | Semana
 -- | -- | -- | --
-Registro de un   candidato (Web) | 5 | 3 |
-Ver candidato (Web) | 5 | 1 |
-Crear nuevo perfil (Web) | 5 | 2 |
-Lista de entrevistas (Web) | 5 | 1 |
-Lista de pruebas del candidato (Web) | 5 | 2 |
-Nueva prueba (web) | 3 | 3 |
-Emparejamiento Habilidades (Web) | 8 | 2 |
-Lista trabajos plataforma (Web) | 8 | 2 |
+Registro de un   candidato (Web) | 5 | 3 | 5
+Ver candidato (Web) | 5 | 1 | 5
+Crear nuevo perfil (Web) | 5 | 2 | 5
+Lista de entrevistas (Web) | 5 | 1 | 5
+Lista de pruebas del candidato (Web) | 5 | 2 | 5
+Nueva prueba (web) | 3 | 3 | 5
+Emparejamiento Habilidades (Web) | 8 | 2 | 5
+Lista trabajos plataforma (Web) | 8 | 2 | 5
 Asignación candidato a trabajo (Web) | 5 | 3 |
 Lista entrevistas trabajo ABC (Web) | 8 | 2 |
 Nueva entrevista (Web) | 5 | 3 |
