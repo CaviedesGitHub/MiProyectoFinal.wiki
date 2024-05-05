@@ -90,7 +90,7 @@
 [Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_candidato_sem5.png)
 ![Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_candidato_sem5.png)
 
-[Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
-![Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
+[Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_integracion_candidato_sem5.png)
+![Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_integracion_candidato_sem5.png)
 
 
