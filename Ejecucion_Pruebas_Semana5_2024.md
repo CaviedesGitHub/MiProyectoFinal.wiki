@@ -46,16 +46,22 @@
 [Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
 ![Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
 
-#### Microservicio Validador
-[Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Validador_2024_Sem1.png)
-![Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Validador_2024_Sem1.png)
+#### Microservicio Pruebas
+[Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_pruebas_sem5_nube.png)
+![Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_pruebas_sem5_nube.png)
 
-[Coverage Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Validador_2024_Sem1.png)
-![Coverage Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Validador_2024_Sem1.png)
+[Coverage Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_pruebas_sem5_nube.png)
+![Coverage Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_pruebas_sem5_nube.png)
 
-#### Microservicio Motor
-[Coverage y pruebas unitarias Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_y_Coverage_Motor1_2024_Sem1.png)
-![Coverage y pruebas unitarias Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_y_Coverage_Motor1_2024_Sem1.png)
+#### Microservicio Candidato
+[Pruebas Unitarias Candidato Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias1_candidato_sem5_nube.png)
+![Pruebas Unitarias Candidato Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias1_candidato_sem5_nube.png)
+
+[Pruebas Unitarias Candidato Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias2_candidato_sem5_nube.png)
+![Pruebas Unitarias Candidato Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias2_candidato_sem5_nube.png)
+
+[Coverage Pruebas Unitarias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_candidato_sem5_nube.png)
+![Coverage Pruebas Unitarias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_candidato_sem5_nube.png)
 
 ### Pruebas de Integración
 
