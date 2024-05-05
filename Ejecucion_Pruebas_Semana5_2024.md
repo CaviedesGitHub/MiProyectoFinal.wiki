@@ -73,24 +73,24 @@
 ### Pruebas de Integración
 
 #### Microservicio Empresa
-[Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_integracion_empresas.png)
-![Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_integracion_empresas.png)
+[Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_empresas_sem5.png)
+![Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_empresas_sem5.png)
 
-[Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_integracion_empresas.png)
-![Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_integracion_empresas.png)
+[Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_integracion_empresas_sem5.png)
+![Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_integracion_empresas_sem5.png)
 
-#### Microservicio Validador
-[Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
-![Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
+#### Microservicio Pruebas
+[Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_pruebas-sem5.png)
+![Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_pruebas-sem5.png)
 
-[Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
-![Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
+[Coverage Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
+![Coverage Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
 
-#### Microservicio MotorEmp
-[Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Motor_2024_Sem1.png)
-![Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Motor_2024_Sem1.png)
+#### Microservicio Candidato
+[Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_candidato_sem5.png)
+![Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integracion_candidato_sem5.png)
 
-[Coverage Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
-![Coverage Prueba Integracion motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
+[Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
+![Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
 
 
