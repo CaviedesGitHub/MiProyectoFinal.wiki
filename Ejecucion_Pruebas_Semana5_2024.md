@@ -7,11 +7,6 @@
 * [Vídeo MKV Pruebas e2e Puestos ABC, crear perfil, Ver y crear candidato](https://drive.google.com/file/d/1bbIvAMBVKLbStFDYOjnLS7TVuzuKjBNF/view?usp=drive_link)
 * [Vídeo MKV Pruebas e2e Crear prueba, Listas de Entrevistas y pruebas](https://drive.google.com/file/d/12e-DfKiprpmz2H_uslJq3yBilGG93u3a/view?usp=drive_link)
 
-* [Vídeo MKV Pruebas e2e Listar Puestos Empresas](https://drive.google.com/file/d/1GgKRX-oazXnvR1mTKVPrM9ZKKsW7u-d2/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Asignación Candidato](https://drive.google.com/file/d/1KDMJ7Kt6XMv266eXskRtTzACUEp4M3AK/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Evaluación](https://drive.google.com/file/d/1MeFdRgW39BID3hYqhN8MFkU9Oci09Qe_/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Entrevistas](https://drive.google.com/file/d/1QX_bXgQ0VzeKoNScpaycncF2AZmHcfWO/view?usp=drive_link)
-
 ### Pruebas e2e: Historia de usuario Listar Puestos.
 [Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
 ![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
