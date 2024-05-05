@@ -2,7 +2,59 @@ Todos los commits los he realizado yo. Soy el único integrante del grupo 18.
 
 ## Listado Commits backend 
 
+### Repositorio Auth
+
+commit f7073240564110e7287cc26f6d5ddb1f1a03ec18
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:09:54 2024 -0500
+
+    Pruebas y autorizacion
+
+commit f9efe9c01002ac59e2b4e8e6f6de4979e8120d94
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Apr 21 15:00:49 2024 -0500
+
+    Cambio parametro cobertura de pruebas
+
+commit ac784be1a7685bd11442ac2a8ddc570a211e25f0
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Mar 3 16:06:11 2024 -0500
+
+    Pruebas Unitarias y de Integracion
+
+### Repositorio Pruebas
+
+commit 56f49ee994ccf568e1be2c7d392bc260eb6fcbcb
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:26:34 2024 -0500
+
+    fix libreria
+
+commit f40292309c5eec2bb1a3b53017d57da7f1ea407d
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:13:38 2024 -0500
+
+    Pruebas y autorizacion
+
+commit 91bfa2573432fdcc5969df0bd67477b5e609119a
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Apr 21 14:48:56 2024 -0500
+
+    cambio parametero cobertura pruebas
+
 ### Repositorio Empresas
+
+commit bda33def0a03c28072523ecc39d205af57a907b2
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 16:38:39 2024 -0500
+
+    Evitar CORS mientras tanto
+
+commit 435b6e53e65a81ac6c36a4f5a213b71bbabcd15e
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:12:38 2024 -0500
+
+    pruebas y autorizacion
 
 commit a08db761c46cd904ebba02bf0a575f0354851cb9
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
@@ -10,185 +62,6 @@ Date:   Sun Apr 21 14:25:54 2024 -0500
 
     Activacion otros tests de integracion
 
-commit 88bb67a789dd2a32c6db269dae844a37852ebbdc
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Apr 20 21:46:08 2024 -0500
-
-    Pruebas unitarias y fix de cobertura minima
-
-commit 7f53e858bde2391edfce9e466f90889a1fcf0a64
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Apr 20 17:16:07 2024 -0500
-
-    Pruebas de Integracion para cada historia
-
-commit ba2dbc7c13dd1e5d57ea74e271eac189f5f920cf
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Mon Mar 11 08:01:48 2024 -0500
-
-    Pruebas unitarias
-
-commit e04a5df36339481e6cc5c856e1255f56ed3d6fc8
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Mar 1 07:10:44 2024 -0500
-
-    commit inicial con uri bien  de nuevo
-
-commit 699baf8726f5e81ff1c596f1e65c4fe5355f4752
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Mar 1 06:54:38 2024 -0500
-
-    commit inicial otra bd de nuevo
-
-commit b361b03e639dcbdcb926d57703a8fed6c725d791
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Mar 1 06:07:44 2024 -0500
-
-    commit inicial fix uri bd
-
-commit a80409a9992099d435cfe2458c9fd1da89a67a86
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Mar 1 05:59:34 2024 -0500
-
-    commit inicial de nuevo
-
-commit 5dc411da999b6dbd9f44b449f3161c79425533f2
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Mar 1 05:47:36 2024 -0500
-
-    commit inicial conex otra bd
-
-commit 6e1984890a254e70a6d50a904b483cd93d954203
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Thu Feb 29 23:07:59 2024 -0500
-
-    commit inicial sin tests
-
-commit 61142b6663cd00f4d329c305ba11cbedf79c4e1e
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Thu Feb 29 21:54:15 2024 -0500
-
-    commit inicial
-
-commit 5c97ea0ba405ed6ab8372cbc3323f9b93e45f3b6
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Jan 20 08:44:14 2024 -0500
-
-    version2
-
-commit bf3a154caf280d150dacb1dae6435a1d9f0f9b50
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Mon Dec 18 23:32:04 2023 -0500
-
-    cambio del sistema
-
-commit cd48cef7f9bab47d50216ddd6d18a0e206fc8370
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Dec 8 19:32:12 2023 -0500
-
-    Config Nueva Base de Datos
-
-commit 6acdb384983885c8915cd9b63d30f9b0a6599ae5
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Thu Dec 7 22:59:36 2023 -0500
-
-    Ajustes Varios
-
-commit dc3adcadf91ad4be04fd9b998b4341ac86870e72
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 28 21:31:55 2023 -0500
-
-    prueba empresas
-
-commit 8ab4ce09289fe917eb8dba6bffe61bbfa7adcfc5
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Fri Oct 27 08:41:30 2023 -0500
-
-    ver pruebas empresas
-
-commit 99ec24b5c93176846ad9fb071a685ba370918ea6
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 25 04:59:39 2023 -0500
-
-    fix repeticion prueba
-
-commit ae15f937eb6d3f48e6d6bb56541bbeb41737dea3
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun Oct 22 16:16:49 2023 -0500
-
-    ver coverage
-
-commit 5dfb9be354b94a94beca4a4e0d40fa639ebfde66
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 21 21:41:06 2023 -0500
-
-    pruebas unitarias y de integracion
-
-commit fe2066ece6c025693e025d1e34468c716cea1423
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sat Oct 21 11:13:23 2023 -0500
-
-    version 0.3.0
-
-commit 287008f9638eb706e36b90d01da03323ff8978bc
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Thu Oct 19 09:32:24 2023 -0500
-
-    Empresas version2
-
-commit 933ff3edb52027e8a454cd082e5f07eded0d9603
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Tue Oct 17 10:17:08 2023 -0500
-
-    EndPoint DetalleEmpresaUsuario
-
-commit d0367d4110fabb1b8887ab5ff3867f2056a19877
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Tue Oct 17 09:51:44 2023 -0500
-
-    EndPoint Empresa Detalle
-
-commit 012721134d866c91bd86cd927f1200092b51bbbc
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Tue Oct 17 05:29:15 2023 -0500
-
-    endpoit miempresa
-
-commit 9cbc517c85664c8097c4970c0713d7100cbbf961
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun Oct 15 23:18:16 2023 -0500
-
-    Diferencia de mensajes
-
-commit a6124bb86bee7fa1553642b6d605296fa0ec6be6
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun Oct 15 22:56:56 2023 -0500
-
-    Authorizacion Empresa
-
-commit f694eff9c08a24c2665755512aec28f3411f3855
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun Oct 15 13:26:09 2023 -0500
-
-    fix CORS
-
-commit 2a6a0d4ce8e7b185c0da99ee349922f727d7aad6
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 20:51:00 2023 -0500
-
-    Fix Config AWS Direcciones
-
-commit a275942588d9ecb47b6d231b31f4686218cdbedf
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 20:00:00 2023 -0500
-
-    Config AWS Direcciones
-
-commit 10933f005efdd1d63860c9e6f791a8a387f58164
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Wed Oct 11 18:17:10 2023 -0500
-
-    Inicio Empresas
 
 ## Listado Commits Repositorios FrontEnd
 
