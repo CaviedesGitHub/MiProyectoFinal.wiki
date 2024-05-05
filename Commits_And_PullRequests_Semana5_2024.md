@@ -42,6 +42,27 @@ Date:   Sun Apr 21 14:48:56 2024 -0500
 
     cambio parametero cobertura pruebas
 
+### Repositorio Perfiles
+
+commit e218a6d115000a3b7ce52ea0f6e4d86135bed37e
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:30:44 2024 -0500
+
+    Activacion pruebas unit
+
+commit 5f359986449755dcc05956c39127eb7d23f822ef
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:11:55 2024 -0500
+
+    pruebas y autorizacion
+
+commit fa3cc461355bfe45265ccc27974dca5cfc294708
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Apr 21 14:46:12 2024 -0500
+
+    Cambio parametro cobertura de pruebas
+
+
 ### Repositorio Empresas
 
 commit bda33def0a03c28072523ecc39d205af57a907b2
@@ -61,6 +82,8 @@ Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sun Apr 21 14:25:54 2024 -0500
 
     Activacion otros tests de integracion
+
+### Repositorio Candidato
 
 
 ## Listado Commits Repositorios FrontEnd
