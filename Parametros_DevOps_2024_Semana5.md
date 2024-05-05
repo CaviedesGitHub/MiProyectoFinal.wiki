@@ -9,8 +9,8 @@ Para esta tercera semana y como lo sugirió el tutor se va cambiar y a aumentar 
 |--|--|--|
 |79%|Microservicio Auth | 80%
 |64%|Microservicio Empresas | 70%
-|71%|Microservicio Candidato | 74%
-|62%|Microservicio Perfiles | 64%
+|71%|Microservicio Candidato | 77%
+|62%|Microservicio Perfiles | 67%
 |80%|Microservicio PruebasTec | 84% 
 |90%|Microservicio Validador | 94%
 |86%|Microservicio Motor1 | 91%
