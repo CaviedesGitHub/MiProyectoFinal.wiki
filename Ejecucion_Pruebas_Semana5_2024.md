@@ -3,6 +3,10 @@
 ## Pruebas e2e
 
 ### Videos
+* [Vídeo MKV Pruebas e2e Ver y crear Candidato, Nuevo perfil y emparejar](https://drive.google.com/file/d/1nys2Mt0QHq9vpdWTPELZ2t_ChPomxOSL/view?usp=drive_link)
+* [Vídeo MKV Pruebas e2e Puestos ABC, crear perfil, Ver y crear candidato](https://drive.google.com/file/d/1bbIvAMBVKLbStFDYOjnLS7TVuzuKjBNF/view?usp=drive_link)
+* [Vídeo MKV Pruebas e2e Crear prueba, Listas de Entrevistas y pruebas](https://drive.google.com/file/d/12e-DfKiprpmz2H_uslJq3yBilGG93u3a/view?usp=drive_link)
+
 * [Vídeo MKV Pruebas e2e Listar Puestos Empresas](https://drive.google.com/file/d/1GgKRX-oazXnvR1mTKVPrM9ZKKsW7u-d2/view?usp=drive_link)
 * [Vídeo MKV Pruebas e2e Asignación Candidato](https://drive.google.com/file/d/1KDMJ7Kt6XMv266eXskRtTzACUEp4M3AK/view?usp=drive_link)
 * [Vídeo MKV Pruebas e2e Evaluación](https://drive.google.com/file/d/1MeFdRgW39BID3hYqhN8MFkU9Oci09Qe_/view?usp=drive_link)
