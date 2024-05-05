@@ -8,20 +8,17 @@
 * [Vídeo MKV Pruebas e2e Crear prueba, Listas de Entrevistas y pruebas](https://drive.google.com/file/d/12e-DfKiprpmz2H_uslJq3yBilGG93u3a/view?usp=drive_link)
 
 ### Pruebas e2e: Historia de usuario Listar Puestos.
-[Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
-![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
+[Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_cand_sem5.png)
+![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_cand_sem5.png)
 
 ### Pruebas e2e: Historias de usuario asignación candidato.
-[Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_asignacion.png)
-![Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_asignacion.png)
+[Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_puestos_semana5.png)
+![Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_puestos_semana5.png)
 
 ### Pruebas e2e: Historias de usuario listar evaluaciones y crear evaluación.
-[Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_evaluaciones.png)
-![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_evaluaciones.png)
+[Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_listas_semana5.png)
+![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_listas_semana5.png)
 
-### Pruebas e2e: Historias de usuario listar entrevistas, editar entrevista y ver entrevista.
-[Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_entrevistas.png)
-![Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_entrevistas.png)
 
 ## Pruebas Backend
 ### Pruebas Unitarias
