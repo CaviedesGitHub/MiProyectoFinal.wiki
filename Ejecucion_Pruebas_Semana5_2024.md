@@ -40,11 +40,11 @@
 ![Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_empresas_sem5_nube.png)
 
 #### Microservicio Auth
-[Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Auth_2024Sem1.png)
-![Prueba Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Auth_2024Sem1.png)
+[Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes//unitarias_auth_sem5_nube.png)
+![Prueba Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes//unitarias_auth_sem5_nube.png)
 
-[Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Auth_2024Sem1.png)
-![Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Auth_2024Sem1.png)
+[Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
+![Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
 
 #### Microservicio Validador
 [Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Validador_2024_Sem1.png)
