@@ -7,15 +7,15 @@
 * [Vídeo MKV Pruebas e2e Puestos ABC, crear perfil, Ver y crear candidato](https://drive.google.com/file/d/1bbIvAMBVKLbStFDYOjnLS7TVuzuKjBNF/view?usp=drive_link)
 * [Vídeo MKV Pruebas e2e Crear prueba, Listas de Entrevistas y pruebas](https://drive.google.com/file/d/12e-DfKiprpmz2H_uslJq3yBilGG93u3a/view?usp=drive_link)
 
-### Pruebas e2e: Historia de usuario Listar Puestos.
+### Pruebas e2e: Historias de usuario Ver y crear Candidato, Nuevo perfil y emparejar.
 [Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_cand_sem5.png)
 ![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_cand_sem5.png)
 
-### Pruebas e2e: Historias de usuario asignación candidato.
+### Pruebas e2e: Historias de usuario Puestos ABC, crear perfil, Ver y crear candidato.
 [Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_puestos_semana5.png)
 ![Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_puestos_semana5.png)
 
-### Pruebas e2e: Historias de usuario listar evaluaciones y crear evaluación.
+### Pruebas e2e: Historias de usuario Crear prueba, Listas de Entrevistas y pruebas.
 [Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_listas_semana5.png)
 ![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_listas_semana5.png)
 
