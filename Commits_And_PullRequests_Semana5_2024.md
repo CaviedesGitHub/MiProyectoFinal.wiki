@@ -85,6 +85,24 @@ Date:   Sun Apr 21 14:25:54 2024 -0500
 
 ### Repositorio Candidato
 
+commit a23f76de8721c9ae55bfb17f1f279345955d04d9
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 17:05:50 2024 -0500
+
+    Evitar Autoriza
+
+commit a54463c192a2c1f913cc9358bae1c4083d8b20d4
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:15:02 2024 -0500
+
+    Pruebas y autorizacion
+
+commit 72a7a8cde879a0f9bf31fcd24c03d7fc4a6dfd21
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Apr 21 14:43:58 2024 -0500
+
+    cambio parametro cobertura de pruebas
+
 
 ## Listado Commits Repositorios FrontEnd
 
@@ -99,7 +117,7 @@ Date:   Sun Apr 21 13:41:25 2024 -0500
 commit 00e407ce28657ddea60c7f81c3c6e416b90f8feb
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sun Apr 21 13:39:11 2024 -0500
-
+sssssssssssssssssssssssss
     Borrar
 
 commit 25cbd924958eeb2f3bc1bc3fb38de6f9bde4bb9d
