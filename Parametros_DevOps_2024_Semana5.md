@@ -7,7 +7,7 @@ Para esta tercera semana y como lo sugirió el tutor se va cambiar y a aumentar 
 
 | Cubrimiento Minimo| Archivo | Cubrimiento Real
 |--|--|--|
-|79%|Microservicio Auth | 82%
+|79%|Microservicio Auth | 80%
 |64%|Microservicio Empresas | 66%
 |71%|Microservicio Candidato | 74%
 |62%|Microservicio Perfiles | 64%
