@@ -40,8 +40,8 @@
 ![Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_empresas_sem5_nube.png)
 
 #### Microservicio Auth
-[Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes//unitarias_auth_sem5_nube.png)
-![Prueba Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes//unitarias_auth_sem5_nube.png)
+[Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_auth_sem5_nube.png)
+![Prueba Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_auth_sem5_nube.png)
 
 [Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
 ![Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
@@ -62,6 +62,13 @@
 
 [Coverage Pruebas Unitarias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_candidato_sem5_nube.png)
 ![Coverage Pruebas Unitarias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_candidato_sem5_nube.png)
+
+#### Microservicio Perfiles
+[Pruebas Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_perfiles_sem5_nube.png)
+![Prueba Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_perfiles_sem5_nube.png)
+
+[Coverage Pruebas Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_perfiles_sem5_nube.png)
+![Coverage Pruebas Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_perfiles_sem5_nube.png)
 
 ### Pruebas de Integración
 
