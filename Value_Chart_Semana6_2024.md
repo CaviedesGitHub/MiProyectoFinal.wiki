@@ -1,12 +1,12 @@
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem5.jpg)
-![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem5.jpg)
+* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem6.jpg)
+![Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/ValueChart_2024Sem6.jpg)
 
-Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la quinta semana se logro entregar los puntos de valor planeados.
+Los datos de esta gráfica salen de la columna puntos de valor de cada historia de usuario. Los cuales se agrupan por semana y se acumulan hasta dar 100. La linea roja son los puntos acumulados si se hicieran todas las historias de usuario planeadas. Así mismo cada historia finalizada suma su valor a la linea azul, que son los puntos de valor de negocio realmente desarrollados. Para la sexta semana se logro entregar los puntos de valor planeados.
 
 ### Tabla datos gráfico
 _ | semana1 | semana2 | semana3 | semana4 | semana5 | semana6 | semana7
 -- | -- | -- | -- | -- | -- | -- | --
-real | 19 | 27 |  40 | 54 | 70 |   |  
+real | 19 | 27 |  40 | 54 | 70 | 89 |  
 planeado | 19 | 27 | 40 | 54 | 70 | 89 | 100
 
 ## Puntos de Valor
@@ -59,14 +59,14 @@ Lista de pruebas del candidato (Web) | 5 | 2 | 5
 Nueva prueba (web) | 3 | 3 | 5
 Emparejamiento Habilidades (Web) | 8 | 2 | 5
 Lista trabajos plataforma (Web) | 8 | 2 | 5
-Asignación candidato a trabajo (Web) | 5 | 3 |
-Lista entrevistas trabajo ABC (Web) | 8 | 2 |
-Nueva entrevista (Web) | 5 | 3 |
-Lista de candidatos (Web) | 8 | 1 |
-Lista entrevistas plataforma (Web) | 5 | 2 |
-Lista pruebas plataforma (Web) | 8 | 2 |
-Nueva Prueba ABC (Web) | 5 | 3 |
-Actualiza Pruebas (Web) | 3 | 3 |
+Asignación candidato a trabajo (Web) | 5 | 3 | 6
+Lista entrevistas trabajo ABC (Web) | 8 | 2 | 6
+Nueva entrevista (Web) | 5 | 3 | 6
+Lista de candidatos (Web) | 8 | 1 | 6
+Lista entrevistas plataforma (Web) | 5 | 2 | 6
+Lista pruebas plataforma (Web) | 8 | 2 | 6
+Nueva Prueba ABC (Web) | 5 | 3 | 6
+Actualiza Pruebas (Web) | 3 | 3 | 6
 Menú ABC Jobs (Móvil) | 3 | 1 |
 Lista de trabajo sin asignación ABC   (Móvil) | 8 | 1 |
 Asignación (Móvil) | 8 | 3 |
