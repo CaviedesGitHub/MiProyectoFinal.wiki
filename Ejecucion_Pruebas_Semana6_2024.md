@@ -3,9 +3,8 @@
 ## Pruebas e2e
 
 ### Videos
-* [Vídeo MKV Pruebas e2e Ver y crear Candidato, Nuevo perfil y emparejar](https://drive.google.com/file/d/1nys2Mt0QHq9vpdWTPELZ2t_ChPomxOSL/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Puestos ABC, crear perfil, Ver y crear candidato](https://drive.google.com/file/d/1bbIvAMBVKLbStFDYOjnLS7TVuzuKjBNF/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Crear prueba, Listas de Entrevistas y pruebas](https://drive.google.com/file/d/12e-DfKiprpmz2H_uslJq3yBilGG93u3a/view?usp=drive_link)
+* [Vídeo MKV Pruebas e2e Historias: Lista entrevistas puesto, lista entrevistas plataforma, crear entrevista, listar candidatos, listar pruebas plataforma, crear nueva prueba y actualizar resultado prueba](https://drive.google.com/file/d/1P9kK3RvCsL2PygyyUJoHUaDmi5LtQ3Qg/view?usp=drive_link)
+
 
 ### Pruebas e2e: Historias de usuario Ver y crear Candidato, Nuevo perfil y emparejar.
 [Resultado Pruebas e2e Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_e2e_cand_sem5.png)
