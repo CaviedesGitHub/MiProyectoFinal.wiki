@@ -3,7 +3,7 @@ El servicio elegido para el despliegue de los microservicios fue Elasticbeanstal
 La comunicación que es necesaria entre los microservicios sigue igual. Los cambios en la arquitectura son mostrados aquí:
 [Diagramas de Despliegue](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Vista-de-Despliegue)
 
-Para esta quinta semana también se tendrá en cuenta el parámetro de cobertura de pruebas unitarias. De este parámetro depende si el despliegue del nuevo Commit se hace o se cancela. Para esta semana los parámetros quedaron así:
+Para esta sexta semana también se tendrá en cuenta el parámetro de cobertura de pruebas unitarias. De este parámetro depende si el despliegue del nuevo Commit se hace o se cancela. Para esta semana los parámetros quedaron así:
 
 | Cubrimiento Minimo| Archivo | Cubrimiento Real
 |--|--|--|
