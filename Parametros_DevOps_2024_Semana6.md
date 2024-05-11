@@ -8,8 +8,8 @@ Para esta quinta semana también se tendrá en cuenta el parámetro de cobertura
 | Cubrimiento Minimo| Archivo | Cubrimiento Real
 |--|--|--|
 |79%|Microservicio Auth | 80%
-|64%|Microservicio Empresas | 70%
-|71%|Microservicio Candidato | 77%
+|64%|Microservicio Empresas | 74%
+|71%|Microservicio Candidato | 83%
 |62%|Microservicio Perfiles | 67%
 |80%|Microservicio PruebasTec | 85% 
 |90%|Microservicio Validador | 94%
