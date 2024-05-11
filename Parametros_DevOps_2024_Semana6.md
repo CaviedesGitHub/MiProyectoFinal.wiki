@@ -11,7 +11,7 @@ Para esta quinta semana también se tendrá en cuenta el parámetro de cobertura
 |64%|Microservicio Empresas | 74%
 |71%|Microservicio Candidato | 83%
 |62%|Microservicio Perfiles | 67%
-|80%|Microservicio PruebasTec | 85% 
+|80%|Microservicio PruebasTec | 92% 
 |90%|Microservicio Validador | 94%
 |86%|Microservicio Motor1 | 91%
 |86%|Microservicio Motor2 | 91%
