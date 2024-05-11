@@ -4,6 +4,12 @@ Todos los commits los he realizado yo. Soy el único integrante del grupo 18.
 
 ### Repositorio Auth
 
+commit 205b51bc5c3fecff645231d95b1b014ba4048072
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 07:20:32 2024 -0500
+
+    cloudwatch logs
+
 commit f7073240564110e7287cc26f6d5ddb1f1a03ec18
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sun May 5 13:09:54 2024 -0500
@@ -24,6 +30,12 @@ Date:   Sun Mar 3 16:06:11 2024 -0500
 
 ### Repositorio Pruebas
 
+commit fc34b80246698c6b4175488e57420b8ed825bdc0
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 08:58:01 2024 -0500
+
+    pruebas histo sexta semana
+
 commit 56f49ee994ccf568e1be2c7d392bc260eb6fcbcb
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sun May 5 13:26:34 2024 -0500
@@ -42,28 +54,14 @@ Date:   Sun Apr 21 14:48:56 2024 -0500
 
     cambio parametero cobertura pruebas
 
-### Repositorio Perfiles
-
-commit e218a6d115000a3b7ce52ea0f6e4d86135bed37e
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun May 5 13:30:44 2024 -0500
-
-    Activacion pruebas unit
-
-commit 5f359986449755dcc05956c39127eb7d23f822ef
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun May 5 13:11:55 2024 -0500
-
-    pruebas y autorizacion
-
-commit fa3cc461355bfe45265ccc27974dca5cfc294708
-Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
-Date:   Sun Apr 21 14:46:12 2024 -0500
-
-    Cambio parametro cobertura de pruebas
-
 
 ### Repositorio Empresas
+
+commit d47f608d541ae7a12b587907807ec7810466a938
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 08:57:06 2024 -0500
+
+    pruebas historias sexta semana
 
 commit bda33def0a03c28072523ecc39d205af57a907b2
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
@@ -85,6 +83,24 @@ Date:   Sun Apr 21 14:25:54 2024 -0500
 
 ### Repositorio Candidato
 
+commit 4137e0ae1b9e56d14f4c8972b85ad3ec65e23f20
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 08:58:46 2024 -0500
+
+    pruebas hist sexta semana
+
+commit 2934ab4f9e0cbe2a9c9fc54636838fc3ddb412d5
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 20:40:25 2024 -0500
+
+    fix crear
+
+commit a8ead3d61cd32030f6a3401dff648b17df3aa2de
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 17:59:09 2024 -0500
+
+    prueba autorizacion
+
 commit a23f76de8721c9ae55bfb17f1f279345955d04d9
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
 Date:   Sun May 5 17:05:50 2024 -0500
@@ -103,10 +119,50 @@ Date:   Sun Apr 21 14:43:58 2024 -0500
 
     cambio parametro cobertura de pruebas
 
+### Repositorio Validador
+
+commit 28db70356813b3df6a356d6a4adec69186efa4c2
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 07:21:24 2024 -0500
+
+    cloudwatch logs
+
+commit fd90d743f1bcdde2bd5f2766a897eec63433465b
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 05:42:53 2024 -0500
+
+    Prueba Logs
+
+### Repositorio Perfiles (No se modifico en esta entrega)
+
+commit e218a6d115000a3b7ce52ea0f6e4d86135bed37e
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:30:44 2024 -0500
+
+    Activacion pruebas unit
+
+commit 5f359986449755dcc05956c39127eb7d23f822ef
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 13:11:55 2024 -0500
+
+    pruebas y autorizacion
+
+commit fa3cc461355bfe45265ccc27974dca5cfc294708
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun Apr 21 14:46:12 2024 -0500
+
+    Cambio parametro cobertura de pruebas
+
 
 ## Listado Commits Repositorios FrontEnd
 
 ### FrontendABCrepo (Repositorio en CodeCommit)
+
+commit 794565a05ecd39374a6db609ed510215d99b306c
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 09:06:09 2024 -0500
+
+    version 1.3.0
 
 commit 38f0eebe7dba1be5b50c595e67d08c61895dfea5
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
@@ -122,6 +178,24 @@ Date:   Sun May 5 13:49:13 2024 -0500
 
 
 ### Front ABC_Jobs (Repositorio en Github)
+
+commit 8b9c9b62880e8ba0264a36651ea958a5d90c11ae
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sat May 11 09:08:35 2024 -0500
+
+    e2e sem sexta
+
+commit 4ce5c5dd07cce1ed35485212408cbc7bb2ffe028
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 20:45:31 2024 -0500
+
+    version
+
+commit ba9c77df7864d54117fc80e50b87c7f8d32586dc
+Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
+Date:   Sun May 5 20:42:35 2024 -0500
+
+    fix crear cand
 
 commit 0577145b98aac90d21718a43710db60a96f5cae0
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
@@ -143,7 +217,7 @@ Date:   Sat May 4 22:39:35 2024 -0500
 
 
 
-## Listado Commits Repositorio ABC Movil 
+## Listado Commits Repositorio ABC Móvil (No se modifico en esta entrega)
 
 commit 19288fe942c6c2198b7ff627e8e299fb92a2f172
 Author: CaviedesGitHub <l.padillac2@uniandes.edu.co>
