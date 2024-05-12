@@ -13,13 +13,6 @@
 * [CodeCoverage chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/CodeCoverage_Chart_Semana7_2024)
 * [Retrospectiva](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Retrospectiva_Semana7_2024)
 
-* [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana4_2024)
-* [Velocity chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Velocity_Chart_Semana4_2024)
-* [Value chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Value_Chart_Semana4_2024)
-* [Releaseburndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/ReleaseBurnDown_Chart_Semana4_2024)
-* [CodeCoverage chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/CodeCoverage_Chart_Semana4_2024)
-* [Retrospectiva](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Retrospectiva_Semana4_2024)
-
 ### Documentación del producto final
 * [Documentación técnica del producto](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Documentacion_Tecnica_Producto)
 * [Instructivo de usuario para el uso del producto](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Instructivo_Usuario)
