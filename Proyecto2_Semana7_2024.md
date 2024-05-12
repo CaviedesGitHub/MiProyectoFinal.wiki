@@ -4,9 +4,6 @@
 * [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits_And_PullRequests_Semana7_2024)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia_Versionamiento_Semana7_2024)
 * [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion_Pruebas_Semana7_2024)
-* [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits_And_PullRequests_Semana4_2024)
-* [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia_Versionamiento_Semana4_2024)
-* [Ejecución de pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Ejecucion_Pruebas_Semana4_2024)
    
 ### Evidencias de avance semana7 
 * [Burndown chart](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/BurnDown_Chart_Semana7_2024)
