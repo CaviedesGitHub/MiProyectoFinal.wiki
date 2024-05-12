@@ -1,38 +1,38 @@
 Herramienta Coverage de Python
 
-Para esta tercera semana y como lo sugirió el tutor se va cambiar y a aumentar el parámetro de cobertura de pruebas unitarias. De este parámetro depende si el despliegue del nuevo Commit se hace o se cancela. Para esta semana los parámetros quedaron así:
+Para esta séptima semana, el parámetro que aprueba o desaprueba el despliegue de un commit quedo así:
 
-| Cubrimiento Minimo| Archivo | Cubrimiento Real
+| Cubrimiento Mínimo| Archivo | Cubrimiento Real
 |--|--|--|
-|79%|Microservicio Auth | 82%
-|64%|Microservicio Empresas | 66%
-|71%|Microservicio Candidato | 74%
-|62%|Microservicio Perfiles | 64%
-|80%|Microservicio PruebasTec | 84% 
+|79%|Microservicio Auth | 80%
+|64%|Microservicio Empresas | 74%
+|71%|Microservicio Candidato | 83%
+|62%|Microservicio Perfiles | 67%
+|80%|Microservicio PruebasTec | 92% 
 |90%|Microservicio Validador | 94%
 |86%|Microservicio Motor1 | 91%
 |86%|Microservicio Motor2 | 91%
 |86%|Microservicio Motor3 | 91%
 
 #### Evidencia Microservicio Auth
-* [Evidencia Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/auth_coverageparametro.png)
-![Evidencia Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/auth_coverageparametro.png)
+* [Evidencia Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
+![Evidencia Microservicio Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
 
 #### Evidencia Microservicio Empresas
-* [Evidencia Microservicio Empresas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/empresa_coverageparametro.png)
-![Evidencia Microservicio Empresas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/empresa_coverageparametro.png)
+* [Evidencia Microservicio Empresas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Empresas_AWS_Sem6.png)
+![Evidencia Microservicio Empresas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Empresas_AWS_Sem6.png)
 
 #### Evidencia Microservicio Candidatos
-* [Evidencia Microservicio Candidatos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/candidatos_coverageparametro.png)
-![Evidencia Microservicio Candidatos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/candidatos_coverageparametro.png)
+* [Evidencia Microservicio Candidatos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Candidatos_AWS_Sem6.png)
+![Evidencia Microservicio Candidatos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Candidatos_AWS_Sem6.png)
 
 #### Evidencia Microservicio Perfiles
-* [Evidencia Microservicio Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/perfiles_coverageparametro.png)
-![Evidencia Microservicio Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/perfiles_coverageparametro.png)
+* [Evidencia Microservicio Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_perfiles_sem5_nube.png)
+![Evidencia Microservicio Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_perfiles_sem5_nube.png)
 
 #### Evidencia Microservicio Pruebas
-* [Evidencia Microservicio Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebas_coverageparametro.png)
-![Evidencia Microservicio Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/pruebas_coverageparametro.png)
+* [Evidencia Microservicio Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Pruebas_AWS_Sem6.png)
+![Evidencia Microservicio Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Pruebas_AWS_Sem6.png)
 
 #### Evidencia Microservicio Validador
 * [Evidencia Microservicio Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/validador_coverageparametro.png)
