@@ -72,86 +72,103 @@ La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener d
 #### Final
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint2.png)
 
-# Ejecución pruebas Cuarta semana Semana (Historias Web)
+
+# Ejecución pruebas Sexta semana Semana (Historias Web)
+
+# Resultados de ejecutar las pruebas   
 
 ## Pruebas e2e
 
 ### Videos
-* [Vídeo MKV Pruebas e2e Listar Puestos Empresas](https://drive.google.com/file/d/1GgKRX-oazXnvR1mTKVPrM9ZKKsW7u-d2/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Asignación Candidato](https://drive.google.com/file/d/1KDMJ7Kt6XMv266eXskRtTzACUEp4M3AK/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Evaluación](https://drive.google.com/file/d/1MeFdRgW39BID3hYqhN8MFkU9Oci09Qe_/view?usp=drive_link)
-* [Vídeo MKV Pruebas e2e Entrevistas](https://drive.google.com/file/d/1QX_bXgQ0VzeKoNScpaycncF2AZmHcfWO/view?usp=drive_link)
+* [Vídeo MKV Pruebas e2e Historias: Lista entrevistas puesto, lista entrevistas plataforma, crear entrevista, listar candidatos, listar pruebas plataforma, crear nueva prueba y actualizar resultado prueba](https://drive.google.com/file/d/1P9kK3RvCsL2PygyyUJoHUaDmi5LtQ3Qg/view?usp=drive_link)
 
-### Pruebas e2e: Historia de usuario Listar Puestos.
-[Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
-![Resultado Pruebas e2e Listar Puestos](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_puestos.png)
 
-### Pruebas e2e: Historias de usuario asignación candidato.
-[Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_asignacion.png)
-![Resultado Pruebas e2e asignación candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_asignacion.png)
+### Pruebas e2e: Historias de usuario Lista entrevistas puesto, lista entrevistas plataforma, crear entrevista, listar candidatos, listar pruebas plataforma, crear nueva prueba y actualizar resultado prueba.
+[Resultado Pruebas e2e Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_E2E__Web_Semana6.png)
+![Resultado Pruebas e2e Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Resultado_E2E__Web_Semana6.png)
 
-### Pruebas e2e: Historias de usuario listar evaluaciones y crear evaluación.
-[Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_evaluaciones.png)
-![Resultado Pruebas e2e listar evaluaciones y crear evaluación](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_evaluaciones.png)
-
-### Pruebas e2e: Historias de usuario listar entrevistas, editar entrevista y ver entrevista.
-[Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_entrevistas.png)
-![Resultado Pruebas e2e entrevistas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_entrevistas.png)
 
 ## Pruebas Backend
 ### Pruebas Unitarias
 
 #### Microservicio Empresa
-[Pruebas Unitarias Empresa Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte1.png)
-![Pruebas Unitarias Empresa Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte1.png)
+[Pruebas Unitarias Empresa Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Empresas_AWS_Sem6.png)
+![Pruebas Unitarias Empresa Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Empresas_AWS_Sem6.png)
 
-[Pruebas Unitarias Empresa Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte2.png)
-![Pruebas Unitarias Empresa Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte2.png)
+[Pruebas Unitarias Empresa Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias2_Empresas_AWS_Sem6.png)
+![Pruebas Unitarias Empresa Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias2_Empresas_AWS_Sem6.png)
 
-[Pruebas Unitarias Empresa Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte3.png)
-![Pruebas Unitarias Empresa Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_unitarias_empresa_parte3.png)
+[Pruebas Unitarias Empresa Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias3_Empresas_AWS_Sem6.png)
+![Pruebas Unitarias Empresa Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias3_Empresas_AWS_Sem6.png)
 
-[Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_unitarias_empresa.png)
-![Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_unitarias_empresa.png)
+[Pruebas Unitarias Empresa Parte4](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias4_Empresas_AWS_Sem6.png)
+![Pruebas Unitarias Empresa Parte4](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias4_Empresas_AWS_Sem6.png)
+
+[Pruebas Unitarias Empresa Parte5](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias5_Empresas_AWS_Sem6.png)
+![Pruebas Unitarias Empresa Parte5](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias5_Empresas_AWS_Sem6.png)
+
+[Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Empresas_AWS_Sem6.png)
+![Coverage Pruebas Unitarias Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Empresas_AWS_Sem6.png)
+
+#### Microservicio Pruebas
+[Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Pruebas_AWS_Sem6.png)
+![Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Pruebas_AWS_Sem6.png)
+
+[Pruebas Unitarias Pruebas Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias2_Pruebas_AWS_Sem6.png)
+![Pruebas Unitarias Pruebas Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias2_Pruebas_AWS_Sem6.png)
+
+[Coverage Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Pruebas_AWS_Sem6.png)
+![Coverage Pruebas Unitarias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Pruebas_AWS_Sem6.png)
+
+#### Microservicio Candidato
+[Pruebas Unitarias Candidato Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Candidatos_AWS_Sem6.png)
+![Pruebas Unitarias Candidato Parte1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Candidatos_AWS_Sem6.png)
+
+[Pruebas Unitarias Candidato Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias2_Candidatos_AWS_Sem6.png)
+![Pruebas Unitarias Candidato Parte2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias2_Candidatos_AWS_Sem6.png)
+
+[Pruebas Unitarias Candidato Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias3_Candidatos_AWS_Sem6.png)
+![Pruebas Unitarias Candidato Parte3](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias3_Candidatos_AWS_Sem6.png)
+
+[Coverage Pruebas Unitarias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Candidatos_AWS_Sem6.png)
+![Coverage Pruebas Unitarias Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Unitarias_Candidatos_AWS_Sem6.png)
 
 #### Microservicio Auth
-[Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Auth_2024Sem1.png)
-![Prueba Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Auth_2024Sem1.png)
+[Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_auth_sem5_nube.png)
+![Prueba Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_auth_sem5_nube.png)
 
-[Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Auth_2024Sem1.png)
-![Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Auth_2024Sem1.png)
+[Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
+![Coverage Pruebas Unitarias Auth](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_auth_sem5_nube.png)
 
-#### Microservicio Validador
-[Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Validador_2024_Sem1.png)
-![Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_Validador_2024_Sem1.png)
+#### Microservicio Perfiles
+[Pruebas Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_perfiles_sem5_nube.png)
+![Prueba Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/unitarias_perfiles_sem5_nube.png)
 
-[Coverage Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Validador_2024_Sem1.png)
-![Coverage Pruebas Unitarias Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Validador_2024_Sem1.png)
-
-#### Microservicio Motor
-[Coverage y pruebas unitarias Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_y_Coverage_Motor1_2024_Sem1.png)
-![Coverage y pruebas unitarias Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Unitarias_y_Coverage_Motor1_2024_Sem1.png)
+[Coverage Pruebas Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_perfiles_sem5_nube.png)
+![Coverage Pruebas Unitarias Perfiles](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/cov_unitarias_perfiles_sem5_nube.png)
 
 ### Pruebas de Integración
 
 #### Microservicio Empresa
-[Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_integracion_empresas.png)
-![Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/test_integracion_empresas.png)
+[Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Pruebas_Integracion_Empresas_Sem6.png)
+![Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Pruebas_Integracion_Empresas_Sem6.png)
 
-[Coverage Prueba Integracion Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_integracion_empresas.png)
-![Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/coverage_integracion_empresas.png)
+[Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Integracion_Empresas_Sem6.png)
+![Coverage Prueba Integración Empresa](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Integracion_Empresas_Sem6.png)
 
-#### Microservicio Validador
-[Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
-![Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Validador_2024_Sem1.png)
+#### Microservicio Pruebas
+[Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Pruebas_Integracion_Pruebas_Sem6.png)
+![Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Pruebas_Integracion_Pruebas_Sem6.png)
 
-[Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
-![Coverage Prueba Integracion Validador](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_ValidadorInt_2024_Sem1.png)
+[Coverage Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Integracion_Pruebas_Sem6.png)
+![Coverage Prueba Integración Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Integracion_Pruebas_Sem6.png)
 
-#### Microservicio MotorEmp
-[Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Motor_2024_Sem1.png)
-![Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Integracion_Motor_2024_Sem1.png)
+#### Microservicio Candidato
+[Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Pruebas_Integracion_Candidatos_Sem6.png)
+![Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Pruebas_Integracion_Candidatos_Sem6.png)
 
-[Coverage Prueba Integracion Motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
-![Coverage Prueba Integracion motor](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_MotorInt_2024_Sem1.png)
+[Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Integracion_Candidatos_Sem6.png)
+![Coverage Prueba Integración Candidato](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Coverage_Integracion_Candidatos_Sem6.png)
+
+
 
