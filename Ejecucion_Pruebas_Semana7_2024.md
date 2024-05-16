@@ -12,51 +12,51 @@
 ## Pruebas de Accesibilidad
 ### Herramienta de Google
 
-#### Historia Ver Empresa
+#### Historia Menu ABC Jobs
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Empresa_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Empresa_Imagen2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ABC_JOBS.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ABC_JOBS.jpg) 
 
 La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
 
-#### Historia Lista de Trabajos Asignados
+#### Historia Lista de Trabajos sin Asignar
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstJobsAsig_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Solucionado.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Jobs.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
-#### Historia Lista Evaluaciones de un Trabajo
+#### Historia Lista de entrevistas
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstEvals_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ListaEvals_Imagen2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Entrevistas.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
 La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
 
-#### Historia Crear Evaluación
+#### Historia Lista de Pruebas
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_CrearEval_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_CrearEvaluacion_Imagen2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Pruebas.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
 Este es un problema de contraste del color. Lo curioso es que solo ocurre en este fragmento y solo en ese control. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material design por que una vez que se comienza a editar el campo la herramienta no señala error.
 
 
-#### Historia Ver Lista trabajos sin Asignación
+#### Historia Asignación Candidato
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_ListJobsSinAsig_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Sel_Cand.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
 No Quedo ninguna sugerencia pendiente.
 
-#### Historia Asignar Candidato
+#### Historia editar entrevista
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_AsignarCandidato_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Edita_Entrevista.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
 No Quedo ninguna sugerencia pendiente.
 
-#### Historia Listar Entrevistas
+#### Historia Calificar Prueba
 Inicial | Final 
 -- | -- 
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_LstEntrevistas_Imagen1.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_SinSugerencias_Imagen2.jpg) 
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Update_Prueba.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Update_Prueba.jpg) 
 
 No Quedo ninguna sugerencia pendiente.
 
