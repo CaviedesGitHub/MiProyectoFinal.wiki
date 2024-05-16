@@ -68,9 +68,9 @@ La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener d
 
 ### Lint
 #### inicial
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint1.png)
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_3_warnings.png)
 #### Final
-![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Lint2.png)
+![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Sin_Errores.png)
 
 
 # Ejecución pruebas Sexta semana Semana (Historias Web)
