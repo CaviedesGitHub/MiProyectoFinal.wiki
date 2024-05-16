@@ -11,6 +11,7 @@
 
 ## Pruebas de Accesibilidad
 ### Herramienta de Google
+La mayoría de historias, 5 de 7, salieron sin sugerencias de accesibilidad. Como estas historias son parecidas a las anteriores historias, estas sugerencias ya fueron aplicadas. Así mismo quedaron por solucionar las mismas sugerencias que venían de las anteriores historias que se decidieron no afrontar por diferentes razones.
 
 #### Historia Menu ABC Jobs
 Inicial | Final 
@@ -24,19 +25,21 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Jobs.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
+No mostró ninguna sugerencia.
+
 #### Historia Lista de entrevistas
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Entrevistas.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
-La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
+No mostró ninguna sugerencia.
 
 #### Historia Lista de Pruebas
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Pruebas.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
-Este es un problema de contraste del color. Lo curioso es que solo ocurre en este fragmento y solo en ese control. Busque el problema del contraste del color por un día completo y llegue a la conclusión que es algo que maneja el sistema con los elementos de material design por que una vez que se comienza a editar el campo la herramienta no señala error.
+No mostró ninguna sugerencia.
 
 
 #### Historia Asignación Candidato
@@ -44,21 +47,21 @@ Inicial | Final
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Sel_Cand.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
-No Quedo ninguna sugerencia pendiente.
+No mostró ninguna sugerencia.
 
 #### Historia editar entrevista
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Edita_Entrevista.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Sin_Sugerencias.jpg) 
 
-No Quedo ninguna sugerencia pendiente.
+No mostró ninguna sugerencia.
 
 #### Historia Calificar Prueba
 Inicial | Final 
 -- | -- 
 ![Reporte Accesibilidad inicial](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Update_Prueba.jpg) | ![Reporte Accesibilidad Final](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Accesibilidad_Update_Prueba.jpg) 
 
-No Quedo ninguna sugerencia pendiente.
+La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
 
 ### TalkBack
 * [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1lU92rvEn74L_zRQIHcTNl3zDRSkhg41h/view?usp=drive_link)
