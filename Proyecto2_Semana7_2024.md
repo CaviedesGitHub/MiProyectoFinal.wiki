@@ -1,5 +1,8 @@
 # Evidencias   
 
+### Atributos de Calidad
+* [Atributos de Calidad](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Atributos_de_Calidad_Semana7_2024)
+
 ### Configuración del ambiente de trabajo DevOps
 * [Commits / pullrequest](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Commits_And_PullRequests_Semana7_2024)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/Estrategia_Versionamiento_Semana7_2024)
