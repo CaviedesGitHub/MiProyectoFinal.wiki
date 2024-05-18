@@ -20,13 +20,19 @@ Realizar modificación exitosamente | Debe suceder en máximo 3 horas |   |  
 
 ## Tácticas de Facilidad de Modificación
 
-Votación. La votación implica comparar resultados computacionales de múltiples fuentes que deberían producir los mismos resultados y, si no lo están, decidir qué resultados usar. 
+### Incrementar la Cohesión
 
-Reintentar. La táctica de reintento supone que el error que causó un error es transitorio y que volver a intentar la operación puede conducir a un éxito. Se utiliza en redes y en granjas de servidores donde los errores son esperados y comunes. Se debe establecer un límite en el número de reintentos que se intentan antes de que se declare un error permanente.
+Dividir los Módulos. Si el módulo que se está modificando incluye responsabilidades que no son cohesivas, es probable que los costos de modificación sean altos. La refactorización del módulo en varios módulos más cohesivos debería reducir el costo promedio de los cambios futuros.
 
-Excepciones. Una vez que se ha detectado una excepción, el sistema la manejará de alguna manera. 
+Redistribuir responsabilidades. Si las responsabilidades A, A' y A" (todas responsabilidades similares) están dispersas en varios módulos distintos, deben colocarse juntas. Esta refactorización puede implicar la creación de un nuevo módulo o puede implicar el traslado de responsabilidades a los módulos existentes.
 
-Ignora el comportamiento defectuoso. Esta táctica requiere ignorar los mensajes enviados desde una fuente en particular cuando determinamos que esos mensajes son falsos. 
+### Reducir Acoplamiento
+
+Encapsulación. La encapsulación introduce una interfaz explícita en un elemento y garantiza que todo el acceso al elemento pase a través de esta interfaz. Se eliminan las dependencias de los elementos internos, ya que todas las dependencias deben fluir a través de la interfaz.
+
+Restringir las vías de comunicación. Esta táctica restringe el conjunto de elementos con los que un elemento determinado puede comunicarse.
+
+Servicios Comunes Abstractos. Cuando dos elementos proporcionan servicios que son similares pero no exactamente iguales, puede ser útil ocultar ambos elementos específicos detrás de una abstracción común para un servicio más general. 
 
 ## Arquitectura propuesta
 
