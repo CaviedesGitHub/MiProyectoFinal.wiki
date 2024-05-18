@@ -36,8 +36,8 @@ Servicios Comunes Abstractos. Cuando dos elementos proporcionan servicios que so
 
 ## Arquitectura propuesta
 ### Patrón MVVM
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
+[Patrón MVVM](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Esquema-MVVM.png)
+![Patrón MVVM](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Esquema-MVVM.png)
 
 ## Evidencias 
 
