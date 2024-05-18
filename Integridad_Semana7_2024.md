@@ -1,31 +1,31 @@
-# CONFIDENCIALIDAD
+# INTEGRIDAD
 
-#### "Medida de la habilidad de un sistema para proteger los datos y la información de accesos no autorizados, mientras que garantiza el acceso a la misma por parte de personas y sistemas autorizados para ello". 
+#### "La integridad es la propiedad de que los datos o servicios no están sujetos a manipulación no autorizada."
 
-## Escenarios de Confidencialidad
+## Escenarios de Integridad
 
-ID | CON001 | Versión | 1 |
+ID | INT001 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
 Persona | Ver el listado de puestos registrados en la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
 Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-ID | CON003 | Versión | 1 |
+ID | INT002 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
 Persona | Ver el listado de entrevistas de la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
 Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-ID | CON004 | Versión | 1 |
+ID | INT003 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
 Persona | Ver el listado de pruebas de la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
 Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-ID | CON005 | Versión | 1 |
+ID | INT004 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
 Candidato | Ver el listado de candidatos de la plataforma ABC Jobs | Sistema | Bajo Ataque |
@@ -42,8 +42,8 @@ La autorización significa garantizar que un actor autenticado tenga los derecho
 
 ## Arquitectura propuesta
 
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/autorizador.jpg)
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/autorizador.jpg)
+![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integridad.jpg)
+[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integridad.jpg)
 
 ## Evidencias Logs
 
@@ -52,5 +52,5 @@ La autorización significa garantizar que un actor autenticado tenga los derecho
 
 ## Evidencias Pruebas
 
-[Evidencias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaConfi1.png)
-![Evidencias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaConfi1.png)
+[Evidencias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaIntegri1.png)
+![Evidencias Pruebas](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaIntegri1.png)
