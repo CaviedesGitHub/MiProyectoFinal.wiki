@@ -7,28 +7,21 @@
 ID | INT001 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Persona | Ver el listado de puestos registrados en la plataforma ABC Jobs | Sistema | Bajo Ataque |
+Persona | Intento de cambiar sin autorización el resultado de una prueba en la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
-Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
+Se bloquea la actualización no autorizada y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
 ID | INT002 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Persona | Ver el listado de entrevistas de la plataforma ABC Jobs | Sistema | Bajo Ataque |
+Persona | Intento de cambiar sin autorización el resultado de una entrevista en la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
 Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
 ID | INT003 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Persona | Ver el listado de pruebas de la plataforma ABC Jobs | Sistema | Bajo Ataque |
-Respuesta | Medida de la Respuesta |   |  
-Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
-
-ID | INT004 | Versión | 1 |
--- | -- | -- | -- |
-Fuente | Estímulo | Artefacto | Ambiente |
-Candidato | Ver el listado de candidatos de la plataforma ABC Jobs | Sistema | Bajo Ataque |
+Persona | Intento de asignar sin autorización  un perfil a un candidato | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
 Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
