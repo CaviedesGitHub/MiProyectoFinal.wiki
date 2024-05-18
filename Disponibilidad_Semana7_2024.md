@@ -47,8 +47,8 @@ Ignora el comportamiento defectuoso. Esta táctica requiere ignorar los mensajes
 
 ## Evidencias Pruebas
 
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.jpg)
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.jpg)
+[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
+![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
 
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.jpg)
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.jpg)
+[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
+![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
