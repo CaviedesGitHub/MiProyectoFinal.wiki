@@ -35,16 +35,11 @@ Restringir las vías de comunicación. Esta táctica restringe el conjunto de el
 Servicios Comunes Abstractos. Cuando dos elementos proporcionan servicios que son similares pero no exactamente iguales, puede ser útil ocultar ambos elementos específicos detrás de una abstracción común para un servicio más general. 
 
 ## Arquitectura propuesta
-
+### Patrón MVVM
 [Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
 ![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
 
-## Evidencias Logs
-
-[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-
-## Evidencias Pruebas
+## Evidencias 
 
 [Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
 ![Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
