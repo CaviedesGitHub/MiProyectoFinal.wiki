@@ -1,6 +1,8 @@
 # DISPONIBILIDAD
 
-## def.
+#### "La disponibilidad de un sistema puede calcularse como la probabilidad de que proporcione los servicios especificados dentro de los límites requeridos en un intervalo de tiempo determinado".
+
+## Escenarios de Disponibilidad
 
 ID | DIS002 | Versión | 1 |
 -- | -- | -- | -- |
