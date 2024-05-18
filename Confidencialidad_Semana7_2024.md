@@ -1,8 +1,15 @@
 # CONFIDENCIALIDAD
 
-#### "La disponibilidad de un sistema puede calcularse como la probabilidad de que proporcione los servicios especificados dentro de los límites requeridos en un intervalo de tiempo determinado". (Bass, Len, et al, 2012)
+#### "Medida de la habilidad de un sistema para proteger los datos y la información de accesos no autorizados, mientras que garantiza el acceso a la misma por parte de personas y sistemas autorizados para ello". 
 
 ## Escenarios de Confidencialidad
+
+ID | CON001 | Versión | 1 |
+-- | -- | -- | -- |
+Fuente | Estímulo | Artefacto | Ambiente |
+Candidato | Modificar el resultado de una prueba técnica | Sistema | Bajo Ataque |
+Respuesta | Medida de la Respuesta |   |  
+Se detecta el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
 ID | DIS002 | Versión | 1 |
 -- | -- | -- | -- |
