@@ -1,6 +1,6 @@
 # DISPONIBILIDAD
 
-#### "La disponibilidad de un sistema puede calcularse como la probabilidad de que proporcione los servicios especificados dentro de los límites requeridos en un intervalo de tiempo determinado".
+#### "La disponibilidad de un sistema puede calcularse como la probabilidad de que proporcione los servicios especificados dentro de los límites requeridos en un intervalo de tiempo determinado". (Bass, Len, et al, 2012)
 
 ## Escenarios de Disponibilidad
 
