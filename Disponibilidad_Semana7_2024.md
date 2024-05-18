@@ -1,5 +1,6 @@
-DISPONIBILIDAD
-def.
+* DISPONIBILIDAD
+
+** def.
 
 ID | DIS002 | Versión | 1 |
 -- | -- | -- | -- |
