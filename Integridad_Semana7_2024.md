@@ -35,8 +35,8 @@ La autorización significa garantizar que un actor autenticado tenga los derecho
 
 ## Arquitectura propuesta
 
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integridad.jpg)
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integridad.jpg)
+[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integridad.jpg)   
+![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/integridad.jpg)   
 
 ## Evidencias Logs
 
