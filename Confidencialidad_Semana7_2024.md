@@ -32,15 +32,13 @@ Candidato | Ver el listado de candidatos de la plataforma ABC Jobs | Sistema | B
 Respuesta | Medida de la Respuesta |   |  
 Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-## Tácticas de Confidencialidad
+## Tácticas de Seguridad
 
-Votación. La votación implica comparar resultados computacionales de múltiples fuentes que deberían producir los mismos resultados y, si no lo están, decidir qué resultados usar. 
+### Tácticas para resistir los Ataques
 
-Reintentar. La táctica de reintento supone que el error que causó un error es transitorio y que volver a intentar la operación puede conducir a un éxito. Se utiliza en redes y en granjas de servidores donde los errores son esperados y comunes. Se debe establecer un límite en el número de reintentos que se intentan antes de que se declare un error permanente.
+#### Autorizar actores. 
 
-Excepciones. Una vez que se ha detectado una excepción, el sistema la manejará de alguna manera. 
-
-Ignora el comportamiento defectuoso. Esta táctica requiere ignorar los mensajes enviados desde una fuente en particular cuando determinamos que esos mensajes son falsos. 
+La autorización significa garantizar que un actor autenticado tenga los derechos para acceder a los datos o servicios y modificarlos. Este mecanismo generalmente se habilita proporcionando algunos mecanismos de control de acceso dentro de un sistema. El control de acceso se puede asignar por actor, por clase de actor o por rol.
 
 ## Arquitectura propuesta
 
@@ -54,8 +52,5 @@ Ignora el comportamiento defectuoso. Esta táctica requiere ignorar los mensajes
 
 ## Evidencias Pruebas
 
-[Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
-![Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
-
-[Evidencias Pruebas2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
-![Evidencias Pruebas2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
+[Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaConfi1.png)
+![Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaConfi1.png)
