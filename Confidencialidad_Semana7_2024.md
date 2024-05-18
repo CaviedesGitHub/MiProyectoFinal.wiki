@@ -7,30 +7,30 @@
 ID | CON001 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Candidato | Modificar el resultado de una prueba técnica | Sistema | Bajo Ataque |
+Persona | Ver el listado de puestos registrados en la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
-Se detecta el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
+Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-ID | DIS002 | Versión | 1 |
+ID | CON003 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Motor de Emparejamiento | Produce una respuesta errónea | El Sistema | Operación normal |
+Persona | Ver el listado de entrevistas de la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
-El sistema detecta esta falla y se envía a un log | Esto debe ocurrir el 100% de las veces |   |  
+Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-ID | DIS004 | Versión | 1 |
+ID | CON004 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Motor de Emparejamiento | Produce una respuesta errónea | El Sistema | Operación normal |
+Persona | Ver el listado de pruebas de la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
-El sistema enmascara el error y sigue funcionando con normalidad | Esto debe suceder el 100% de las veces |   |  
+Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
-ID | DIS005 | Versión | 1 |
+ID | CON005 | Versión | 1 |
 -- | -- | -- | -- |
 Fuente | Estímulo | Artefacto | Ambiente |
-Motor de Emparejamiento | Produce una respuesta errónea | El Sistema | Operación normal
+Candidato | Ver el listado de candidatos de la plataforma ABC Jobs | Sistema | Bajo Ataque |
 Respuesta | Medida de la Respuesta |   |  
-El sistema debe reintentar obtener una respuesta correcta por lo menos 3 veces | Esto debe suceder el 100% de las veces |   |  
+Se bloquea el acceso no autorizado y se registra en un log de eventos | Esto debe ocurrir el 100% de las veces. |
 
 ## Tácticas de Confidencialidad
 
