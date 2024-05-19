@@ -42,13 +42,13 @@ La autorización significa garantizar que un actor autenticado tenga los derecho
 
 ## Arquitectura propuesta
 
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/autorizador.jpg)
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/autorizador.jpg)
+[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/autorizador.jpg)   
+![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/autorizador.jpg)   
 
 ## Evidencias Logs
 
-[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
+[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/LogAutorizador1.png)
+![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/LogAutorizador1.png)
 
 ## Evidencias Pruebas
 
