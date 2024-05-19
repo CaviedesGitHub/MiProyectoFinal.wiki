@@ -40,8 +40,8 @@ La autorización significa garantizar que un actor autenticado tenga los derecho
 
 ## Evidencias Logs
 
-[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
+[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/LogAutorizador2.png)
+![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/LogAutorizador2.png)
 
 ## Evidencias Pruebas
 
