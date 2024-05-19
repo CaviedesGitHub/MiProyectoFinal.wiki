@@ -1,11 +1,11 @@
 # Resultados de ejecutar las pruebas   
  
-# Ejecución pruebas Cuarta Semana (Historias Móvil)
+# Ejecución pruebas Séptima Semana (Historias Móvil)
 ## Pruebas e2e
-### Historias Móviles Semana7 (Menu ABC Jobs, Lista de Entrevistas, Modificar resultado de entrevista, Lista de pruebas, Calificar una prueba, Lista de puestos sin asignación y Asignar candidato a puesto por ABC Jobs)
+### Historias Móviles Semana7 (Menú ABC Jobs, Lista de Entrevistas, Modificar resultado de entrevista, Lista de pruebas, Calificar una prueba, Lista de puestos sin asignación y Asignar candidato a puesto por ABC Jobs)
 * [Vídeo MKV Pruebas e2e Móvil Semana7](https://drive.google.com/file/d/1yvGtatOv-kIbQsAXDN4zJGvFfzA6khTS/view?usp=drive_link)
 
-### Resultado Pruebas e2e Historias de usuario móvil (Menu ABC Jobs, Lista de Entrevistas, Modificar resultado de entrevista, Lista de pruebas, Calificar una prueba, Lista de puestos sin asignación y Asignar candidato a puesto por ABC Jobs).
+### Resultado Pruebas e2e Historias de usuario móvil (Menú ABC Jobs, Lista de Entrevistas, Modificar resultado de entrevista, Lista de pruebas, Calificar una prueba, Lista de puestos sin asignación y Asignar candidato a puesto por ABC Jobs).
 [Resultado Pruebas e2e Historias Móviles Semana7](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_movil_sem7.png)
 ![Resultado Pruebas e2e Historias Móviles Semana7](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/e2e_movil_sem7.png)
 
