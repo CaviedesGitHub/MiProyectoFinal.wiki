@@ -31,8 +31,8 @@ Se generan satisfactoriamente los registros de las nuevas pruebas | Se debe pode
 [Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS_Esc_2.png)
 ![Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS_Esc_2.png)
 
-[Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AwS_Esc_3.png)
-![Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AwS_Esc_3.png)
+[Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Aws_Esc_3.png)   
+![Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Aws_Esc_3.png)   
 
 ## Evidencias
 
