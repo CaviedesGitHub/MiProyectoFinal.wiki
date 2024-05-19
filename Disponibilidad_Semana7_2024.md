@@ -42,8 +42,8 @@ Ignora el comportamiento defectuoso. Esta táctica requiere ignorar los mensajes
 
 ## Evidencias Logs
 
-[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
+[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/LogValidador.png)
+![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/LogValidador.png)
 
 ## Evidencias Pruebas
 
