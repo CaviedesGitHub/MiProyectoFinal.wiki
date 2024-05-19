@@ -41,8 +41,11 @@ Servicios Comunes Abstractos. Cuando dos elementos proporcionan servicios que so
 
 ## Evidencias 
 
-[Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
-![Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
+[Vista](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Vistas.png)
+![Vista](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Vistas.png)
 
-[Evidencias Pruebas2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
-![Evidencias Pruebas2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
+[VistaModelo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VistaModelo.png)
+![VistaModelo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/VistaModelo.png)
+
+[Modelo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Modelo.png)
+![Modelo](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Modelo.png)
