@@ -20,8 +20,8 @@ Se generan satisfactoriamente los registros de las nuevas pruebas | Se debe pode
 
 ## Arquitectura propuesta
 
-[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/escalaASR.jpg)
-![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/escalaASR.jpg)
+[Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/escalaASR.jpg)   
+![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/escalaASR.jpg)   
 
 ## Evidencias Logs
 
