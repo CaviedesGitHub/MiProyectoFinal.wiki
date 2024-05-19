@@ -64,7 +64,7 @@ Inicial | Final
 La herramienta de accesibilidad me sugiere que un scroll que manejo debe tener dimensiones variables y yo la tengo fija. No puedo quitar las dimensiones fijas de mi scroll porque alteraría el normal funcionamiento de la app. El diseño fijo del scroll fue una decisión de diseño que no puedo cambiar. Por eso este problema de accesibilidad va continuar.
 
 ### TalkBack
-* [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1lU92rvEn74L_zRQIHcTNl3zDRSkhg41h/view?usp=drive_link)
+* [Vídeo MKV Pruebas TalkBack](https://drive.google.com/file/d/1l9HCDYg9lHYy9wIohxteQG9o3DvgsLKi/view?usp=drive_link)
 
 ### Lint
 #### inicial
