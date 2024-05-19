@@ -26,4 +26,4 @@
 
 ### Vídeo con evidencias
 * [Vídeo MP4 con evidencias Google Drive](https://drive.google.com/file/d/1pRDl-0qgAiA_sYasO_169qVubIRo7lDx/view?usp=drive_link)
-* [Video con evidencias VoiceThread](https://uniandes.voicethread.com/share/28122240/)
+* [Video con evidencias VoiceThread](https://uniandes.voicethread.com/share/28265793/)
