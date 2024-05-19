@@ -23,17 +23,21 @@ Se generan satisfactoriamente los registros de las nuevas pruebas | Se debe pode
 [Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/escalaASR.jpg)   
 ![Arquitectura propuesta](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/escalaASR.jpg)   
 
-## Evidencias Logs
+## Evidencias AWS
 
-[Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
-![Evidencias Logs](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Disponibilidad_ASR.jpg)
+[Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS_Esc_1.png)
+![Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS_Esc_1.png)
+
+[Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS_Esc_2.png)
+![Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AWS_Esc_2.png)
+
+[Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AwS_Esc_3.png)
+![Evidencias AWS](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/AwS_Esc_3.png)
 
 ## Evidencias
 
-[Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
-![Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo1.png)
+[Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Prueba_Esc_2.png)
+![Evidencias Pruebas1](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/Prueba_Esc_2.png)
 
-[Evidencias Pruebas2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
-![Evidencias Pruebas2](https://github.com/CaviedesGitHub/MiProyectoFinal/wiki/imagenes/PruebaDispo2.png)
 
 
