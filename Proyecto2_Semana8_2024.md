@@ -1,0 +1,5 @@
+Sustentación del producto (70 puntos) 
+
+Cierre del tablero del proyecto (10 puntos) 
+
+Video con evidencias del proceso y el producto final desarrollado (20 puntos) 
